@@ -1,0 +1,493 @@
+[
+  {
+    "id": "gaokao-2026-sjqn-physics-q01",
+    "number": 1,
+    "type": "单选题",
+    "score": null,
+    "question": "现代科技为物资运输提供了多种方式。某物流企业分别利用无人机和新能源货车从山上装货点 $P$ 运输货物至山下仓库 $Q$，两种方式中一定相同的是（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "位移"
+      },
+      {
+        "key": "B",
+        "content_md": "路程"
+      },
+      {
+        "key": "C",
+        "content_md": "时间"
+      },
+      {
+        "key": "D",
+        "content_md": "平均速度"
+      }
+    ],
+    "answer": "A",
+    "explanation": "【详解】\n\nA．位移是从初位置指向末位置的有向线段，仅由初、末位置决定，两种运输方式的初位置都是 $P$、末位置都是 $Q$，故位移一定相同，A 正确；\n\nB．路程是物体运动轨迹的长度，无人机和货车的行驶路径不同，运动轨迹长度不一定相等，故路程不一定相同，B 错误；\n\nC．运动时间由运动路程和运行速率共同决定，两者的路程、运行速率均无确定关系，故时间不一定相同，C 错误；\n\nD．平均速度的定义为 $\\overline{v}=\\dfrac{x}{t}$，两者位移 $x$ 相同，但运动时间 $t$ 不一定相同，故平均速度不一定相同，D 错误。\n\n故选 A。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q02",
+    "number": 2,
+    "type": "单选题",
+    "score": null,
+    "question": "我国科研人员利用仿生机器鱼研究湖泊生态，当仿生机器鱼在湖泊中匀速直线下潜时，它受到水的合力方向是（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "斜向下"
+      },
+      {
+        "key": "B",
+        "content_md": "竖直向下"
+      },
+      {
+        "key": "C",
+        "content_md": "斜向上"
+      },
+      {
+        "key": "D",
+        "content_md": "竖直向上"
+      }
+    ],
+    "answer": "D",
+    "explanation": "【详解】\n\n【详解】仿生机器鱼做匀速直线运动，处于平衡状态，所受合外力为 0。机器鱼受两个外力：竖直向下的重力 $G$，以及水对其施加的所有作用力的合力 $F$（包含浮力、水的阻力等）。根据平衡条件有 $G+F=0$，可得 $F=-G$，即水的合力与重力大小相等、方向相反，为竖直向上。故选 D。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q03",
+    "number": 3,
+    "type": "单选题",
+    "score": null,
+    "question": "下列处于匀强磁场的导体回路中能产生交流电流的是（　　）\n\n（甲图：绕轴匀速转动的导体环；乙图：绕轴匀速转动的导体框；丙图：在固定导轨上匀速运动的导体棒所在回路；丁图：匀速运动的导体框）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "甲图中绕轴匀速转动的导体环"
+      },
+      {
+        "key": "B",
+        "content_md": "乙图中绕轴匀速转动的导体框"
+      },
+      {
+        "key": "C",
+        "content_md": "丙图中在固定导轨上匀速运动的导体棒所在回路"
+      },
+      {
+        "key": "D",
+        "content_md": "丁图中匀速运动的导体框"
+      }
+    ],
+    "answer": "B",
+    "explanation": "【详解】\n\nA．甲：导体环绕轴匀速转动，磁通量不改变，不产生交流电流，故 A 错误；\n\nB．乙：导体框绕轴匀速转动，$\\Phi=BS\\cos\\omega t$，$\\dfrac{\\Delta\\Phi}{\\Delta t}$ 周期性变化，产生交流电流，故 B 正确；\n\nC．丙：导体棒匀速运动，感应电动势 $E=BLv$，电流恒定，故 C 错误；\n\nD．丁：导体框匀速运动，$\\Phi$ 不变，无感应电流，故 D 错误。故选 B。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q3-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q04",
+    "number": 4,
+    "type": "单选题",
+    "score": null,
+    "question": "正电子 $\\mathrm{e}^+$ 与电子 $\\mathrm{e}^-$ 湮灭产生的光子是探测中微子的重要信号。一个静止的正电子与一个静止的电子湮灭转化为两个 $\\gamma$ 光子，该过程动量和能量都守恒。已知正电子与电子的质量均为 $m$，光速为 $c$，普朗克常量为 $h$，则这两个 $\\gamma$ 光子（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "总能量为 $mc^2$"
+      },
+      {
+        "key": "B",
+        "content_md": "频率均为 $\\dfrac{mc^2}{h}$"
+      },
+      {
+        "key": "C",
+        "content_md": "总动量为 $2mc$"
+      },
+      {
+        "key": "D",
+        "content_md": "波长均为 $\\dfrac{mc}{h}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "【详解】\n\n静止的正电子和电子总静能为 $2mc^2$，总动量为 0，湮灭过程满足能量守恒和动量守恒，因此这两个光子总能量为 $2mc^2$，总动量为 0，两光子反向运动，每个光子的能量、动量大小均相等，单个光子能量为 $mc^2$，动量大小 $p=\\dfrac{E}{c}=mc$。\n\nA．两个光子总能量等于正负电子总静能 $2mc^2$，并非 $mc^2$，故 A 错误；\n\nB．单个光子能量满足 $E=h\\nu=mc^2$，解得频率 $\\nu=\\dfrac{mc^2}{h}$，故 B 正确；\n\nC．初始系统总动量为 0，由动量守恒可知两个光子总动量为 0，并非 $2mc$，故 C 错误；\n\nD．光子动量满足 $p=\\dfrac{h}{\\lambda}=mc$，解得波长 $\\lambda=\\dfrac{h}{mc}$，并非 $\\dfrac{mc}{h}$，故 D 错误。故选 B。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q05",
+    "number": 5,
+    "type": "单选题",
+    "score": null,
+    "question": "我国自主建设运行的北斗全球卫星导航系统空间段由多颗卫星组成。若轨道半径不同的两颗卫星绕地球做匀速圆周运动，角速度大小分别为 $\\omega_1$、$\\omega_2$，线速度大小分别为 $v_1$、$v_2$，则（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "$\\dfrac{v_1}{\\omega_1}=\\dfrac{v_2}{\\omega_2}$"
+      },
+      {
+        "key": "B",
+        "content_md": "$\\dfrac{v_1}{\\omega_1^2}=\\dfrac{v_2}{\\omega_2^2}$"
+      },
+      {
+        "key": "C",
+        "content_md": "$\\dfrac{v_1^2}{\\omega_1}=\\dfrac{v_2^2}{\\omega_2}$"
+      },
+      {
+        "key": "D",
+        "content_md": "$\\dfrac{v_1^3}{\\omega_1}=\\dfrac{v_2^3}{\\omega_2}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "【详解】\n\n卫星绕地球做匀速圆周运动，万有引力提供向心力 $G\\dfrac{Mm}{r^2}=m\\omega^2r=m\\dfrac{v^2}{r}$，其中 $G$ 为引力常量，$M$ 为地球质量，$r$ 为轨道半径，$\\omega$ 为角速度，$v$ 为线速度。推导得 $v=\\sqrt{\\dfrac{GM}{r}}$，$\\omega=\\sqrt{\\dfrac{GM}{r^3}}$。\n\nA．由 $\\dfrac{v}{\\omega}=r$，由于轨道半径不同，则 $\\dfrac{v_1}{\\omega_1}\\neq\\dfrac{v_2}{\\omega_2}$，故 A 错误；\n\nB．由以上分析可知，$\\dfrac{v}{\\omega^2}\\propto r^{\\frac{5}{2}}$，与 $r$ 有关，$\\dfrac{v_1}{\\omega_1^2}\\neq\\dfrac{v_2}{\\omega_2^2}$，故 B 错误；\n\nC．由以上分析可知，$\\dfrac{v^2}{\\omega}\\propto\\sqrt{r}$，与 $r$ 有关，$\\dfrac{v_1^2}{\\omega_1}\\neq\\dfrac{v_2^2}{\\omega_2}$，故 C 错误；\n\nD．由以上分析可知，$\\dfrac{v^3}{\\omega}=\\dfrac{\\left(\\dfrac{GM}{r}\\right)^{\\frac{3}{2}}}{\\sqrt{\\dfrac{GM}{r^3}}}=GM$，与 $r$ 无关，故 D 正确。故选 D。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q06",
+    "number": 6,
+    "type": "单选题",
+    "score": null,
+    "question": "电磁泵减速部分的简化工作原理如图。在垂直纸面向外、磁感应强度大小为 $B$ 的匀强磁场中，竖直放置的 U 形光滑金属导轨左右间距为 $L$，水平放置的导体棒 $ab$ 质量为 $m$，与竖直放置且下端固定的绝缘轻弹簧相连，$ab$ 与导轨接触良好且其接入回路的电阻阻值为 $R$。将 $ab$ 自弹簧原长位置由静止释放，$ab$ 第一次到达最低点时下降高度为 $h$，此过程中其最大速度为 $v$。导轨电阻忽略不计，弹簧始终在弹性限度内。在 $ab$ 从静止释放到第一次到达最低点的过程中（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "流过导体棒的感应电流方向由 $a$ 向 $b$"
+      },
+      {
+        "key": "B",
+        "content_md": "导体棒所受安培力的冲量为零"
+      },
+      {
+        "key": "C",
+        "content_md": "通过导体棒的电荷量大小为 $\\dfrac{BLh}{R}$"
+      },
+      {
+        "key": "D",
+        "content_md": "导体棒的加速度最大值为 $\\dfrac{B^2L^2v}{mR}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "【详解】\n\nA．由右手定则可知，流过导体棒的感应电流方向由 $b$ 向 $a$，故 A 错误；\n\nB．导体棒下降过程中，安培力大小改变，方向不变，由冲量公式 $I=Ft$ 可知，导体棒所受安培力的冲量不为零，故 B 错误；\n\nC．导体棒下降过程中，感应电动势为 $\\overline{E}=\\dfrac{\\Delta\\Phi}{\\Delta t}=\\dfrac{BLh}{\\Delta t}$，感应电流为 $\\overline{I}=\\dfrac{\\overline{E}}{R}=\\dfrac{BLh}{R\\cdot\\Delta t}$，通过导体棒的电荷量大小为 $q=\\overline{I}\\cdot\\Delta t=\\dfrac{BLh}{R}$，故 C 正确；\n\nD．根据题意可知，导体棒下降过程中，先做加速度减小的加速运动，再做加速度增大的减速运动，则导体棒的加速度最大值出现在最低点或初始位置，导体棒速度最大时有 $mg=\\dfrac{B^2L^2v}{R}+kx'$，可知，在最低点时，有 $kx=2mg$；此时，加速度为 $a=\\dfrac{kx-mg}{m}=g$。有磁场时，由能量守恒定律可知，弹簧的形变量减小，则最低点时加速度小于 $g$，则导体棒的加速度最大值出现在初始位置，此时，导体棒只受重力，加速度为 $g>\\dfrac{B^2L^2v}{Rm}$，故 D 错误。故选 C。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q6-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q07",
+    "number": 7,
+    "type": "单选题",
+    "score": null,
+    "question": "飞行时间质谱仪可用于创新药物研发等领域，其简化工作原理如图。开关 $S$ 闭合，在真空室内，电容器极板 AB 间加速电压为 $U$，两极板中央开有小孔，$C$ 为接收端，$BC$ 间为无场漂移区域。有一质量为 $m$、电荷量为 $q$（$q>0$）的带电大分子（不计重力），自漂入（忽略初速度）A 极板小孔起，经加速区域和漂移区域到达 $C$ 端结束，时间探测器显示整个过程时间为 $t$，则（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "保持 $S$ 闭合，仅 $\\dfrac{q}{m}$ 变大，$t$ 变长"
+      },
+      {
+        "key": "B",
+        "content_md": "保持 $S$ 闭合，仅 $U$ 增大，$t$ 变长"
+      },
+      {
+        "key": "C",
+        "content_md": "保持 $S$ 闭合，$AC$ 位置不变，仅 B 极板向右移动，$t$ 变长"
+      },
+      {
+        "key": "D",
+        "content_md": "将 $S$ 断开，$AC$ 位置不变，仅 B 极板向右移动，$t$ 变长"
+      }
+    ],
+    "answer": "C",
+    "explanation": "【详解】\n\nABC．根据题意，设 A、B 距离为 $d$，B、C 距离为 $s$，且 $d+s=L$，在 A、B 间有 $\\dfrac{qU}{d}=ma$，$qU=\\dfrac{1}{2}mv^2$，$v=at_1$，解得 $a=\\dfrac{qU}{md}$，$v=\\sqrt{\\dfrac{2qU}{m}}$，$t_1=d\\sqrt{\\dfrac{2m}{qU}}$；在 B、C 间有 $t_2=\\dfrac{s}{v}=s\\sqrt{\\dfrac{m}{2qU}}$；则整个过程时间 $t=t_1+t_2=d\\sqrt{\\dfrac{2m}{qU}}+s\\sqrt{\\dfrac{m}{2qU}}=\\big(d+L\\big)\\sqrt{\\dfrac{m}{2qU}}$；保持 $S$ 闭合，$U$ 不变，仅 $\\sqrt{\\dfrac{q}{m}}$ 变大，$t$ 变短，故 A 错误；\n\nB．结合 A 分析可知，保持 $S$ 闭合，仅 $U$ 增大，$t$ 变短，故 B 错误；\n\nC．结合 A 分析可知，保持 $S$ 闭合，$U$ 不变，$AC$ 位置不变，仅 B 极板向右移动，则 $d$ 增大，$s$ 减小，$L$ 不变，$t$ 变长，故 C 正确；\n\nD．将 $S$ 断开，极板上电荷量 $Q$ 不变，$AC$ 位置不变，仅 B 极板向右移动，A、B 间电场强度 $E=\\dfrac{U}{d}=\\dfrac{Q}{Cd}=\\dfrac{4\\pi kQ}{\\varepsilon S}$ 不变，则加速度不变，则有 $v^2=2ad$，$t_1=\\dfrac{d}{v}=\\dfrac{2d}{v}$，$t_2=\\dfrac{s}{v}$，则整个过程时间 $t=t_1+t_2=\\dfrac{2d+s}{v}=\\dfrac{d+L}{\\sqrt{2ad}}=\\dfrac{1}{\\sqrt{2a}}\\left(\\sqrt{d}+\\dfrac{L}{\\sqrt{d}}\\right)$，由于 $d$ 增大但小于 $L$，$s$ 减小，$L$ 不变，根据数学知识可知，当 $d=L$ 时，$\\left(\\sqrt{d}+\\dfrac{L}{\\sqrt{d}}\\right)$ 有最小值，可知，随着 $d$ 增大但小于 $L$，$\\left(\\sqrt{d}+\\dfrac{L}{\\sqrt{d}}\\right)$ 减小，则总时间 $t$ 减小，故 D 错误。故选 C。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q7-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q08",
+    "number": 8,
+    "type": "多选题",
+    "score": null,
+    "question": "玻璃镜片折射率是影响眼镜厚度的主要因素之一、如图，一束单色光从空气斜射入厚度为 $d$ 的平行玻璃砖左表面，从右表面射出，出射光线相对入射光线侧移量为 $\\Delta x$。现换用折射率较大的玻璃砖，保持入射角不变，下列说法正确的是（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "若厚度 $d$ 相同，侧移量变小"
+      },
+      {
+        "key": "B",
+        "content_md": "若厚度 $d$ 相同，侧移量变大"
+      },
+      {
+        "key": "C",
+        "content_md": "若侧移量 $\\Delta x$ 相同，厚度变小"
+      },
+      {
+        "key": "D",
+        "content_md": "若侧移量 $\\Delta x$ 相同，厚度变大"
+      }
+    ],
+    "answer": "BC",
+    "explanation": "【详解】\n\nAB．根据题意，画出光路图（蓝色），现换用折射率较大的玻璃砖，保持入射角不变，折射角变小，若厚度 $d$ 相同，画出光路图（黄色），如图所示，由图可知，侧移量变大，故 A 错误，B 正确；\n\nCD．根据题意，画出光路图（蓝色），现换用折射率较大的玻璃砖，保持入射角不变，折射角变小，若侧移量 $\\Delta x$ 相同，画出光路图（黄色），如图所示，由图可知，厚度变小，故 C 正确，D 错误。故选 BC。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q8-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": [
+      {
+        "src": "assets/figures/q8-ans1.png",
+        "label": "解析图1"
+      },
+      {
+        "src": "assets/figures/q8-ans2.png",
+        "label": "解析图2"
+      }
+    ]
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q09",
+    "number": 9,
+    "type": "多选题",
+    "score": null,
+    "question": "一列简谐横波在均匀介质中沿直线传播，$a$、$b$ 为介质中平衡位置相距 $0.5\\ \\mathrm{m}$ 的两个质点。$t=0$ 时刻的波形图如图，$0.5\\mathrm{s}$ 时 $a$ 振动至波谷，$1.2\\mathrm{s}$ 时 $b$ 第一次回到波峰，则（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "波的周期为 $1.2\\mathrm{s}$"
+      },
+      {
+        "key": "B",
+        "content_md": "波速为 $10\\mathrm{m/s}$"
+      },
+      {
+        "key": "C",
+        "content_md": "波的振幅为 $4\\sqrt3\\mathrm{cm}$"
+      },
+      {
+        "key": "D",
+        "content_md": "$0\\sim0.6\\mathrm{s}$ 内质点 $a$ 的路程为 $8\\sqrt2\\ \\mathrm{cm}$"
+      }
+    ],
+    "answer": "AC",
+    "explanation": "【详解】\n\nA．根据题意由图可知，$t=0$ 时，质点 $b$ 在波峰，$1.2\\mathrm{s}$ 时 $b$ 第一次回到波峰，则波的周期为 $1.2\\mathrm{s}$，故 A 正确；\n\nB．由于 $t=0.5\\mathrm{s}=\\dfrac{5}{12}T<\\dfrac{1}{2}T$ 时 $a$ 振动至波谷，则 $t=0$ 时，质点 $a$ 沿 $y$ 轴负方向振动，则波沿 $x$ 轴正方向传播，质点 $a$ 由波峰振动到此位置的时间为 $\\dfrac{1}{12}T$，则质点 $a$ 的振动传播到质点 $b$ 需要 $t'=\\dfrac{1}{12}T=0.1\\mathrm{s}$，则波速为 $v=\\dfrac{x}{t'}=\\dfrac{0.5}{0.1}\\ \\mathrm{m/s}=5\\ \\mathrm{m/s}$，故 B 错误；\n\nCD．设波的振幅为 $A$，结合上述分析可知，质点 $a$ 的振动方程为 $y=A\\sin\\left(\\dfrac{2\\pi}{T}t+\\dfrac{2}{3}\\pi\\right)\\ \\mathrm{cm}$，又有 $t=0$ 时，$y=6\\ \\mathrm{cm}$，解得 $A=4\\sqrt3\\ \\mathrm{cm}$，经过 $\\Delta t=0.6\\ \\mathrm{s}=\\dfrac{1}{2}T$ 时间，质点 $a$ 通过的路程为 $s=2A=8\\sqrt3\\ \\mathrm{cm}$，故 C 正确，D 错误。故选 AC。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q9-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q10",
+    "number": 10,
+    "type": "多选题",
+    "score": null,
+    "question": "如图，物块 N、P、Q 的质量分别为 $m$、$m$、$2m$，Q 通过不可伸长的轻绳绕过两个固定轻质光滑定滑轮与 P 连接，P 与位于正下方的 N 用劲度系数为 $k$ 的轻弹簧相连。初始时托住 N 和 Q，使弹簧处于原长，三个物块均静止。现同时无初速度释放 N 和 Q，运动中，物块均视为质点且不与滑轮相碰，不计空气阻力，弹簧始终在弹性限度内，弹性势能 $E_{\\mathrm{p}}=\\dfrac{1}{2}kx^2$（$x$ 为形变量），重力加速度大小为 $g$。则（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "释放后瞬间 Q 的加速度大小为 $\\dfrac{g}{3}$"
+      },
+      {
+        "key": "B",
+        "content_md": "释放后瞬间轻绳上的拉力大小为 $mg$"
+      },
+      {
+        "key": "C",
+        "content_md": "释放后 N 下降的最大距离为 $\\dfrac{3mg}{4k}$"
+      },
+      {
+        "key": "D",
+        "content_md": "释放后 N 的速度最大值为 $\\dfrac{g}{2}\\sqrt{\\dfrac{3m}{k}}$"
+      }
+    ],
+    "answer": "AD",
+    "explanation": "【详解】\n\nAB．根据题意可知，初始时弹簧处于原长，释放后瞬间，弹簧形变量不变，设释放后瞬间轻绳上的拉力大小为 $T$，对 Q、P 整体，由牛顿第二定律有 $2mg-mg=\\big(m+2m\\big)a$，对 Q，由牛顿第二定律有 $2mg-F=2ma$，联立解得 $a=\\dfrac{1}{3}g$，$F=\\dfrac{4}{3}mg$，故 A 正确，B 错误；\n\nCD．根据题意，把物块 N、P、Q 看成整体，左边受向下的 $2mg$，右边也受向下的 $2mg$，整体合力为零，由动量守恒定律有 $mv_{\\mathrm{N}}=\\big(m+2m\\big)v_{\\mathrm{PQ}}$，则有 $mv_{\\mathrm{N}}t=\\big(m+2m\\big)v_{\\mathrm{PQ}}t$，可得 $mx_{\\mathrm{N}}=\\big(m+2m\\big)x_{\\mathrm{PQ}}$，解得 $v_{\\mathrm{N}}=3v_{\\mathrm{PQ}}$，$x_{\\mathrm{N}}=3x_{\\mathrm{PQ}}$，设释放后 N 下降的最大距离为 $x_{\\mathrm{N}}=h$，则 $x_{\\mathrm{PQ}}=\\dfrac{1}{3}h$，此时弹簧形变量为 $\\Delta x_1=h+\\dfrac{1}{3}h$，由能量守恒定律有 $mgh+2mg\\cdot\\dfrac{1}{3}h-mg\\cdot\\dfrac{1}{3}h=\\dfrac{1}{2}k\\big(\\Delta x_1\\big)^2$，解得 $h=\\dfrac{3mg}{2k}$，释放后 N 的速度最大时为 $v_{\\mathrm{N}}=v_{\\mathrm{m}}$，则有 $v_{\\mathrm{PQ}}=\\dfrac{1}{3}v_{\\mathrm{N}}=\\dfrac{1}{3}v_{\\mathrm{m}}$，又有 $k\\Delta x_2=mg$，解得 $\\Delta x_2=\\dfrac{mg}{k}$，则有 $x'_{\\mathrm{N}}=\\dfrac{3mg}{4k}$，$x'_{\\mathrm{PQ}}=\\dfrac{mg}{4k}$，由能量守恒定律有 $mgx'_{\\mathrm{N}}+2mg\\cdot x'_{\\mathrm{PQ}}-mg\\cdot x'_{\\mathrm{PQ}}=\\dfrac{1}{2}k\\big(\\Delta x_2\\big)^2+\\dfrac{1}{2}mv_{\\mathrm{m}}^2+\\dfrac{1}{2}\\big(m+2m\\big)\\bigg(\\dfrac{1}{3}v_{\\mathrm{m}}\\bigg)^2$，解得 $v_{\\mathrm{m}}=\\dfrac{g}{2}\\sqrt{\\dfrac{3m}{k}}$，故 C 错误，D 正确。故选 AD。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q10-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q11",
+    "number": 11,
+    "type": "填空题",
+    "score": null,
+    "question": "某同学使用打点计时器进行“测量速度和加速度”的实验。\n\n（1）下述操作正确的是______（填正确答案标号）。\n\n（2）该同学用电源频率为 $50\\ \\mathrm{Hz}$ 的打点计时器从左至右打出如图所示的一条纸带。可用某点左右相邻点间的平均速度代表该点的瞬时速度，则 $P$ 点的瞬时速度为______$\\mathrm{m/s}$（保留三位有效数字）。\n\n（3）测得 $Q$ 点的瞬时速度 $v_Q=0.560\\ \\mathrm{m/s}$，则 $P$、$Q$ 两点间的平均加速度为______$\\mathrm{m/s^2}$（保留三位有效数字）。",
+    "options": [],
+    "answer": "（1）B　（2）$0.305$　（3）$1.28$",
+    "explanation": "【小问 1 详解】\n\n使用打点计时器时，为了使打点稳定并有效利用纸带，应先接通电源开始打点，待打点稳定后再释放纸带拉动其运动。若先拉动纸带再打点，可能导致纸上打出的点很少甚至没有点，且初始阶段打点不稳定。故选 B。\n\n【小问 2 详解】\n\n由图可知，$P$ 点左侧相邻点对应的刻度为 $x_1=2.40\\ \\mathrm{cm}$，右侧相邻点对应的刻度为 $x_2=3.62\\ \\mathrm{cm}$。$P$ 点左右相邻两点间的距离 $\\Delta x=x_2-x_1$，打点计时器电源频率为 $50\\ \\mathrm{Hz}$，打点周期 $T=0.02\\ \\mathrm{s}$，根据用某点左右相邻点间的平均速度代表该点的瞬时速度，可得 $P$ 点的瞬时速度 $v_P=\\dfrac{\\Delta x}{2T}=0.305\\ \\mathrm{m/s}$。\n\n【小问 3 详解】\n\n根据加速度定义式，$P$、$Q$ 两点间的平均加速度 $a=\\dfrac{v_Q-v_P}{10T}=\\dfrac{0.560-0.305}{0.2}\\ \\mathrm{m/s^2}\\approx1.28\\ \\mathrm{m/s^2}$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q11-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q12",
+    "number": 12,
+    "type": "填空题",
+    "score": null,
+    "question": "在电阻阻值测量中常常会用到平衡比较法。某实验小组测量待测电阻 $R_x$ 的阻值。\n\n（1）实验步骤如下：\n\n①图甲中，开关 $S_1$ 断开时灵敏电流表 G（零刻线在表盘正中间）的指针指向正中间，开关 $S_1$ 闭合时 G 指针向 $A$ 端偏转。用图乙所示的电路进行实验，开关 $S_2$ 闭合前，滑动变阻器 $R$ 的滑片应该置于______端（填“$C$”或“$D$”）。\n②图乙中，$a$、$b$、$c$ 是三个完全相同的电阻，$R_{\\mathrm{M}}$ 为电阻箱，$R_x$ 为待测电阻。闭合开关 $S_2$，调节滑动变阻器 $R$，发现灵敏电流表 G 指针向 $B$ 端偏转，则此时应调节电阻箱使 $R_{\\mathrm{M}}$ 阻值______（填“增大”或“减小”），使 G 指零（指针指向正中间）。\n③读得电阻箱 $R_{\\mathrm{M}}$ 的阻值为 $846\\Omega$，则待测电阻 $R_x$ 的阻值为______$\\Omega$。\n\n（2）当 $a$、$b$、$c$ 三个电阻不完全相同时：\n\n①用图乙所示电路按上述步骤使灵敏电流表 G 指零，读得 $R_{\\mathrm{M}}$ 的阻值记为 $R_1$，在不增加实验器材的前提下需增加实验步骤完成实验，该步骤为______（单选，填正确答案标号）。\n②按所选步骤读得 $R_{\\mathrm{M}}$ 的阻值记为 $R_2$，则待测电阻 $R_x$ 的阻值为______（用 $R_1$、$R_2$ 表示）。",
+    "options": [],
+    "answer": "（1）①$D$　②增大　③$423$　（2）①A　②$\\sqrt{R_1R_2}$",
+    "explanation": "【小问 1 详解】\n\n①[1] 为了保护灵敏电流表 G，闭合开关 $S_2$ 前，应使测量电路（电桥）两端的的电压最小，故滑片应置于 $D$ 端。\n②[2] 由题意可知，电流从 $A$ 端流入时指针向 $A$ 端偏转。图乙中 G 指针向 $B$ 端偏转，说明 $B$ 端电势高。要使 G 指零，需增大 $\\varphi_A$ 或减小 $\\varphi_B$。根据电路图可知，增大 $R_{\\mathrm{M}}$ 可使 $R_x$ 分压减小，$\\varphi_A$ 升高，故应调节电阻箱使 $R_{\\mathrm{M}}$ 阻值增大。\n③[3] 图乙为电桥电路，平衡时满足 $\\dfrac{R_x}{R_{\\mathrm{M}}}=\\dfrac{R_a}{R_{bc}}$，已知 $a$、$b$、$c$ 为三个完全相同的电阻，代入平衡条件解得 $R_x=423\\Omega$。\n\n【小问 2 详解】\n\n①[1] 当 $a$、$b$、$c$ 不完全相同时，为了消除电阻阻值不准确带来的系统误差，可采用交换法。即交换比例臂电阻的位置。原平衡条件为 $\\dfrac{R_x}{R_1}=\\dfrac{R_a}{R_{bc}}$；交换 $a$ 和 $b$、$c$ 的位置后，新平衡条件为 $\\dfrac{R_x}{R_2}=\\dfrac{R_{bc}}{R_a}$；两式相乘可消去 $R_a$ 和 $R_{bc}$，解得 $R_x=\\sqrt{R_1R_2}$。故选 A。\n②[2] 由上述分析可知 $R_x=\\sqrt{R_1R_2}$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q12-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q13",
+    "number": 13,
+    "type": "解答题",
+    "score": null,
+    "question": "某小组设计并完成了“稳定平抛水柱”实验。如图，竖直放置的储水瓶液面上方封闭少量气体，底部竖直细管甲与大气连通、水平细管乙有一阀门 $\\mathrm{K}$。初始时 $\\mathrm{K}$ 关闭，瓶内上方气体体积 $V_1=200\\ \\mathrm{mL}$，甲管内恰无水且 $A$ 端口距水面高 $h_1=20\\ \\mathrm{cm}$，乙管 $B$ 端口距水面高 $h_2=30\\ \\mathrm{cm}$；打开 $\\mathrm{K}$，水持续从乙管流出，大气通过甲管进入瓶内，当水面与甲管 $A$ 端口齐平时关闭 $\\mathrm{K}$，此时瓶内上方气体的总体积 $V_2=1510\\ \\mathrm{mL}$。已知大气压强 $p_0=1.00\\times10^5\\ \\mathrm{Pa}$、水的密度 $\\rho=1.00\\times10^3\\ \\mathrm{kg/m^3}$，重力加速度 $g$ 取 $10\\ \\mathrm{m/s^2}$，忽略温度变化与瓶体形变，气体均可视为理想气体。求：\n\n（1）初始 $\\mathrm{K}$ 关闭时，瓶内上方气体压强 $p_1$ 和乙管 $B$ 端口处压强 $p_2$；\n\n（2）在打开 $\\mathrm{K}$ 到关闭 $\\mathrm{K}$ 的过程中，进入瓶内的空气在大气压强下的体积 $\\Delta V$。",
+    "options": [],
+    "answer": "（1）$p_1=9.8\\times10^4\\ \\mathrm{Pa}$，$p_2=1.01\\times10^5\\ \\mathrm{Pa}$　（2）$\\Delta V=1314\\ \\mathrm{mL}$",
+    "explanation": "【小问 1 详解】\n\n初始 $\\mathrm{K}$ 关闭时，甲管与大气连通且管内恰无水，说明 $A$ 端口处压强等于大气压强 $p_0$。由液体压强公式可知，瓶内上方气体压强 $p_1$ 满足 $p_1+\\rho gh_1=p_0$，代入数据解得 $p_1=9.8\\times10^4\\ \\mathrm{Pa}$。\n\n乙管 $B$ 端口处压强 $p_2$ 满足 $p_2=p_1+\\rho gh_2$，代入数据解得 $p_2=1.01\\times10^5\\ \\mathrm{Pa}$。\n\n【小问 2 详解】\n\n当水面与甲管 $A$ 端口齐平时，瓶内上方气体压强等于大气压强 $p_0$。设进入瓶内的空气在大气压强下的体积为 $\\Delta V$，对瓶内原有气体和进入的空气整体应用玻意耳定律，有 $p_1V_1+p_0\\Delta V=p_0V_2$，代入数据解得 $\\Delta V=1314\\ \\mathrm{mL}$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q13-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q14",
+    "number": 14,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，某游乐场有一条滑道，由两段粗糙程度不同的直道组成，其中 $AB$ 段的长度 $l=36\\ \\mathrm{m}$、倾角为 $\\theta$，$BC$ 段水平且足够长。初始时游客甲乘滑板从 $A$ 点由静止下滑，经过 $t=6\\ \\mathrm{s}$ 到达 $B$ 点，此后进入 $BC$ 段继续滑行。游客甲和滑板的总质量 $m=60\\mathrm{kg}$，$AB$ 段、$BC$ 段滑道与滑板间的动摩擦因数分别为 $\\mu_1$、$\\mu_2$，其中 $\\mu_2=\\dfrac{1}{10}$。重力加速度 $g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin\\theta=\\dfrac{1}{3}$。游客和滑板整体视为质点，不计空气阻力及在 $B$ 点处的机械能损失。\n\n（1）求 $AB$ 段滑道与滑板间的动摩擦因数 $\\mu_1$；\n\n（2）求 $AB$ 段甲和滑板的机械能损失及动量变化量的大小；\n\n（3）当甲到达 $B$ 点时，游客乙乘同样滑板恰以 $5\\ \\mathrm{m/s}$ 的速度经过 $A$ 点下滑。求乙到达 $B$ 点时与甲的距离。",
+    "options": [],
+    "answer": "（1）$\\mu_1=\\dfrac{\\sqrt2}{10}$　（2）$2880\\ \\mathrm{J}$，$720\\ \\mathrm{kg\\cdot m/s}$　（3）$40\\ \\mathrm{m}$",
+    "explanation": "【小问 1 详解】\n\n当甲从 $A$ 点滑至 $B$ 点根据 $L=\\dfrac{1}{2}at^2$，代入数据可得 $a=2\\ \\mathrm{m/s^2}$，根据牛顿第二定律有 $mg\\sin\\theta-\\mu_1mg\\cos\\theta=ma$，又因为 $\\sin\\theta=\\dfrac{1}{3}$，所以 $\\cos\\theta=\\dfrac{2\\sqrt2}{3}$，代入数据联立可得 $\\mu_1=\\dfrac{\\sqrt2}{10}$。\n\n【小问 2 详解】\n\n甲从 $A$ 点滑至 $B$ 点损失的机械能等于这个过程中摩擦力做的功，所以有 $\\Delta E=W_f=\\mu mg\\cos\\theta\\cdot L=2880\\ \\mathrm{J}$，根据前面小问可知甲下滑的加速度为 $a=2\\ \\mathrm{m/s^2}$；根据运动学公式 $v^2=2aL$ 可得甲到达 $B$ 点的速度为 $12\\ \\mathrm{m/s}$，所以 $AB$ 段动量的变化量为 $\\Delta p=mv-0=720\\ \\mathrm{kg\\cdot m/s}$。\n\n【小问 3 详解】\n\n乙从 $A$ 滑到 $B$ 的过程根据运动学公式有 $L=v_0t'+\\dfrac{1}{2}at'^2$，代入数据解得 $t'=4\\ \\mathrm{s}$，甲在地面上做匀减速运动，根据牛顿第二定律有 $\\mu_2mg=ma_2$，可得 $a_2=1\\ \\mathrm{m/s^2}$，甲到达 $B$ 点的速度为 $v=12\\ \\mathrm{m/s}$，在 $4\\mathrm{s}$ 内甲没有停止；在 $t'=4\\mathrm{s}$ 内，甲运动的距离 $x=vt'-\\dfrac{1}{2}a_2t'^2$，代入数据解得 $x=40\\ \\mathrm{m}$，即甲乙之间的距离为 $40\\ \\mathrm{m}$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q14-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-sjqn-physics-q15",
+    "number": 15,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，垂直于 $x$ 轴的足够大绝缘薄挡板 P 紧贴平行金属板放置，挡板 P 有一小孔在原点 $O$ 处，$O$ 点到垂直于 $y$ 轴的两金属板距离相等。在 $xOy$ 平面位于 $\\big(-L,0\\big)$ 处的粒子源以速率 $v_0$ 面向内各方向发射质量为 $m$、电荷量为 $q$（$q>0$）的带电粒子。两金属板（上板为正极）间距为 $2L$，板间电压 $U$ 初始为 $\\dfrac{48mv_0^2}{25q}$。在 $xOy$ 平面 $y$ 轴右侧，圆心 $O'$ 位于 $\\big(0,\\ L\\big)$、直径在 $y$ 轴、半径为 $L$ 的半圆区域存在方向垂直于平面向里的匀强磁场，其磁感应强度大小为 $\\dfrac{mv_0}{qL}$。在 $x>L$ 处有一垂直于 $x$ 轴的固定弹性绝缘挡板 Q，粒子若碰到 Q 将发生弹性碰撞且电荷量 $q$ 不变。粒子打到金属板或挡板 P 均会被吸收，不计粒子重力及粒子间的相互作用，忽略边缘效应。（$v_0$、$m$、$q$、$L$ 均为已知量）\n\n（1）可从小孔进入磁场的粒子，求其从 $O$ 点处射入磁场速度方向与 $x$ 轴正向夹角的正弦值；\n\n（2）粒子从磁场射出后与挡板 Q 发生碰撞，求其再次射入磁场到达挡板 P 上位置的 $y$ 坐标；\n\n（3）若仅改变电压 $U$ 的大小（$U>0$），在不同电压下，粒子源发射的所有粒子均无法打到挡板 P 右面有 1 个撞击点或 2 个撞击点，求以上三种情况分别对应的电压取值范围（用已知量 $v_0$、$m$、$q$ 表示）。",
+    "options": [],
+    "answer": "（1）$0.6$ 或 $0.8$　（2）$\\dfrac{2}{5}L$ 或 $\\dfrac{4}{5}L$　（3）$U>\\dfrac{2mv_0^2}{q}$ 时无粒子能到达 $O$ 点，均无法打到 P 右侧面；当 $0<U<\\dfrac{16mv_0^2}{17q}$ 时仅 $\\theta_1$ 粒子能进入磁场，1 个撞击点；当 $\\dfrac{16mv_0^2}{17q}\\leq U<\\dfrac{2mv_0^2}{q}$ 时两粒子均能进入且撞击点不同，2 个撞击点；当 $U=\\dfrac{2mv_0^2}{q}$ 时两粒子轨迹重合，1 个撞击点",
+    "explanation": "【小问 1 详解】\n\n粒子在电场中做类斜抛运动，设粒子初速度方向与 $x$ 轴夹角为 $\\theta$，加速度 $a=\\dfrac{qU}{m\\big(2L\\big)}=\\dfrac{24v_0^2}{25L}$，方向沿 $y$ 轴正方向。粒子从 $\\big(-L,0\\big)$ 运动到 $\\big(0,0\\big)$，水平方向 $L=v_0\\cos\\theta\\cdot t$，竖直方向 $0=-v_0\\sin\\theta\\cdot t+\\dfrac{1}{2}at^2$，联立解得 $v_0^2\\sin\\big(2\\theta\\big)=aL=\\dfrac{24}{25}v_0^2$，即 $\\sin\\big(2\\theta\\big)=\\dfrac{qU}{2mv_0^2}=\\dfrac{24}{25}$。在 $O$ 点，$v_x=v_0\\cos\\theta$，$v_y=-v_0\\sin\\theta+at=v_0\\sin\\theta$，设射入磁场速度方向与 $x$ 轴夹角为 $\\beta$，则 $\\tan\\beta=\\dfrac{v_y}{v_x}=\\tan\\theta$，即 $\\beta=\\theta$，根据 $\\sin\\big(2\\beta\\big)=\\dfrac{24}{25}$，$\\sin^2\\beta+\\cos^2\\beta=1$，解得 $\\sin\\beta=0.6$ 或 $\\sin\\beta=0.8$。\n\n【小问 2 详解】\n\n粒子在磁场中做匀速圆周运动，半径 $R=\\dfrac{mv_0}{qB}=L$，磁场区域半径也为 $L$。由几何关系，粒子从 $O$ 点射入，必从磁场边界另一点射出，且射出速度方向水平向右，射出点纵坐标 $y_{出}=L\\big(1-\\cos\\alpha\\big)$，当 $\\sin\\alpha=\\dfrac{3}{5}$ 时，$\\cos\\alpha=\\dfrac{4}{5}$，$y_{出}=\\dfrac{L}{5}$；当 $\\sin\\alpha=\\dfrac{4}{5}$ 时，$\\cos\\alpha=\\dfrac{3}{5}$，$y_{出}=\\dfrac{2L}{5}$。粒子与 Q 板弹性碰撞后沿 $x$ 轴负方向返回，再次进入磁场。由对称性及圆周运动几何关系，粒子再次打到挡板 P 上的位置纵坐标 $y=2y_{出}$，故 $y$ 坐标为 $\\dfrac{2}{5}L$ 或 $\\dfrac{4}{5}L$。\n\n【小问 3 详解】\n\n根据（1）可知 $\\sin\\big(2\\theta\\big)=\\dfrac{qU}{2mv_0^2}=\\dfrac{24}{25}$，设 $k=\\dfrac{qU}{2mv_0^2}$。粒子能到达 $O$ 点需满足 $\\sin\\big(2\\theta\\big)=k$，即 $k\\leq1$，$U\\leq\\dfrac{2mv_0^2}{q}$；若 $U>\\dfrac{2mv_0^2}{q}$，则 $k>1$，无粒子能到达 $O$ 点，均无法打到 P 右侧面。当 $U\\leq\\dfrac{2mv_0^2}{q}$ 时，存在两个发射角 $\\theta_1,\\theta_2$（假设 $\\theta_2$ 大于 $\\theta_1$）。粒子在电场中不撞板条件为 $\\big|y_{\\min}\\big|\\leq L$，由（1）可知，粒子刚好到达上极板的临界，根据逆向看，类平抛运动速度偏转角是位移偏转角正切值的 2 倍，可知，此时 $\\tan\\theta=2\\times\\dfrac{L}{\\frac{L}{2}}=4$，根据数学关系可知此时 $\\sin\\theta=\\dfrac{4\\sqrt{17}}{17}$，$\\cos\\theta=\\dfrac{\\sqrt{17}}{17}$，解得对于 $\\theta_2$ 需 $k=\\sin\\big(2\\theta\\big)\\geq\\dfrac{8}{17}$，即 $U\\geq\\dfrac{16mv_0^2}{17q}$，此时 $\\theta_2$ 对应粒子轨迹刚好与上极板相磋。\n\n综上所述，当 $0<U<\\dfrac{16mv_0^2}{17q}$ 时，仅 $\\theta_1$ 粒子能进入磁场，1 个撞击点；当 $\\dfrac{16mv_0^2}{17q}\\leq U<\\dfrac{2mv_0^2}{q}$ 时，两粒子均能进入且撞击点不同，2 个撞击点；当 $U=\\dfrac{2mv_0^2}{q}$ 时，两粒子轨迹重合，1 个撞击点；当 $U>\\dfrac{2mv_0^2}{q}$，则 $k>1$，无粒子能到达 $O$ 点，均无法打到 P 右侧面。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q15-fig1.png",
+        "label": "试题配图"
+      }
+    ],
+    "answer_figures": [
+      {
+        "src": "assets/figures/q15-ans1.png",
+        "label": "解析图1"
+      },
+      {
+        "src": "assets/figures/q15-ans2.png",
+        "label": "解析图2"
+      },
+      {
+        "src": "assets/figures/q15-ans3.png",
+        "label": "解析图3"
+      },
+      {
+        "src": "assets/figures/q15-ans4.png",
+        "label": "解析图4"
+      }
+    ]
+  }
+]

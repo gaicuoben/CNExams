@@ -1,0 +1,27 @@
+{
+  "id": "gaokao-2026-sichuan-biology",
+  "title": "2026 四川高考生物",
+  "exam": "高考",
+  "year": 2026,
+  "province": "四川",
+  "subject": "生物",
+  "question_count": 20,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "双源：题干←四川空白卷，答案/解析←四川解析卷"
+  },
+  "updated_at": "2026-12-10"
+}

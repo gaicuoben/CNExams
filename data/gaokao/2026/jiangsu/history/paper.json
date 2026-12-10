@@ -1,0 +1,27 @@
+{
+  "id": "gaokao-2026-jiangsu-history",
+  "title": "2026 江苏高考历史",
+  "exam": "高考",
+  "year": 2026,
+  "province": "江苏",
+  "subject": "历史",
+  "question_count": 20,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "2026高考历史双源清洗：题干←江苏卷空白卷，答案/解析←江苏卷解析卷；材料题按完整材料及小问保持同题"
+  },
+  "updated_at": "2026-12-10"
+}

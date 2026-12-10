@@ -1,0 +1,27 @@
+{
+  "id": "gaokao-2026-shandong-biology",
+  "title": "2026 山东高考生物",
+  "exam": "高考",
+  "year": 2026,
+  "province": "山东",
+  "subject": "生物",
+  "question_count": 25,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "双源清洗：题干←山东空白卷，答案/解析←山东解析卷"
+  },
+  "updated_at": "2026-12-10"
+}

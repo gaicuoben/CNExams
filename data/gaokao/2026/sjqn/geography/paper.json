@@ -1,0 +1,27 @@
+{
+  "id": "gaokao-2026-sjqn-geography",
+  "title": "2026 陕晋青宁高考地理",
+  "exam": "高考",
+  "year": 2026,
+  "province": "陕晋青宁",
+  "subject": "地理",
+  "question_count": 10,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "2026高考地理双源清洗：题干←陕晋青宁卷空白卷，答案/解析←陕晋青宁卷解析卷；材料题按完整材料及小问保持同题；共享材料的选择题小组按材料级整题合并，小问、选项、答案、解析同题"
+  },
+  "updated_at": "2026-12-10"
+}

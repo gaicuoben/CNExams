@@ -1,0 +1,27 @@
+{
+  "id": "gaokao-2026-hljlm-physics",
+  "title": "2026 黑吉辽蒙高考物理",
+  "exam": "高考",
+  "year": 2026,
+  "province": "黑吉辽蒙",
+  "subject": "物理",
+  "question_count": 15,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "双源重跑：题干←空白卷，答案/解析←解析卷"
+  },
+  "updated_at": "2026-12-10"
+}

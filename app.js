@@ -16,6 +16,13 @@
   };
 
   const elements = {
+    catalogView: document.getElementById('catalogView'),
+    paperView: document.getElementById('paperView'),
+    catalogYears: document.getElementById('catalogYears'),
+    catalogSummary: document.getElementById('catalogSummary'),
+    totalDatasets: document.getElementById('totalDatasets'),
+    totalQuestions: document.getElementById('totalQuestions'),
+    totalYears: document.getElementById('totalYears'),
     datasetSelect: document.getElementById('datasetSelect'),
     datasetEyebrow: document.getElementById('datasetEyebrow'),
     datasetTitle: document.getElementById('datasetTitle'),
@@ -96,6 +103,98 @@
       };
       document.body.append(script);
     });
+  }
+
+  function showCatalog() {
+    elements.catalogView.hidden = false;
+    elements.paperView.hidden = true;
+    document.title = 'CNExams · 中高考真题数据集';
+    elements.footerDataset.textContent = '按年份与地区浏览中高考真题';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function showPaper() {
+    elements.catalogView.hidden = true;
+    elements.paperView.hidden = false;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function renderCatalog() {
+    const datasets = catalog.datasets.slice().sort((a, b) => b.year - a.year || a.province.localeCompare(b.province, 'zh-CN'));
+    const years = [...new Set(datasets.map((item) => item.year))];
+    const totalQuestions = datasets.reduce((total, item) => total + item.question_count, 0);
+
+    elements.totalDatasets.textContent = String(datasets.length);
+    elements.totalQuestions.textContent = String(totalQuestions);
+    elements.totalYears.textContent = String(years.length);
+    elements.catalogSummary.textContent = `${datasets.length} 套试卷 · ${totalQuestions} 道题 · ${years.length} 个年份`;
+    elements.catalogYears.replaceChildren();
+
+    for (const year of years) {
+      const yearDatasets = datasets.filter((item) => item.year === year);
+      const yearSection = document.createElement('section');
+      yearSection.className = 'year-section';
+
+      const yearLabel = document.createElement('div');
+      yearLabel.className = 'year-label';
+      const yearTitle = document.createElement('strong');
+      yearTitle.textContent = String(year);
+      const yearCount = document.createElement('span');
+      yearCount.textContent = `${yearDatasets.length} 套试卷`;
+      yearLabel.append(yearTitle, yearCount);
+
+      const regionList = document.createElement('div');
+      regionList.className = 'region-list';
+      const regions = [...new Set(yearDatasets.map((item) => item.province))];
+
+      for (const region of regions) {
+        const regionDatasets = yearDatasets.filter((item) => item.province === region);
+        const regionSection = document.createElement('section');
+        regionSection.className = 'region-section';
+
+        const regionName = document.createElement('div');
+        regionName.className = 'region-name';
+        regionName.textContent = region;
+
+        const paperGrid = document.createElement('div');
+        paperGrid.className = 'paper-grid';
+
+        for (const entry of regionDatasets) {
+          const card = document.createElement('a');
+          card.className = 'paper-card-link';
+          card.href = `#dataset=${encodeURIComponent(entry.id)}&q=1`;
+
+          const top = document.createElement('div');
+          top.className = 'paper-card-top';
+          const subject = document.createElement('span');
+          subject.className = 'paper-card-subject';
+          subject.textContent = entry.subject;
+          const count = document.createElement('span');
+          count.className = 'paper-card-count';
+          count.textContent = `${entry.question_count} 题`;
+          top.append(subject, count);
+
+          const body = document.createElement('div');
+          const title = document.createElement('h3');
+          title.textContent = entry.title;
+          const description = document.createElement('p');
+          description.textContent = `${entry.exam} · ${entry.province} · ${entry.subject}`;
+          body.append(title, description);
+
+          const action = document.createElement('span');
+          action.className = 'paper-card-action';
+          action.textContent = '进入逐题浏览 →';
+          card.append(top, body, action);
+          paperGrid.append(card);
+        }
+
+        regionSection.append(regionName, paperGrid);
+        regionList.append(regionSection);
+      }
+
+      yearSection.append(yearLabel, regionList);
+      elements.catalogYears.append(yearSection);
+    }
   }
 
   function renderDatasetHeader() {
@@ -334,6 +433,8 @@
       initLinks();
       renderQuestion();
       setView('question');
+      showPaper();
+      updateHash();
     } finally {
       elements.datasetSelect.disabled = false;
     }
@@ -366,8 +467,21 @@
   });
 
   window.addEventListener('load', typesetMath);
+  window.addEventListener('hashchange', () => {
+    const hash = parseHash();
+    if (hash.dataset) {
+      loadDataset(hash.dataset, Number(hash.q) || 1);
+    } else {
+      showCatalog();
+    }
+  });
 
   initDatasetSelect();
+  renderCatalog();
   const hash = parseHash();
-  loadDataset(hash.dataset ?? catalog.datasets[0].id, Number(hash.q) || 1);
+  if (hash.dataset) {
+    loadDataset(hash.dataset, Number(hash.q) || 1);
+  } else {
+    showCatalog();
+  }
 })();

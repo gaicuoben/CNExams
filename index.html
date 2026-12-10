@@ -17,7 +17,7 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="CNExams 首页">
+    <a class="brand" href="#catalog" aria-label="CNExams 首页">
       <span class="brand-mark" aria-hidden="true">CN</span>
       <span>
         <strong>CNExams</strong>
@@ -25,13 +25,38 @@
       </span>
     </a>
     <nav class="header-nav" aria-label="主导航">
-      <a href="#dataset">数据集</a>
+      <a href="#catalog">数据集</a>
       <a href="data/catalog.json" target="_blank" rel="noopener">目录 JSON</a>
       <a href="https://github.com/Chengchengya/CNExams" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
 
   <main>
+    <section class="catalog-view" id="catalogView">
+      <div class="catalog-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CNEXAMS · OPEN EXAM DATASET</p>
+          <h1>按年份与地区浏览真题</h1>
+          <p class="hero-description">结构化收录中高考真题、选项、答案、解析、配图与原卷文件。选择地区和试卷后，再进入逐题浏览。</p>
+        </div>
+        <div class="hero-stats" aria-label="数据集总览">
+          <div><strong id="totalDatasets">0</strong><span>套试卷</span></div>
+          <div><strong id="totalQuestions">0</strong><span>道题目</span></div>
+          <div><strong id="totalYears">0</strong><span>个年份</span></div>
+        </div>
+      </div>
+      <div class="catalog-heading">
+        <div>
+          <p class="eyebrow">DATASET CATALOG</p>
+          <h2>数据集目录</h2>
+        </div>
+        <span class="muted" id="catalogSummary"></span>
+      </div>
+      <div id="catalogYears" class="catalog-years"></div>
+    </section>
+
+    <div id="paperView" hidden>
+    <a class="back-link" href="#catalog">← 返回数据集目录</a>
     <section class="hero" id="dataset">
       <div class="hero-copy">
         <p class="eyebrow" id="datasetEyebrow">2026 GAOKAO · GUANGDONG · CHEMISTRY</p>
@@ -142,6 +167,7 @@
         </section>
       </article>
     </section>
+    </div>
   </main>
 
   <footer class="site-footer">

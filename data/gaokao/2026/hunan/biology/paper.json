@@ -1,0 +1,27 @@
+{
+  "id": "gaokao-2026-hunan-biology",
+  "title": "2026 湖南高考生物",
+  "exam": "高考",
+  "year": 2026,
+  "province": "湖南",
+  "subject": "生物",
+  "question_count": 21,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "双源清洗：题干←湖南空白卷，答案/解析←湖南解析卷"
+  },
+  "updated_at": "2026-12-10"
+}

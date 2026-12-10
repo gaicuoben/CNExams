@@ -1,0 +1,27 @@
+{
+  "id": "gaokao-2026-yunnan-geography",
+  "title": "2026 云南高考地理",
+  "exam": "高考",
+  "year": 2026,
+  "province": "云南",
+  "subject": "地理",
+  "question_count": 9,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "2026高考地理双源清洗：题干←空白卷，答案/解析←解析卷；共享材料选择题按材料组合并为一道大题，材料只出现一次，组内小问/选项/答案/解析按原题号完整保留"
+  },
+  "updated_at": "2026-12-10"
+}
