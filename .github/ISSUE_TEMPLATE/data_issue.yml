@@ -1,0 +1,40 @@
+name: 题目数据问题
+description: 报告题目缺失、错误、争议或授权问题
+title: "[Data] "
+labels: ["data"]
+body:
+  - type: input
+    id: question-id
+    attributes:
+      label: 题目 ID
+      description: 请提供题目 ID 或文件路径。
+    validations:
+      required: true
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: 问题类型
+      options:
+        - 题干错误
+        - 答案错误
+        - 解析错误
+        - 图形缺失
+        - 来源或授权问题
+        - 重复题目
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 详细说明
+      description: 请说明问题、依据和建议修正方式。
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 来源或授权依据
+      description: 如适用，请提供官方链接、文件或其他依据。
+    validations:
+      required: false

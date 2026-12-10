@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Chengchengya/CNExams/main/schema/question.schema.json",
+  "title": "CNExams Question",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "exam",
+    "year",
+    "province",
+    "subject",
+    "question_type",
+    "content_md",
+    "options",
+    "answer",
+    "analysis",
+    "figures",
+    "knowledge_points",
+    "difficulty",
+    "source",
+    "quality"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{2,127}$"},
+    "exam": {"type": "string", "minLength": 1},
+    "year": {"type": "integer", "minimum": 1949, "maximum": 2100},
+    "province": {"type": "string", "minLength": 1},
+    "subject": {"type": "string", "minLength": 1},
+    "question_type": {"type": "string", "minLength": 1},
+    "content_md": {"type": "string", "minLength": 1},
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "content_md"],
+        "properties": {
+          "key": {"type": "string", "minLength": 1},
+          "content_md": {"type": "string"}
+        }
+      }
+    },
+    "answer": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["value", "source"],
+      "properties": {
+        "value": {"type": ["string", "number", "array"]},
+        "source": {"enum": ["official", "teacher", "publisher", "unknown"]}
+      }
+    },
+    "analysis": {"type": ["string", "null"]},
+    "figures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "path", "alt", "source"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "path": {"type": "string", "minLength": 1},
+          "alt": {"type": "string"},
+          "source": {"enum": ["original", "official", "transcribed", "unknown"]}
+        }
+      }
+    },
+    "knowledge_points": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "difficulty": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "source_type", "license_status"],
+      "properties": {
+        "url": {"type": "string", "format": "uri"},
+        "source_type": {"enum": ["official", "scan", "transcribed", "synthetic"]},
+        "license_status": {"enum": ["authorized", "unknown", "restricted"]},
+        "title": {"type": ["string", "null"]},
+        "accessed_at": {"type": ["string", "null"], "format": "date"}
+      }
+    },
+    "quality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ocr_confidence", "review_status"],
+      "properties": {
+        "ocr_confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "review_status": {"enum": ["pending", "reviewed", "disputed"]},
+        "reviewed_by": {"type": ["string", "null"]},
+        "notes": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

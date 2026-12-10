@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and coverage
+build/
+dist/
+.coverage
+htmlcov/
+
+# Local data and credentials
+.env
+.env.*
+*.local
+raw-private/
+credentials/
+secrets/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Archives
+*.zip
+*.7z
+*.tar
+*.tar.gz

@@ -1,0 +1,26 @@
+name: 工具或数据错误
+description: 报告脚本、校验器或示例数据的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请说明预期行为和实际行为。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 请提供命令、输入文件结构或最小示例。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行环境
+      description: Python 版本、操作系统等。
+    validations:
+      required: false
