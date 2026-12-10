@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Chengchengya/CNExams/main/schema/paper.schema.json",
+  "title": "CNExams Paper",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "exam",
+    "year",
+    "province",
+    "subject",
+    "question_count",
+    "originals",
+    "source",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{2,127}$"},
+    "title": {"type": "string", "minLength": 1},
+    "exam": {"type": "string", "minLength": 1},
+    "year": {"type": "integer", "minimum": 1949, "maximum": 2100},
+    "province": {"type": "string", "minLength": 1},
+    "subject": {"type": "string", "minLength": 1},
+    "question_count": {"type": "integer", "minimum": 0},
+    "originals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "format", "path"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "format": {"enum": ["pdf", "doc", "docx"]},
+          "path": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "license_status", "note"],
+      "properties": {
+        "type": {"type": "string", "minLength": 1},
+        "license_status": {"enum": ["authorized", "unknown", "restricted"]},
+        "note": {"type": "string"}
+      }
+    },
+    "updated_at": {"type": "string", "format": "date"}
+  }
+}

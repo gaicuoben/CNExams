@@ -1,106 +1,76 @@
-# 题目数据 Schema
+# 数据 Schema
 
-CNExams 使用 JSONL 作为主要交换格式：每行一个完整 JSON 对象。机器可读定义见 [`schema/question.schema.json`](../schema/question.schema.json)。
+CNExams 的数据按“试卷 → 题目 → 资源”组织。所有路径均为相对路径。
 
-## 顶层字段
-
-| 字段 | 类型 | 说明 |
-|---|---|---|
-| `schema_version` | string | 当前为 `1.0` |
-| `id` | string | 仓库内唯一、稳定的题目 ID |
-| `exam` | string | 中考、高考、模考、会考等 |
-| `year` | integer | 考试年份 |
-| `province` | string | 省份或命题区域 |
-| `subject` | string | 学科 |
-| `question_type` | string | 选择题、填空题、解答题等 |
-| `content_md` | string | Markdown 题干，公式使用 `$...$` 或 `$$...$$` |
-| `options` | array | 选项列表；非选择题可为空 |
-| `answer` | object/null | 结构化答案；未知时为 `null` |
-| `analysis` | string/null | 解析；未知时为 `null` |
-| `figures` | array | 配图元数据 |
-| `knowledge_points` | array[string] | 知识点标签 |
-| `difficulty` | number/null | 可选的 0～1 难度值 |
-| `source` | object | 来源与授权信息 |
-| `quality` | object | OCR 与人工复核状态 |
-
-## 选项
+## 试卷元数据：`paper.json`
 
 ```json
 {
-  "key": "A",
-  "content_md": "$2$"
+  "id": "gaokao-2026-guangdong-chemistry",
+  "title": "2026 广东高考化学",
+  "exam": "高考",
+  "year": 2026,
+  "province": "广东",
+  "subject": "化学",
+  "question_count": 20,
+  "originals": [
+    {"title": "空白卷", "format": "pdf", "path": "originals/blank.pdf"},
+    {"title": "解析卷", "format": "pdf", "path": "originals/solutions.pdf"}
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "由仓库所有者提供并确认纳入 CNExams 项目。"
+  },
+  "updated_at": "2026-12-10"
 }
 ```
 
-选项应按原卷顺序排列。图形选项应通过 `figures` 建立关联。
+机器可读定义见 [`schema/paper.schema.json`](../schema/paper.schema.json)。
 
-## 答案
+## 题目：`questions.json`
 
 ```json
 {
-  "value": "B",
-  "source": "official"
+  "id": "gaokao-2026-guangdong-chemistry-q01",
+  "number": 1,
+  "type": "选择题",
+  "question": "题干文本",
+  "answer": "A",
+  "explanation": "解析文本",
+  "question_page": 2,
+  "answer_page": 3,
+  "question_image": "assets/questions/q01.jpg",
+  "answer_image": "assets/answers/q01.jpg",
+  "figures": [
+    {"src": "assets/extracted/img-000.jpg", "label": "题目配图"}
+  ],
+  "answer_figures": [
+    {"src": "assets/answer-originals/q01-img-01.jpg", "label": "解析配图"}
+  ]
 }
 ```
 
-`source` 可选值：
+机器可读定义见 [`schema/question.schema.json`](../schema/question.schema.json)。
 
-- `official`：官方答案；
-- `teacher`：教师复核答案；
-- `publisher`：教辅或出版社答案；
-- `unknown`：来源不明。
+## 路径规则
 
-没有可靠答案时应使用 `null`，不要猜测。
+- 只能使用相对路径。
+- 不能以 `/` 开头。
+- 不能包含 `..`。
+- 图片建议使用 `.jpg`、`.png`、`.webp` 或 `.svg`。
+- 原卷使用 `.pdf`、`.doc` 或 `.docx`。
+- 文件名建议使用 ASCII，避免静态部署时的 URL 编码问题。
 
-## 配图
+## 浏览器数据：`data.js`
 
-```json
-{
-  "id": "fig-0001",
-  "path": "figures/sample-math-2026-0001-1.png",
-  "alt": "函数图像",
-  "source": "original"
-}
+`data.js` 与 `questions.json`、`paper.json` 内容一致，只改变包装形式：
+
+```js
+window.CNEXAMS_DATASET = {
+  "paper": {},
+  "questions": []
+};
 ```
 
-图片文件应与数据分开管理，并确认再分发授权。`source` 可选值包括 `original`、`official`、`transcribed`、`unknown`。
-
-## 来源
-
-```json
-{
-  "url": "https://example.com/source",
-  "source_type": "synthetic",
-  "license_status": "authorized",
-  "title": "人工构造示例",
-  "accessed_at": "2026-12-10"
-}
-```
-
-真实题目必须填写可追溯来源。`license_status` 的规则见 [数据与授权政策](data-policy.md)。
-
-## 质量状态
-
-```json
-{
-  "ocr_confidence": 1.0,
-  "review_status": "reviewed",
-  "reviewed_by": "maintainer",
-  "notes": null
-}
-```
-
-`review_status` 可选值：
-
-- `pending`：待复核；
-- `reviewed`：已完成人工复核；
-- `disputed`：存在争议，需要进一步处理。
-
-## 校验
-
-```bash
-python tools/validate.py data/samples/sample.jsonl
-python tools/validate.py --require-authorized path/to/data.jsonl
-```
-
-`--require-authorized` 会拒绝 `license_status` 不是 `authorized` 的记录，适合发布前检查。
+这样页面在 `file://` 协议下也能直接加载数据。更新数据时必须同步更新 `questions.json`、`paper.json` 和 `data.js`。

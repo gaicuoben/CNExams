@@ -1,4 +1,4 @@
-name: Validate data and tools
+name: Validate static data
 
 on:
   push:
@@ -17,5 +17,44 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run checks
-        run: make check
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check data/gaokao/2026/guangdong/chemistry/data.js
+
+      - name: Validate JSON and relative resources
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path.cwd()
+          catalog = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))
+          assert catalog["datasets"], "catalog must contain at least one dataset"
+
+          for entry in catalog["datasets"]:
+              dataset_dir = root / "data" / entry["path"]
+              paper = json.loads((dataset_dir / "paper.json").read_text(encoding="utf-8"))
+              questions = json.loads((dataset_dir / "questions.json").read_text(encoding="utf-8"))
+              assert paper["question_count"] == len(questions), entry["id"]
+              assert len({q["id"] for q in questions}) == len(questions), entry["id"]
+
+              paths = [item["path"] for item in paper["originals"]]
+              for question in questions:
+                  paths.extend([question["question_image"], question["answer_image"]])
+                  paths.extend(item["src"] for item in question["figures"])
+                  paths.extend(item["src"] for item in question["answer_figures"])
+
+              for relative in paths:
+                  path = Path(relative)
+                  assert not path.is_absolute(), f"absolute path: {relative}"
+                  assert ".." not in path.parts, f"parent path: {relative}"
+                  assert (dataset_dir / path).is_file(), f"missing resource: {dataset_dir / relative}"
+
+          print(f"OK: {len(catalog['datasets'])} dataset(s), all relative resources resolved")
+          PY

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CNExams 中高考真题结构化数据集：2026 广东高考化学 20 题，含答案、解析、配图与原卷 PDF。">
+  <title>CNExams · 2026 广东高考化学</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="CNExams 首页">
+      <span class="brand-mark" aria-hidden="true">CN</span>
+      <span>
+        <strong>CNExams</strong>
+        <small>中高考真题数据集</small>
+      </span>
+    </a>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="#dataset">数据集</a>
+      <a href="data/catalog.json" target="_blank" rel="noopener">目录 JSON</a>
+      <a href="https://github.com/Chengchengya/CNExams" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="dataset">
+      <div class="hero-copy">
+        <p class="eyebrow">2026 GAOKAO · GUANGDONG · CHEMISTRY</p>
+        <h1>2026 广东高考化学</h1>
+        <p class="hero-description">完整收录 20 道题的结构化题干、参考答案、逐题解析、题目配图与原卷 PDF。所有资源均使用站内相对路径，可直接静态部署。</p>
+        <div class="hero-actions">
+          <a class="button primary" id="blankPaperLink" href="#" target="_blank" rel="noopener">下载空白卷 PDF</a>
+          <a class="button secondary" id="solutionPaperLink" href="#" target="_blank" rel="noopener">下载解析卷 PDF</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="数据集统计">
+        <div><strong id="questionCount">20</strong><span>题目</span></div>
+        <div><strong id="figureCount">0</strong><span>配图</span></div>
+        <div><strong>2</strong><span>原卷 PDF</span></div>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="试题浏览">
+      <aside class="sidebar">
+        <div class="sidebar-heading">
+          <div>
+            <p class="eyebrow">QUESTION INDEX</p>
+            <h2>题目导航</h2>
+          </div>
+          <span class="count-badge" id="visibleCount">20</span>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="搜索题干、答案或解析" autocomplete="off">
+        </label>
+        <nav id="questionList" class="question-list" aria-label="题目列表"></nav>
+      </aside>
+
+      <article class="viewer">
+        <div class="viewer-toolbar">
+          <div class="tabs" role="tablist" aria-label="视图切换">
+            <button class="tab active" type="button" role="tab" aria-selected="true" data-view="question">题目</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-view="analysis">答案与解析</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-view="compare">原卷对照</button>
+          </div>
+          <div class="pager">
+            <button id="prevButton" type="button" aria-label="上一题">←</button>
+            <span id="pageIndicator">1 / 20</span>
+            <button id="nextButton" type="button" aria-label="下一题">→</button>
+          </div>
+        </div>
+
+        <div class="question-heading">
+          <div class="question-meta">
+            <span class="pill" id="questionType">选择题</span>
+            <span class="muted" id="questionPages"></span>
+          </div>
+          <h2 id="questionTitle">第 1 题</h2>
+        </div>
+
+        <section class="pane active" id="pane-question" role="tabpanel">
+          <div class="paper-card">
+            <h3>题干</h3>
+            <div id="questionText" class="rich-text"></div>
+          </div>
+          <div id="questionFigures" class="figure-grid"></div>
+          <figure class="page-preview" id="questionPageFigure" hidden>
+            <figcaption>原卷题目页</figcaption>
+            <img id="questionPageImage" alt="原卷题目页">
+          </figure>
+        </section>
+
+        <section class="pane" id="pane-analysis" role="tabpanel" hidden>
+          <div class="answer-card">
+            <span>参考答案</span>
+            <strong id="answerText"></strong>
+          </div>
+          <div class="paper-card">
+            <h3>逐题解析</h3>
+            <div id="explanationText" class="rich-text"></div>
+          </div>
+          <div id="answerFigures" class="figure-grid"></div>
+          <figure class="page-preview" id="answerPageFigure" hidden>
+            <figcaption>原卷解析页</figcaption>
+            <img id="answerPageImage" alt="原卷解析页">
+          </figure>
+        </section>
+
+        <section class="pane compare-pane" id="pane-compare" role="tabpanel" hidden>
+          <div class="compare-grid">
+            <figure>
+              <figcaption>题目页 · 第 <span id="compareQuestionPage"></span> 页</figcaption>
+              <img id="compareQuestionImage" alt="题目页面对照图">
+            </figure>
+            <figure>
+              <figcaption>解析页 · 第 <span id="compareAnswerPage"></span> 页</figcaption>
+              <img id="compareAnswerImage" alt="解析页面对照图">
+            </figure>
+          </div>
+        </section>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>CNExams · 结构化真题数据</span>
+    <span>2026 广东高考化学 · 20 题 · 静态前端</span>
+  </footer>
+
+  <script src="data/gaokao/2026/guangdong/chemistry/data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

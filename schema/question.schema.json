@@ -5,91 +5,52 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "schema_version",
     "id",
-    "exam",
-    "year",
-    "province",
-    "subject",
-    "question_type",
-    "content_md",
-    "options",
+    "number",
+    "type",
+    "question",
     "answer",
-    "analysis",
+    "explanation",
+    "question_page",
+    "answer_page",
+    "question_image",
+    "answer_image",
     "figures",
-    "knowledge_points",
-    "difficulty",
-    "source",
-    "quality"
+    "answer_figures"
   ],
   "properties": {
-    "schema_version": {"const": "1.0"},
     "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{2,127}$"},
-    "exam": {"type": "string", "minLength": 1},
-    "year": {"type": "integer", "minimum": 1949, "maximum": 2100},
-    "province": {"type": "string", "minLength": 1},
-    "subject": {"type": "string", "minLength": 1},
-    "question_type": {"type": "string", "minLength": 1},
-    "content_md": {"type": "string", "minLength": 1},
-    "options": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": ["key", "content_md"],
-        "properties": {
-          "key": {"type": "string", "minLength": 1},
-          "content_md": {"type": "string"}
-        }
-      }
-    },
-    "answer": {
-      "type": ["object", "null"],
-      "additionalProperties": false,
-      "required": ["value", "source"],
-      "properties": {
-        "value": {"type": ["string", "number", "array"]},
-        "source": {"enum": ["official", "teacher", "publisher", "unknown"]}
-      }
-    },
-    "analysis": {"type": ["string", "null"]},
+    "number": {"type": "integer", "minimum": 1},
+    "type": {"type": "string", "minLength": 1},
+    "question": {"type": "string", "minLength": 1},
+    "answer": {"type": "string"},
+    "explanation": {"type": "string"},
+    "question_page": {"type": "integer", "minimum": 1},
+    "answer_page": {"type": "integer", "minimum": 1},
+    "question_image": {"type": "string", "minLength": 1},
+    "answer_image": {"type": "string", "minLength": 1},
     "figures": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "path", "alt", "source"],
+        "required": ["src", "label"],
         "properties": {
-          "id": {"type": "string", "minLength": 1},
-          "path": {"type": "string", "minLength": 1},
-          "alt": {"type": "string"},
-          "source": {"enum": ["original", "official", "transcribed", "unknown"]}
+          "src": {"type": "string", "minLength": 1},
+          "label": {"type": "string"}
         }
       }
     },
-    "knowledge_points": {"type": "array", "items": {"type": "string", "minLength": 1}},
-    "difficulty": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
-    "source": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["url", "source_type", "license_status"],
-      "properties": {
-        "url": {"type": "string", "format": "uri"},
-        "source_type": {"enum": ["official", "scan", "transcribed", "synthetic"]},
-        "license_status": {"enum": ["authorized", "unknown", "restricted"]},
-        "title": {"type": ["string", "null"]},
-        "accessed_at": {"type": ["string", "null"], "format": "date"}
-      }
-    },
-    "quality": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["ocr_confidence", "review_status"],
-      "properties": {
-        "ocr_confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
-        "review_status": {"enum": ["pending", "reviewed", "disputed"]},
-        "reviewed_by": {"type": ["string", "null"]},
-        "notes": {"type": ["string", "null"]}
+    "answer_figures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["src", "label"],
+        "properties": {
+          "src": {"type": "string", "minLength": 1},
+          "label": {"type": "string"}
+        }
       }
     }
   }

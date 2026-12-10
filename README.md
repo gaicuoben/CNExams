@@ -1,65 +1,95 @@
 # CNExams
 
-> 可追溯、可校验、开放维护的中高考真题结构化数据集与处理工具。
+> 纯前端中高考真题数据集：结构化题干、答案、解析、配图与原卷 PDF/Word。
 
-CNExams 致力于把分散在中考、高考、模考与会考试卷中的题目，整理为统一、可验证、可追溯的结构化数据。项目关注的不只是“收集题目”，还包括来源记录、授权状态、公式与图形表示、答案依据、人工复核和版本发布。
+CNExams 以真题数据本身为核心，使用 HTML、CSS、JavaScript 构建静态浏览页面，无后端、无构建步骤、无运行时依赖。所有图片和原卷均使用数据集内的相对路径，可直接部署到 GitHub Pages、Cloudflare Pages、Netlify 或任意静态服务器。
 
-## 项目状态
+## 当前数据
 
-当前处于 **v0.1 初始化阶段**：
+| 考试 | 年份 | 地区 | 学科 | 题数 | 原卷 |
+|---|---:|---|---|---:|---|
+| 高考 | 2026 | 广东 | 化学 | 20 | 空白卷 PDF、解析卷 PDF |
 
-- 已建立题目数据规范与最小校验工具。
-- 仓库暂不包含真实考试题目数据。
-- 示例数据均为人工构造，不对应任何真实考试。
-- 首批数据范围、来源授权和发布方式仍在规划中。
+- 结构化题干：20 题
+- 参考答案：20 题
+- 逐题解析：20 题
+- 题目页与解析页对照图：40 张
+- 题目配图与解析配图：按题目标注
+- 原卷 PDF：2 份
 
-## 特性
+当前未找到 Word 原卷；如后续获得 Word 文件，将放入对应数据集的 `originals/` 目录并在 `paper.json` 中登记。
 
-- **来源可追溯**：每题记录原始链接、来源类型和授权状态。
-- **结构清晰**：题干、选项、答案、解析、图形和知识点分离存储。
-- **质量可控**：区分待审核、已复核和存在争议的数据。
-- **工具友好**：使用 JSONL 作为主交换格式，便于检索、统计和模型评测。
-- **社区维护**：通过 Issue、Pull Request 和纠错流程持续改进。
+## 在线浏览
 
-## 快速开始
-
-要求 Python 3.10 或更高版本。
+打开根目录 `index.html` 即可浏览。若浏览器限制本地脚本，可启动任意静态服务器：
 
 ```bash
-git clone https://github.com/Chengchengya/CNExams.git
-cd CNExams
-
-python tools/validate.py data/samples/sample.jsonl
-python -m unittest discover -s tests -v
+python -m http.server 8000
 ```
 
-也可以使用 Makefile：
+然后访问：
 
-```bash
-make check
+```text
+http://localhost:8000
 ```
 
-## 项目结构
+## 目录结构
 
 ```text
 CNExams/
-├── data/               # 示例数据与后续发布数据
-├── docs/               # 数据规范、授权政策和路线图
-├── schema/             # JSON Schema
-├── tools/              # 数据校验与处理工具
-├── tests/              # 自动化测试
-└── .github/            # Issue、PR 与 CI 配置
+├── index.html
+├── styles.css
+├── app.js
+├── data/
+│   ├── catalog.json
+│   └── gaokao/
+│       └── 2026/
+│           └── guangdong/
+│               └── chemistry/
+│                   ├── paper.json
+│                   ├── questions.json
+│                   ├── data.js
+│                   ├── originals/
+│                   │   ├── blank.pdf
+│                   │   └── solutions.pdf
+│                   └── assets/
+│                       ├── questions/
+│                       ├── answers/
+│                       ├── extracted/
+│                       └── answer-originals/
+├── docs/
+├── schema/
+└── .github/
 ```
+
+## 数据格式
+
+- `paper.json`：试卷元数据、原卷路径、来源信息。
+- `questions.json`：结构化题目数组，是数据源文件。
+- `data.js`：由同一份数据生成的浏览器直载版本，避免本地 `file://` 打开时fetch 限制。
+- 图片路径均为相对路径，例如 `assets/questions/q01.jpg`。
+- 原卷路径均为相对路径，例如 `originals/blank.pdf`。
+
+详细字段见 [题目 Schema](docs/schema.md)。
+
+## 页面功能
+
+- 按题号浏览与搜索
+- 切换“题目 / 答案与解析 / 原卷对照”
+- 查看题目配图与解析配图
+- 下载空白卷和解析卷 PDF
+- 支持键盘左右方向键切题
+- 支持通过 `#q1`、`#q2` 等链接定位题目
 
 ## 数据与许可证
 
-本仓库中的原创源代码和文档采用 MIT License，详见 [LICENSE](LICENSE)。
+本仓库的原创前端代码和文档采用 MIT License，详见 [LICENSE](LICENSE)。
 
-**MIT License 不授予任何第三方考试题目的使用权。** 真题数据必须逐题记录来源和授权状态；在获得明确授权前，不应将真实题目正文视为可自由再分发的数据。详细规则见 [数据与授权政策](docs/data-policy.md)。
+**MIT License 不授予第三方考试题目的使用权。** 真题数据必须逐套记录来源和授权状态，详见 [数据与授权政策](docs/data-policy.md)。
 
-## 参与贡献
+## 贡献数据
 
-欢迎参与数据规范讨论、工具开发、错误报告和文档改进。提交真实题目数据前，请务必阅读：
+欢迎按统一结构补充新的年份、地区或学科。提交前请阅读：
 
 - [贡献指南](CONTRIBUTING.md)
 - [数据与授权政策](docs/data-policy.md)
@@ -67,15 +97,11 @@ CNExams/
 
 ## 路线图
 
-- [ ] 确定首批试点范围：1 个省 × 1 个学科 × 3 年
-- [ ] 完成 500～1000 道人工复核题目
-- [ ] 增加 PDF/OCR 预处理工具
-- [ ] 增加近重复题目检测
-- [ ] 增加浏览与纠错页面
-- [ ] 发布首个版本化数据集
+- [x] 2026 广东高考化学 20 题
+- [ ] 补充 Word 原卷（如可获得）
+- [x] 纯前端浏览页面
+- [x] 图片与原卷相对路径
+- [ ] 增加更多年份、省份和学科
+- [ ] 增加数据集统计页面
 
 详见 [路线图](docs/roadmap.md)。
-
-## 行为准则
-
-参与本项目时请遵守 [行为准则](CODE_OF_CONDUCT.md)。

@@ -1,5 +1,5 @@
-name: 工具或数据错误
-description: 报告脚本、校验器或示例数据的问题
+name: 页面或数据错误
+description: 报告静态页面、题目内容或资源路径问题
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -14,13 +14,13 @@ body:
     id: reproduce
     attributes:
       label: 复现步骤
-      description: 请提供命令、输入文件结构或最小示例。
+      description: 请提供题目 ID、页面路径、浏览器和复现步骤。
     validations:
       required: true
   - type: textarea
     id: environment
     attributes:
       label: 运行环境
-      description: Python 版本、操作系统等。
+      description: 浏览器版本、操作系统、访问方式（本地文件或静态服务器）。
     validations:
       required: false

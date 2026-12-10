@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "datasets": [
+    {
+      "id": "gaokao-2026-guangdong-chemistry",
+      "title": "2026 广东高考化学",
+      "exam": "高考",
+      "year": 2026,
+      "province": "广东",
+      "subject": "化学",
+      "question_count": 20,
+      "path": "gaokao/2026/guangdong/chemistry",
+      "updated_at": "2026-12-10"
+    }
+  ]
+}
