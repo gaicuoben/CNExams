@@ -41,10 +41,9 @@ CNExams 的核心是真题数据，前端页面用于浏览和检索这些数据
 
 ```bash
 python -m json.tool data/catalog.json >/dev/null
-python -m json.tool data/gaokao/2026/guangdong/chemistry/paper.json >/dev/null
-python -m json.tool data/gaokao/2026/guangdong/chemistry/questions.json >/dev/null
 node --check app.js
-node --check data/gaokao/2026/guangdong/chemistry/data.js
+node --check data/catalog.js
+while IFS= read -r file; do node --check "$file"; done < <(find data -name data.js -type f | sort)
 ```
 
 GitHub Actions 还会检查所有 JSON、JavaScript 语法和相对资源路径。

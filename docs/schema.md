@@ -36,6 +36,10 @@ CNExams 的数据按“试卷 → 题目 → 资源”组织。所有路径均�
   "number": 1,
   "type": "选择题",
   "question": "题干文本",
+  "options": [
+    {"key": "A", "content_md": "$2$"},
+    {"key": "B", "content_md": "$3$"}
+  ],
   "answer": "A",
   "explanation": "解析文本",
   "question_page": 2,
@@ -52,6 +56,8 @@ CNExams 的数据按“试卷 → 题目 → 资源”组织。所有路径均�
 ```
 
 机器可读定义见 [`schema/question.schema.json`](../schema/question.schema.json)。
+
+`options` 为可选项；没有结构化选项的化学生物等题目可以不传。`question_page`、`answer_page`、`question_image`、`answer_image` 允许为 `null`，表示暂无逐题页图，此时页面会引导用户下载原卷 PDF 对照。
 
 ## 路径规则
 

@@ -1,0 +1,560 @@
+[
+  {
+    "id": "gaokao-2026-beijing-math-q01",
+    "number": 1,
+    "type": "单选题",
+    "score": null,
+    "question": "已知集合 $M=\\{x|-1<x<3\\}$，$N=\\{x|x\\geq2\\}$，则 $M\\cup N=$（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "$(2,3)$"
+      },
+      {
+        "key": "B",
+        "content_md": "$(-1,+\\infty)$"
+      },
+      {
+        "key": "C",
+        "content_md": "$[2,3)$"
+      },
+      {
+        "key": "D",
+        "content_md": "$(-1,2]$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "【详解】因为 $M=\\{x|-1<x<3\\}$，$N=\\{x|x\\geq2\\}$，则 $M\\cup N=\\{x|x>-1\\}=(-1,+\\infty)$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q02",
+    "number": 2,
+    "type": "单选题",
+    "score": null,
+    "question": "已知 $z_1=3-2i$，$z_2=-1+4i$，则 $|z_1+z_2|=$（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "$2\\sqrt{2}$"
+      },
+      {
+        "key": "B",
+        "content_md": "（卷面缺失：原公式图空白）"
+      },
+      {
+        "key": "C",
+        "content_md": "2"
+      },
+      {
+        "key": "D",
+        "content_md": "8"
+      }
+    ],
+    "answer": "A",
+    "explanation": "【详解】由题意 $z_1+z_2=(3-1)+(-2+4)i=2+2i$，则 $|z_1+z_2|=\\sqrt{2^2+2^2}=2\\sqrt{2}$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q03",
+    "number": 3,
+    "type": "单选题",
+    "score": null,
+    "question": "已知双曲线 $C$：$\\dfrac{x^2}{a^2}-\\dfrac{y^2}{4}=1$（$a>0$）的渐近线方程为 $y=\\pm\\dfrac{2}{3}x$，则 $a$ 的值为（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "2"
+      },
+      {
+        "key": "B",
+        "content_md": "3"
+      },
+      {
+        "key": "C",
+        "content_md": "4"
+      },
+      {
+        "key": "D",
+        "content_md": "9"
+      }
+    ],
+    "answer": "B",
+    "explanation": "【分析】根据渐近线方程结合已知双曲线方程列式计算求解．\n\n【详解】因为双曲线为 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{4}=1$，则渐近线为 $y=\\pm\\dfrac{2}{a}x$，又因为渐近线为 $y=\\pm\\dfrac{2}{3}x$，且 $a>0$，所以 $a=3$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q04",
+    "number": 4,
+    "type": "单选题",
+    "score": null,
+    "question": "已知 $(a-\\sqrt{x})^7$ 的展开式中的 $x^2$ 的系数是 280，则 $a=$（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "2"
+      },
+      {
+        "key": "B",
+        "content_md": "-2"
+      },
+      {
+        "key": "C",
+        "content_md": "1"
+      },
+      {
+        "key": "D",
+        "content_md": "-1"
+      }
+    ],
+    "answer": "A",
+    "explanation": "【详解】二项式 $(a-\\sqrt{x})^7$ 的展开式的通项为 $T_{k+1}=C_7^k a^{7-k}(-\\sqrt{x})^k=C_7^k a^{7-k}(-1)^k x^{\\frac{k}{2}}$，其中 $k\\in\\{0,1,2,\\cdots,7\\}$．令 $\\dfrac{k}{2}=2$，解得 $k=4$，则 $x^2$ 项的系数为 $C_7^4 a^{7-4}(-1)^4$．$\\therefore C_7^4=35$，$(-1)^4=1$，且已知 $x^2$ 的系数为 280，$\\therefore 35a^3=280$，即 $a^3=8$，解得 $a=2$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q05",
+    "number": 5,
+    "type": "单选题",
+    "score": null,
+    "question": "下列函数 $f(x)$ 是奇函数且在定义域上单调递增的是（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "$f(x)=\\dfrac{1}{x^2+1}$"
+      },
+      {
+        "key": "B",
+        "content_md": "$f(x)=\\sin x$"
+      },
+      {
+        "key": "C",
+        "content_md": "$f(x)=2^{-x}-2^x$"
+      },
+      {
+        "key": "D",
+        "content_md": "$f(x)=\\ln\\dfrac{5+x}{5-x}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "【详解】A，在 $f(x)=\\dfrac{1}{x^2+1}$ 中，$x\\in\\mathbf{R}$，则 $f(-x)=\\dfrac{1}{(-x)^2+1}=\\dfrac{1}{x^2+1}=f(x)$，函数为偶函数，故错误；\nB，在 $f(x)=\\sin x$ 中，$x\\in\\mathbf{R}$，函数为奇函数，但在定义域上不单调递增，故错误；\nC，在 $f(x)=2^{-x}-2^x$ 中，$x\\in\\mathbf{R}$，则 $f(-x)=2^x-2^{-x}=-f(x)$，$f'(x)=-2^{-x}\\ln2-2^x\\ln2<0$，函数单调递减，故错误；\nD，在 $f(x)=\\ln\\dfrac{5+x}{5-x}$ 中，$\\dfrac{5+x}{5-x}>0$，解得 $-5<x<5$，$f(x)=\\ln(5+x)-\\ln(5-x)$，则 $f(-x)=\\ln(5-x)-\\ln(5+x)=-f(x)$ 为奇函数，$f'(x)=\\dfrac{1}{5+x}+\\dfrac{1}{5-x}=\\dfrac{5-x+5+x}{25-x^2}=\\dfrac{10}{25-x^2}>0$，即函数在定义域上单调递增，故正确．\n法二：\nC，在 $f(x)=2^{-x}-2^x$ 中，$x\\in\\mathbf{R}$，则 $f(-x)=2^x-2^{-x}=-f(x)$，为奇函数，$\\because y=2^{-x}$ 和 $y=-2^x$ 是减函数，$\\therefore$ 函数 $f(x)=2^{-x}-2^x$ 单调递减，故错误；",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q06",
+    "number": 6,
+    "type": "单选题",
+    "score": null,
+    "question": "已知向量 $\\vec{a}$，$\\vec{b}$ 满足 $|\\vec{a}-\\vec{b}|=2$，$\\vec{a}=(2,0)$，则 $|\\vec{b}|$ 的最大值为（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "1"
+      },
+      {
+        "key": "B",
+        "content_md": "2"
+      },
+      {
+        "key": "C",
+        "content_md": "3"
+      },
+      {
+        "key": "D",
+        "content_md": "4"
+      }
+    ],
+    "answer": "D",
+    "explanation": "【分析】根据向量坐标模长公式计算结合绝对值不等式计算求解．\n\n【详解】因为 $|\\vec{a}-\\vec{b}|=2$，且 $\\vec{a}=(2,0)$，则 $|\\vec{a}|=2$，所以 $|\\vec{b}|=|\\vec{a}-(\\vec{a}-\\vec{b})|\\leq|\\vec{a}|+|\\vec{a}-\\vec{b}|=2+2=4$，所以当 $\\vec{a},\\vec{a}-\\vec{b}$ 反向时，$|\\vec{b}|$ 取最大值为 4．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q07",
+    "number": 7,
+    "type": "单选题",
+    "score": null,
+    "question": "$\\{a_n\\}$，$\\{b_n\\}$ 是无穷数列，则“存在常数 $M$，使 $a_n\\leq M\\leq b_n(n=1,2,3,\\cdots)$”是“$a_n\\leq b_n(n=1,2,3,\\cdots)$”的（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "充分不必要条件"
+      },
+      {
+        "key": "B",
+        "content_md": "必要不充分条件"
+      },
+      {
+        "key": "C",
+        "content_md": "充分必要条件"
+      },
+      {
+        "key": "D",
+        "content_md": "既不充分也不必要条件"
+      }
+    ],
+    "answer": "A",
+    "explanation": "【分析】通过体验证充分性与必要性，即可得出结论．\n\n【详解】由题意，$\\{a_n\\}$，$\\{b_n\\}$ 是无穷数列，\n验证充分性：\n当存在常数 $M$，使 $a_n\\leq M\\leq b_n(n=1,2,3,\\cdots)$ 时，$a_n\\leq M(n=1,2,3,\\cdots)$，$M\\leq b_n(n=1,2,3,\\cdots)$，$a_n\\leq b_n(n=1,2,3,\\cdots)$ 显然成立，\n验证必要性：\n当 $a_n=n$，$b_n=n^2$ 时，此时满足 $a_n\\leq b_n$，\n假设存在常数 $M$，使 $a_n\\leq M\\leq b_n(n=1,2,3,\\cdots)$ 成立，\n当 $n\\to+\\infty$ 时，$a_n=n\\to+\\infty$，$b_n=n^2\\to+\\infty$，\n此时，$M$ 需同时“不小于无限增大的 $n$”和“不大于无限增大的 $n^2$”，但不存在这样的固定常数 $M$，\n$\\therefore$ 当 $a_n\\leq b_n$ 时，无法必然推出“存在常数 $M$，使 $a_n\\leq M\\leq b_n(n=1,2,3,\\cdots)$”，\n$\\therefore$ “存在常数 $M$，使 $a_n\\leq M\\leq b_n(n=1,2,3,\\cdots)$”是“$a_n\\leq b_n(n=1,2,3,\\cdots)$”的充分不必要条件．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q08",
+    "number": 8,
+    "type": "单选题",
+    "score": null,
+    "question": "$f(x)=\\sin(x+\\varphi)$（$0<\\varphi<2\\pi$），将 $f(x)$ 向 $x$ 轴正方向平移 $3\\varphi$ 个单位，得到的函数图像与 $f(x)$ 图像关于 $x$ 轴对称，则 $\\varphi$ 的取值个数为（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "1"
+      },
+      {
+        "key": "B",
+        "content_md": "2"
+      },
+      {
+        "key": "C",
+        "content_md": "3"
+      },
+      {
+        "key": "D",
+        "content_md": "4"
+      }
+    ],
+    "answer": "C",
+    "explanation": "【分析】平移后函数为 $\\sin(x-2\\varphi)$，与 $\\sin(x+\\varphi)$ 关于 $x$ 轴对称可知函数值互为相反数，利用正弦相等得方程，排除不恒成立情形，得到 $\\varphi$ 的取值个数．\n\n【详解】将 $f(x)=\\sin(x+\\varphi)$ 向右平移 $3\\varphi$ 个单位得\n$g(x)=f(x-3\\varphi)=\\sin(x-3\\varphi+\\varphi)=\\sin(x-2\\varphi)$．\n由题意，$g(x)$ 与 $f(x)$ 的图像关于 $x$ 轴对称，即 $g(x)=-f(x)$ 恒成立，\n即 $\\sin(x-2\\varphi)=-\\sin(x+\\varphi)=\\sin(-x-\\varphi)$．分两种情形讨论：\n① $x-2\\varphi=-x-\\varphi+2k\\pi\\Rightarrow2x-\\varphi=2k\\pi(k\\in\\mathbf{Z})$，对任意 $x$ 不恒成立，舍去；\n② $x-2\\varphi=\\pi-(-x-\\varphi)+2k\\pi\\Rightarrow\\pi+x+\\varphi+2k\\pi$，化简得 $-2\\varphi=\\pi+\\varphi+2k\\pi\\Rightarrow3\\varphi=-\\pi-2k\\pi$，即 $\\varphi=-\\dfrac{\\pi}{3}(1+2k)$．\n由 $0<\\varphi<2\\pi$ 得 $0<-\\dfrac{\\pi}{3}(1+2k)<2\\pi\\Rightarrow k=-1,-2,-3$，\n对应 $\\varphi=\\dfrac{\\pi}{3},\\pi,\\dfrac{5\\pi}{3}$，因此 $\\varphi$ 的取值个数为 3 个．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q09",
+    "number": 9,
+    "type": "单选题",
+    "score": null,
+    "question": "学校组织高一、高二学生参观甲、乙两地博物馆，每位学生可自主选择一处前往．已知高一学生总人数多于高二学生总人数，前往甲地的全体学生总数多于前往乙地的全体学生总数，则（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "去甲地的高一学生人数多于去乙地的高一学生人数"
+      },
+      {
+        "key": "B",
+        "content_md": "去甲地的高一学生人数多于去乙地的高二学生人数"
+      },
+      {
+        "key": "C",
+        "content_md": "去甲地的高一学生人数不多于去乙地的高二学生人数"
+      },
+      {
+        "key": "D",
+        "content_md": "去乙地的高二学生人数不少于去甲地的高二学生人数"
+      }
+    ],
+    "answer": "B",
+    "explanation": "【分析】设出高一、高二去甲、乙地的人数，根据题目条件建立不等关系，即可得出结论．\n\n【详解】由题意，设高一学生去甲地的人数为 $A$，去乙地的人数为 $B$，高二学生去甲地的人数为 $C$，去乙地的人数为 $D$，\n$\\therefore$ 高一总人数：$A+B$，高二总人数 $C+D$，前往甲地的学生人数：$A+C$，前往乙地的学生人数：$B+D$，\n$\\because$ 高一总人数多于高二总人数，前往甲地的全体学生总数多于前往乙地的全体学生总数，\n$\\therefore\\begin{cases}A+B>C+D\\\\A+C>B+D\\end{cases}$，由不等式的性质，两侧分别相加并化简得 $A>D$，\n$\\therefore$ 高一学生去甲地的人数多于高二学生去乙地的人数，故 B 正确，A，C，D 均错误．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q10",
+    "number": 10,
+    "type": "单选题",
+    "score": null,
+    "question": "摇杆机械装置，如图，$A$，$B$ 为定点，$C$，$D$ 是动点，$AD=1$，$CD=3$，$BC=\\dfrac{5}{2}$，$AB=4$，则 $\\cos\\angle ABC$ 的取值范围（　　）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "$\\left[\\dfrac{5}{16},\\dfrac{53}{80}\\right]$"
+      },
+      {
+        "key": "B",
+        "content_md": "$\\left[\\dfrac{5}{16},\\dfrac{73}{80}\\right]$"
+      },
+      {
+        "key": "C",
+        "content_md": "$\\left[\\dfrac{5}{12},\\dfrac{53}{80}\\right]$"
+      },
+      {
+        "key": "D",
+        "content_md": "$\\left[\\dfrac{5}{12},\\dfrac{73}{80}\\right]$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "【分析】根据边长范围结合余弦定理计算求解范围．\n\n【详解】因为 $AD=1,CD=3$，则 $3-1\\leq AC\\leq1+3$，即得 $2\\leq AC\\leq4$，\n所以 $ABC$ 中，$\\cos\\angle ABC=\\dfrac{16+\\dfrac{25}{4}-AC^2}{2\\times4\\times\\dfrac{5}{2}}=\\dfrac{\\dfrac{89}{4}-AC^2}{20}$，\n所以 $\\dfrac{25}{80}=\\dfrac{\\dfrac{89}{4}-4^2}{20}\\leq\\cos\\angle ABC=\\dfrac{\\dfrac{89}{4}-AC^2}{20}\\leq\\dfrac{\\dfrac{89}{4}-2^2}{20}=\\dfrac{73}{80}$，\n所以 $\\cos\\angle ABC$ 的取值范围为 $\\left[\\dfrac{5}{16},\\dfrac{73}{80}\\right]$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q10-fig1.png",
+        "label": "题目配图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q11",
+    "number": 11,
+    "type": "填空题",
+    "score": null,
+    "question": "已知直线 $ax+y=0$ 与圆 $(x-2)^2+(y-2)^2=4$ 相切，则 $a=$________．",
+    "options": [],
+    "answer": "0",
+    "explanation": "【详解】圆 $(x-2)^2+(y-2)^2=4$ 的圆心为 $C(2,2)$，半径 $r=2$．\n由直线 $ax+y=0$ 与圆相切，则得 $d=\\dfrac{|2a+2|}{\\sqrt{a^2+1}}=2$，解得 $a=0$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q12",
+    "number": 12,
+    "type": "填空题",
+    "score": null,
+    "question": "已知等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $S_6=6a_6+30$，则公差 $d=$________，若 $S_n\\leq S_5$ 恒成立，则符合条件的 $a_1$ 的一个取值为________．",
+    "options": [],
+    "answer": "①. $-2$　②. （答案不唯一，满足 $8\\leq a_1\\leq10$ 即可）",
+    "explanation": "【分析】利用等差数列前 $n$ 项和公式与通项公式，代入已知等式建立关于公差 $d$ 的方程求解；由 $S_n\\leq S_5$ 恒成立可知 $S_5$ 为前 $n$ 项和的最大值，结合数列的单调性得到 $a_5\\geq0$ 且 $a_6\\leq0$，代入公差 $d=-2$ 解不等式即可得到 $a_1$ 的取值范围，选取范围内任意值即可．\n\n【详解】等差数列的前 $n$ 项和公式为 $S_n=na_1+\\dfrac{n(n-1)}{2}d$，通项公式为 $a_n=a_1+(n-1)d$．\n$\\therefore S_6=6a_1+\\dfrac{6\\times5}{2}d=6a_1+15d$，$a_6=a_1+5d$，\n$\\therefore 6a_6=6(a_1+5d)=6a_1+30d$．\n由 $S_6=6a_6+30$，得 $6a_1+15d=6a_1+30d+30$，消去等式两侧的 $6a_1$，整理得 $-15d=30$，解得 $d=-2$．\n$\\because d=-2<0$，等差数列 $\\{a_n\\}$ 为递减数列，且 $S_n\\leq S_5$ 恒成立，\n$\\therefore S_5$ 为前 $n$ 项和的最大值，即数列前 5 项非负，第 6 项及以后非正，即 $\\begin{cases}a_5\\geq0\\\\a_6\\leq0\\end{cases}$，\n代入通项公式得 $\\begin{cases}a_1+4d=a_1-8\\geq0\\\\a_1+5d=a_1-10\\leq0\\end{cases}$，解得 $8\\leq a_1\\leq10$，\n取 $a_1=9$ 即为符合条件的一个取值．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q13",
+    "number": 13,
+    "type": "填空题",
+    "score": null,
+    "question": "音高 $y$（单位：$mel$）与频率 $f$（单位：$Hz$）满足 $y=\\lg\\left(1+\\dfrac{f}{700}\\right)$，若 $\\lg2\\leq y\\leq3\\lg2$，则 $f$ 的取值范围为________．",
+    "options": [],
+    "answer": "$[700,4900]$",
+    "explanation": "【详解】由题意 $\\lg2\\leq\\lg\\left(1+\\dfrac{f}{700}\\right)\\leq3\\lg2=\\lg8$，则 $2\\leq1+\\dfrac{f}{700}\\leq8$，解得 $700\\leq f\\leq4900$，所以 $f$ 的取值范围为 $[700,4900]$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q14",
+    "number": 14,
+    "type": "填空题",
+    "score": null,
+    "question": "已知三棱锥 $A-BCD$，$AD=AB=AC=2\\sqrt{2}$，$BD=BC=2$，$DC=2\\sqrt{3}$，则它的底面 $BCD$ 的面积为________，体积为________．",
+    "options": [],
+    "answer": "①. $\\sqrt{3}$　②. $\\dfrac{2\\sqrt{3}}{3}$",
+    "explanation": "【分析】先由底面三角形 $BCD$ 的边长求面积；再由 $AD=AB=AC$，可知点 $A$ 在底面 $BCD$ 上的投影 $O$ 为 $\\triangle BCD$ 的外心，由此求出三棱锥的高．\n\n【详解】法一：底面三角形 $BCD$ 中，$BD=BC=2$，$DC=2\\sqrt{3}$．\n取 $DC$ 中点 $E$，连接 $BE$，则 $BE\\perp DC$，$DE=EC=\\sqrt{3}$．\n在 $Rt\\triangle BDE$ 中，$BE=\\sqrt{BD^2-DE^2}=\\sqrt{4-3}=1$，\n故底面面积 $S_{\\triangle BCD}=\\dfrac{1}{2}\\cdot DC\\cdot BE=\\dfrac{1}{2}\\times2\\sqrt{3}\\times1=\\sqrt{3}$．\n由 $AB=AC=AD=2\\sqrt{2}$ 可知，点 $A$ 在底面 $BCD$ 上的投影 $O$ 为 $\\triangle BCD$ 的外心．\n在 $\\triangle BCD$ 中，由余弦定理得 $\\cos\\angle DBC=\\dfrac{2^2+2^2-(2\\sqrt{3})^2}{2\\times2\\times2}=\\dfrac{4+4-12}{8}=-\\dfrac{1}{2}$，\n且 $0°<\\angle DBC<180°$，故 $\\angle DBC=120°$．\n由正弦定理，$\\triangle BCD$ 的外接圆半径 $R=\\dfrac{DC}{2\\sin\\angle DBC}=\\dfrac{2\\sqrt{3}}{2\\times\\dfrac{\\sqrt{3}}{2}}=2$，\n则高 $h=AO=\\sqrt{AB^2-R^2}=\\sqrt{(2\\sqrt{2})^2-2^2}=\\sqrt{8-4}=2$，\n三棱锥 $A-BCD$ 的体积 $V=\\dfrac{1}{3}\\cdot S_{\\triangle BCD}\\cdot h=\\dfrac{1}{3}\\times\\sqrt{3}\\times2=\\dfrac{2\\sqrt{3}}{3}$．\n综上，底面面积为 $\\sqrt{3}$，体积为 $\\dfrac{2\\sqrt{3}}{3}$．\n法二：在 $\\triangle BCD$ 中，已知 $BD=BC=2$，$DC=2\\sqrt{3}$．\n由余弦定理得 $\\cos\\angle DBC=\\dfrac{2^2+2^2-(2\\sqrt{3})^2}{2\\times2\\times2}=\\dfrac{4+4-12}{8}=-\\dfrac{1}{2}$，\n且 $0°<\\angle DBC<180°$，故 $\\angle DBC=120°$，$\\sin120°=\\dfrac{\\sqrt{3}}{2}$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q14-fig1.png",
+        "label": "题目配图"
+      }
+    ],
+    "answer_figures": [
+      {
+        "src": "assets/figures/q14-ans1.png",
+        "label": "解析图"
+      }
+    ]
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q15",
+    "number": 15,
+    "type": "填空题",
+    "score": null,
+    "question": "已知 $f(x)=|x^2-\\cos x-c^2|$，给出下列四个结论：\n① $f(x)$ 在 $(-1,1)$ 上有最小值和最大值；\n② $c=1$，$x\\in(-1,2]$ 时，$f(x)$ 有最大值；\n③ $c=0$，$f(x)=1$ 有 3 个解；\n④ $c>0$，$f(x)$ 与 $y=c$ 有 4 个交点．\n其中正确结论的序号是________．",
+    "options": [],
+    "answer": "①②③④",
+    "explanation": "【分析】①，构造函数 $g(x)=x^2-\\cos x-c^2$ 并求其单调性和奇偶性，求出 $f(x)$ 的奇偶性，分 $g(x)$ 在 $(-1,1]$ 内有零点和 $g(x)$ 在 $(-1,1]$ 内无零点两种情况讨论，即可判断；\n②，求出 $f(x)$ 在 $(1,2]$ 上的单调性，即可判断；\n③，求出 $f(x)$ 在取任意实数的单调性，结合零点存在性定理即可求出 $f(x)=1$ 时 $x$ 的值，即可判断；\n④，求出 $f(0)=1+c^2>c$，结合 $f(x)$ 单调性即可得出与直线 $y=c$ 的交点个数，即可判断．\n\n【详解】由题意，\n① 在 $g(x)=x^2-\\cos x-c^2$ 中，$g'(x)=2x+\\sin x$，$g(1)=1-\\cos1-c^2$，\n$g(-x)=(-x)^2-\\cos(-x)-c^2=x^2-\\cos x-c^2=g(x)$，函数为偶函数，\n在 $h(x)=g'(x)=2x+\\sin x$ 中，$h'(x)=2+\\cos x>0$，\n$\\therefore$ 函数 $h(x)=g'(x)=2x+\\sin x$ 单调递增，\n$\\therefore h(0)=g'(0)=0+0=0$，\n$\\therefore$ 当 $x<0$ 时，$h(x)=g'(x)<0$，当 $x>0$ 时，$h(x)=g'(x)>0$，\n$\\therefore g(x)$ 在 $(-\\infty,0)$ 上单调递减，在 $(0,+\\infty)$ 上单调递增，\n$\\therefore$ 函数在 $x=0$ 处取最小值，$g(0)=0-\\cos0-c^2=-1-c^2$，\n在 $f(x)=|x^2-\\cos x-c^2|$ 中，\n$f(-x)=|(-x)^2-\\cos(-x)-c^2|=|x^2-\\cos x-c^2|=f(x)$，为偶函数，\n当 $g(x)$ 在 $[-1,1]$ 内有零点时，\n即 $\\exists x_1\\in(-1,0)$，$x_2\\in(0,1)$，使得 $g(x)=0$，\n此时 $f(x)$ 在 $(-1,x_1]$，$[0,x_2]$ 上单调递减，在 $[x_1,0]$，$[x_2,1]$ 上单调递增，\n$f(x_1)=f(x_2)=0$，$f(0)=-g(0)=1+c^2$，$f(1)=g(1)=1-\\cos1-c^2$，\n$\\therefore 1+c^2>1-\\cos1-c^2$，\n$\\therefore f(0)>f(1)$，\n$\\therefore f(x)$ 在 $x=x_1$ 和 $x=x_2$ 处取最小值，$f(x)_{\\min}=0$，\n在 $x=0$ 处取最大值，$f(x)_{\\max}=1+c^2$，\n当 $g(x)$ 在 $(-1,1]$ 内无零点时，\n$f(x)$ 在 $(-1,0]$ 上单调递增，在 $[0,1]$ 上单调递减，\n$\\therefore f(x)$ 在 $x=1$ 处取最小值，$f(x)_{\\min}=f(1)=-1+\\cos1+c^2$，\n在 $x=0$ 处取得最大值，$f(x)_{\\max}=f(0)=0+\\cos0+c^2=c^2+1$，\n故①正确；\n② 当 $c=1$ 时，\n$f(x)=|x^2-\\cos x-1|$，$g(x)=x^2-\\cos x-1$，$f(1)=|1-\\cos1-1|=\\cos1>0$，\n由①可得，$g(x)$ 在 $(0,+\\infty)$ 上单调递增，\n$\\therefore g(1)=1-\\cos1-1=-\\cos1<0$，$g(2)=2^2-\\cos2-1=3-\\cos2>0$，\n$\\therefore\\exists x_5\\in(1,2)$，使得 $g(x_5)=0$，\n$\\therefore$ 在 $f(x)=|x^2-\\cos x-1|$ 中，$x\\in(1,2]$，\n此时 $f(x)$ 在 $(1,x_5]$ 上单调递减，在 $[x_5,2]$ 上单调递增，\n$\\therefore f(x)$ 在 $x=2$ 处取最大值，\n②正确；\n③ 由①可得推广结论，\n在 $f(x)=|x^2-\\cos x-c^2|$ 中，$f(0)=|0-\\cos0-c^2|=1+c^2$，\n$f(-x)=|(-x)^2-\\cos(-x)-c^2|=|x^2-\\cos x-c^2|=f(x)$，为偶函数，\n即 $\\exists x_1\\in(-\\infty,0)$，$x_2\\in(0,+\\infty)$，使得 $g(x_1)=0$，$g(x_2)=0$，\n此时 $f(x)$ 在 $(-x,x_1]$，$[0,x_2]$ 上单调递减，在 $[x_1,0]$，$[x_2,+\\infty)$ 上单调递增，\n$\\therefore f(x)$ 在 $x=x_1$ 和 $x=x_2$ 处取极小值，\n当 $c=0$ 时，$f(x)=|x^2-\\cos x|$，$g(x)=x^2-\\cos x$，$f(0)=1$，\n$\\therefore f(x)$ 在 $(-\\infty,x_1]$ 上单调递减，$f(x_1)=0$，\n$\\therefore\\exists x_3\\in(-\\infty,x_1]$，使得 $f(x_3)=1$，\n$\\therefore f(x)$ 在 $[x_2,+\\infty)$ 上单调递增，$f(x_2)=0$，\n$\\therefore\\exists x_4\\in[x_2,+\\infty)$，使得 $f(x_4)=1$，\n$\\therefore$ 当 $x=x_3,x_4,0$ 时，$f(x)=1$，\n$\\therefore c=0$，$f(x)$ 有 3 解，\n故③正确；\n④ 由③可得，\n在 $f(x)=|x^2-\\cos x-c^2|$ 中，$f(0)=1+c^2$，\n此时 $f(x)$ 在 $(-x,x_1]$，$[0,x_2]$ 上单调递减，在 $[x_1,0]$，$[x_2,+\\infty)$ 上单调递增，\n在 $\\omega(x)=1+x^2-x$ 中，$\\Delta=(-1)^2-4\\times1\\times1=-3<0$，\n$1>0$，开口向上，\n$\\therefore$ 函数 $\\omega(x)=1+x^2-x>0$，即 $1+x^2>x$ 恒成立，\n$\\therefore f(0)=1+c^2>c$，\n$\\therefore y=c$ 在 $\\left(0,f(0)\\right)$ 下方，\n$\\therefore c>0$，\n$\\therefore y=c$ 在 $x$ 轴上方，\n此时 $y=c$ 与 $f(x)$ 有 4 个交点，\n故④正确．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": [
+      {
+        "src": "assets/figures/q15-ans1.png",
+        "label": "解析图"
+      }
+    ]
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q16",
+    "number": 16,
+    "type": "解答题",
+    "score": null,
+    "question": "已知函数 $f(x)=2\\sin\\omega x\\cos\\varphi+2\\cos\\omega x\\sin\\varphi$，$\\omega>0$，$|\\varphi|<\\dfrac{\\pi}{2}$，$f(x)$ 最小正周期为 $\\pi$，且 $f(0)>0$，$f\\left(\\dfrac{\\pi}{4}\\right)=1$．\n（1）求 $\\omega$、$\\varphi$ 的值；\n（2）求 $f(x)$ 的单调递减区间．",
+    "options": [],
+    "answer": "（1）$\\omega=2$，$\\varphi=\\dfrac{\\pi}{3}$　（2）$\\left[k\\pi+\\dfrac{\\pi}{12},k\\pi+\\dfrac{7\\pi}{12}\\right](k\\in\\mathbf{Z})$",
+    "explanation": "【分析】（1）利用两角和正弦公式化简可得 $f(x)=2\\sin(\\omega x+\\varphi)$，结合正弦型函数周期公式列方程求 $\\omega$，再由 $f(0)>0,f\\left(\\dfrac{\\pi}{4}\\right)=1$ 列式求 $\\varphi$；\n\n（2）根据正弦型函数单调区间法求结论．\n\n【详解】（1）因为 $f(x)=2\\sin\\omega x\\cos\\varphi+2\\cos\\omega x\\sin\\varphi$，\n所以 $f(x)=2\\sin(\\omega x+\\varphi)$，\n又 $f(x)$ 的最小正周期为 $\\pi$，$\\omega>0$，\n所以 $\\dfrac{2\\pi}{\\omega}=\\pi$，所以 $\\omega=2$，\n因为 $f(0)>0,f\\left(\\dfrac{\\pi}{4}\\right)=1$，\n所以 $\\sin\\varphi>0$，$2\\sin\\left(2\\times\\dfrac{\\pi}{4}+\\varphi\\right)=1$，\n所以 $0<\\varphi<\\dfrac{\\pi}{2}$，$\\cos\\varphi=\\dfrac{1}{2}$，\n所以 $\\varphi=\\dfrac{\\pi}{3}$，\n所以 $f(x)=2\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$，\n（2）令 $2k\\pi+\\dfrac{\\pi}{2}\\leq2x+\\dfrac{\\pi}{3}\\leq2k\\pi+\\dfrac{3\\pi}{2}$，$k\\in\\mathbf{Z}$，\n可得 $k\\pi+\\dfrac{\\pi}{12}\\leq x\\leq k\\pi+\\dfrac{7\\pi}{12}$，$k\\in\\mathbf{Z}$，\n函数 $f(x)=2\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$ 的单调递减区间为 $\\left[k\\pi+\\dfrac{\\pi}{12},k\\pi+\\dfrac{7\\pi}{12}\\right](k\\in\\mathbf{Z})$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q17",
+    "number": 17,
+    "type": "解答题",
+    "score": null,
+    "question": "现从全校学生中随机抽取 200 人统计数学成绩，成绩分组及对应人数如下：\n\n| 成绩分组 | [81,94) | [94,107) | [107,120) | [120,135) |\n| --- | --- | --- | --- | --- |\n| 人数 | 40 | 60 | 60 | 32 |\n\n以频率估计概率，完成下列问题：\n（1）求数学成绩低于 120 分的概率；\n（2）从学校随机抽取 4 人，求 2 人不低于 120 且 2 人小于 94 的概率；\n（3）每组数据取左端、中间、右端，比较 $s^2_{左}$、$s^2_{中}$、$s^2_{右}$ 的大小关系．",
+    "options": [],
+    "answer": "（1）0.8　（2）$\\dfrac{6}{625}$　（3）$s^2_{左}<s^2_{中}<s^2_{右}$",
+    "explanation": "【分析】（1）先求样本中数学成绩低于 120 分的频率，再由频率估计概率；\n\n（2）先分别求事件成绩不低于 120 分的概率和事件成绩小于 94 分的概率，再由独立事件概率乘法公式求结论；\n\n（3）根据方差公式分别求 $s^2_{左},s^2_{中},s^2_{右}$，比较大小可得结论．\n\n【小问 1 详解】由已知样本中数学成绩低于 120 分的频率为 $\\dfrac{40+60+60}{200}=\\dfrac{4}{5}$，\n所以数学成绩低于 120 分的概率为 0.8，\n\n【小问 2 详解】从学校随机抽取一人，该学生成绩不低于 120 分的概率为 $\\dfrac{1}{5}$，\n小于 94 分的概率为 $\\dfrac{1}{5}$，\n所以从学校随机抽取 4 人，2 人不低于 120 且 2 人小于 94 的概率为 $C_4^2\\left(\\dfrac{1}{5}\\right)^2\\left(\\dfrac{1}{5}\\right)^2=\\dfrac{6}{625}$，\n\n【小问 3 详解】每组数据取左端的值记为 $x_i$，$i=1,2,3,4,5$，\n每组数据取中间的值记为 $y_i$，$i=1,2,3,4,5$，\n每组数据取右端的值记为 $z_i$，$i=1,2,3,4,5$，\n由已知 $x_1=81$，$x_2=94$，$x_3=107$，$x_4=120$，$x_5=135$，\n所以 $\\bar{x}=\\dfrac{81\\times40+94\\times60+107\\times60+120\\times32+135\\times8}{200}=101.1$，\n$s^2_{左}=\\dfrac{1}{200}\\left[(81-101.1)^2\\times40+(94-101.1)^2\\times60+(107-101.1)^2\\times60+(120-101.1)^2\\times32+(135-101.1)^2\\times8\\right]=209.49$，\n由已知 $y_1=87.5$，$y_2=100.5$，$y_3=113.5$，$y_4=127.5$，$y_5=142.5$，\n所以 $\\bar{y}=\\dfrac{87.5\\times40+100.5\\times60+113.5\\times60+127.5\\times32+142.5\\times8}{200}=107.8$，\n$s^2_{中}=\\dfrac{1}{200}\\left[(87.5-107.8)^2\\times40+(100.5-107.8)^2\\times60+(113.5-107.8)^2\\times60+(127.5-107.8)^2\\times32+(142.5-107.8)^2\\times8\\right]=218.41$，\n$z_1=94$，$z_2=107$，$z_3=120$，$z_4=135$，$z_5=150$，\n所以 $\\bar{z}=\\dfrac{94\\times40+107\\times60+120\\times60+135\\times32+150\\times8}{200}=114.5$，\n$s^2_{右}=\\dfrac{1}{200}\\left[(94-114.5)^2\\times40+(107-114.5)^2\\times60+(120-114.5)^2\\times60+(135-114.5)^2\\times32+(150-114.5)^2\\times8\\right]=227.65$，\n所以 $s^2_{左}<s^2_{中}<s^2_{右}$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q18",
+    "number": 18,
+    "type": "解答题",
+    "score": null,
+    "question": "已知直三棱柱 $ABC-A_1B_1C_1$，$\\angle BAC=90°$，$AB=AC=2$，$BB_1=\\sqrt{2}$，$E$、$D$ 分别为 $A_1B_1$、$AC$ 的中点．\n（1）证明：$DE\\parallel$ 平面 $BB_1C_1C$；\n（2）点 $P$ 在平面 $A_1B_1C_1$ 内，且 $EP\\parallel BB_1C_1$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $P$ 唯一确定，求平面 $PAD$ 与平面 $PDE$ 的夹角的余弦值．\n① $PA=PD$；\n② $PA\\perp BC$；\n③ $BB_1\\parallel$ 平面 $PDE$．\n注：如果选择条件①、条件②、条件③分别解答，按第一个解答计分．",
+    "options": [],
+    "answer": "（1）证明见解析　（2）$\\dfrac{2}{3}$",
+    "explanation": "【分析】（1）解法一：作辅助线，可证 $DE//B_1F$，根据线面平行的判定定理分析证明；\n\n解法二：作辅助线，可证平面 $DGEH//$ 平面 $BB_1C_1C$，根据面面平行证明线面平行；\n\n解法三：建立空间直角坐标系，利用空间向量证明线面平行；\n（2）若选①：解法一：作辅助线，根据线段长相等等可知 $P$ 为 $EG$ 的中点，且平面 $PDE$ 与平面 $PAD$ 的夹角为 $\\angle AKN$，即可得结果；\n\n解法二：设 $P\\left(a,1-a,\\sqrt{2}\\right)$，根据题意可得 $a=\\dfrac{1}{2}$，利用空间向量求面面夹角；若选②：解法一：作辅助线，根据垂直关系分析可知 $P$ 为 $EG$ 的中点，且平面 $PDE$ 与平面 $PAD$ 的夹角为 $\\angle AKN$，即可得结果；\n\n解法二：设 $P\\left(a,1-a,\\sqrt{2}\\right)$，根据题意可得 $a=\\dfrac{1}{2}$，利用空间向量求面面夹角；若选③：根据平面 $DGEH//$ 平面 $BB_1C_1C$ 分析可知点 $P$ 不唯一，不合题意．\n\n【小问 1 详解】\n略\n\n【小问 2 详解】\n由（1）可知 $EG//B_1C_1$，则 $P\\in EG$，\n若选①：解法一：设 $AD$，$A_1G$，$EG$ 的中点分别为 $I,J,P$，\n可知 $IJ$ 为线段 $AD$ 的中垂线，则 $AJ=DJ$，\n因为 $PJ//A_1B_1$，由题意可知：$A_1B_1\\perp$ 平面 $ACC_1A_1$，即 $PJ\\perp$ 平面 $ACC_1A_1$，\n则 $PJ\\perp JA$，$PJ\\perp JD$，可得 $PA=PD$，符合题意，\n取 $BC$ 的中点 $M$，连接 $AM$，设 $AM\\quad DH=N$，\n因为 $AB=AC$，则 $AM\\perp BC$，\n又因为 $BB_1\\perp$ 平面 $ABC$，$AM\\subset$ 平面 $ABC$，则 $AM\\perp BB_1$，\n且 $BC\\cap BB_1=B$，$BC,BB_1\\subset$ 平面 $BB_1C_1C$，则 $AM\\perp$ 平面 $BB_1C_1C$，$AN\\perp$ 平面 $BB_1C_1C$，\n且平面 $DGEH//$ 平面 $BB_1C_1C$，可得 $AN\\perp$ 平面 $DGEH$，\n且 $PD\\subset$ 平面 $DGEH$，可得 $AN\\perp PD$，\n过点 $N$ 作 $NK\\perp PD$，\n且 $AN\\quad NK=N$，$AN,NK\\subset$ 平面 $ANK$，\n则 $PD\\perp$ 平面 $ANK$，可得 $AK\\perp PD$，\n可知平面 $PDE$ 与平面 $PAD$ 的夹角为 $\\angle AKN$，\n由题意可知：$AN=ND=PG=\\dfrac{1}{2}AM=\\dfrac{\\sqrt{2}}{2}$，$GD=\\sqrt{2}$，\n则 $PD=\\dfrac{\\sqrt{10}}{2}$，$\\sin\\angle PDN=\\cos\\angle PDG=\\dfrac{GD}{PD}=\\dfrac{2}{\\sqrt{5}}$，\n则 $NK=ND\\cdot\\sin\\angle PDN=\\dfrac{2}{\\sqrt{10}}$，$AK=\\dfrac{3}{\\sqrt{10}}$，\n所以平面 $PDE$ 与平面 $PAD$ 的夹角余弦值为 $\\cos\\angle AKN=\\dfrac{NK}{AK}=\\dfrac{2}{3}$；\n\n解法二：设 $P\\left(a,1-a,\\sqrt{2}\\right)$，\n因为 $PA=PD$，则 $\\sqrt{a^2+(1-a)^2+2}=\\sqrt{a^2+(-a)^2+2}$，解得 $a=\\dfrac{1}{2}$，即 $P\\left(\\dfrac{1}{2},\\dfrac{1}{2},\\sqrt{2}\\right)$，\n则 $\\overrightarrow{AP}=\\left(\\dfrac{1}{2},\\dfrac{1}{2},\\sqrt{2}\\right)$，$\\overrightarrow{AD}=(0,1,0)$，\n设平面 $PAD$ 的法向量为 $\\overrightarrow{n_2}=(x_2,y_2,z_2)$，则 $\\begin{cases}\\overrightarrow{n_2}\\cdot\\overrightarrow{AP}=\\dfrac{1}{2}x_2+y_2+\\sqrt{2}z_2=0\\\\\\overrightarrow{n_2}\\cdot\\overrightarrow{AD}=y_2=0\\end{cases}$，\n令 $x_2=2\\sqrt{2}$，则 $y_2=0$，$z_2=-1$，可得 $\\overrightarrow{n_2}=\\left(2\\sqrt{2},0,-1\\right)$，\n因为平面 $DEG//$ 平面 $BB_1C_1C$，可知平面 $PDE$ 的法向量为 $\\overrightarrow{n_1}=(1,1,0)$，\n则 $\\cos\\overrightarrow{n_1},\\overrightarrow{n_2}=\\dfrac{\\overrightarrow{n_1}\\cdot\\overrightarrow{n_2}}{|\\overrightarrow{n_1}|\\cdot|\\overrightarrow{n_2}|}=\\dfrac{2\\sqrt{2}}{\\sqrt{2}\\times3}=\\dfrac{2}{3}$，\n所以平面 $PDE$ 与平面 $PAD$ 的夹角余弦值为 $\\dfrac{2}{3}$；\n若选②：解法一：取 $BC$ 的中点 $M$，连接 $AM$，设 $AM\\quad DH=N$，\n因为 $AB=AC$，则 $AM\\perp BC$，\n又因为 $BB_1\\perp$ 平面 $ABC$，$AM\\subset$ 平面 $ABC$，则 $AM\\perp BB_1$，\n且 $BC\\cap BB_1=B$，$BC,BB_1\\subset$ 平面 $BB_1C_1C$，则 $AM\\perp$ 平面 $BB_1C_1C$，$AN\\perp$ 平面 $BB_1C_1C$，\n且平面 $DGEH//$ 平面 $BB_1C_1C$，可得 $AN\\perp$ 平面 $DGEH$，\n取 $B_1C_1$ 的中点 $Q$，连接 $A_1Q$，$QM$，可知 $A_1Q//AM$，\n设 $A_1Q\\quad EG=P$，可知点 $P$ 为 $EG$ 的中点，\n因为 $AM\\perp BC$，$QM\\perp BC$，可得 $BC\\perp$ 平面 $AMQA_1$，则 $AP\\perp BC$，\n因为 $AN\\perp$ 平面 $DGEH$ 且 $PD\\subset$ 平面 $DGEH$，可得 $AN\\perp PD$，\n过点 $N$ 作 $NK\\perp PD$，\n且 $AN\\quad NK=N$，$AN,NK\\subset$ 平面 $ANK$，\n则 $PD\\perp$ 平面 $ANK$，可得 $AK\\perp PD$，\n可知平面 $PDE$ 与平面 $PAD$ 的夹角为 $\\angle AKN$，\n由题意可知：$AN=ND=PG=\\dfrac{1}{2}AM=\\dfrac{\\sqrt{2}}{2}$，$GD=\\sqrt{2}$，\n则 $PD=\\dfrac{\\sqrt{10}}{2}$，$\\sin\\angle PDN=\\cos\\angle PDG=\\dfrac{GD}{PD}=\\dfrac{2}{\\sqrt{5}}$，\n则 $NK=ND\\cdot\\sin\\angle PDN=\\dfrac{2}{\\sqrt{10}}$，$AK=\\dfrac{3}{\\sqrt{10}}$，\n所以平面 $PDE$ 与平面 $PAD$ 的夹角余弦值为 $\\cos\\angle AKN=\\dfrac{NK}{AK}=\\dfrac{2}{3}$；\n若选③：由（1）可知：平面 $DGEH//$ 平面 $BB_1C_1C$，\n因为 $P\\in EG$，平面 $DGEH$ 即为平面 $PDE$，即平面 $PDE//$ 平面 $BB_1C_1C$，\n可得 $BB_1//$ 平面 $PDE$，此时点 $P$ 不唯一，不合题意．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q18-fig1.png",
+        "label": "题目配图"
+      }
+    ],
+    "answer_figures": [
+      {
+        "src": "assets/figures/q18-ans1.png",
+        "label": "解析图1"
+      },
+      {
+        "src": "assets/figures/q18-ans2.png",
+        "label": "解析图2"
+      },
+      {
+        "src": "assets/figures/q18-ans3.png",
+        "label": "解析图3"
+      },
+      {
+        "src": "assets/figures/q18-ans4.png",
+        "label": "解析图4"
+      }
+    ]
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q19",
+    "number": 19,
+    "type": "解答题",
+    "score": null,
+    "question": "已知椭圆 $E$：$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）的一个顶点是 $(2,0)$，离心率为 $\\dfrac{1}{2}$．\n（1）求 $E$ 的方程；\n（2）过点 $A(1,1)$，斜率为 $k(k\\neq\\pm1)$ 的直线交椭圆 $E$ 于 $B$、$C$ 两点，$B$ 关于 $y=x$ 的对称点为 $D$，$DC$ 交 $y=x$ 于 $Q$，若 $|S_{\\triangle ABQ}-S_{\\triangle ACQ}|=\\dfrac{5}{8}$，求 $k$．",
+    "options": [],
+    "answer": "（1）$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$　（2）$k=\\pm\\dfrac{\\sqrt{2}}{4}$",
+    "explanation": "【分析】（1）利用顶点坐标及离心率计算即可得；\n\n（2）设出直线 $l_{BC}$，联立曲线方程可得与交点横坐标有关韦达定理，结合题目所给条件计算可得点 $D$、点 $Q$ 坐标，再利用点到直线距离公式与两点间距离公式可表示出 $S_{\\triangle ABQ}$ 与 $S_{\\triangle ACQ}$，结合题目所给条件与韦达定理计算即可得解．\n\n【小问 1 详解】\n由题意可得 $a=2$，则 $e=\\dfrac{c}{a}=\\dfrac{\\sqrt{a^2-b^2}}{a}=\\dfrac{\\sqrt{4-b^2}}{2}=\\dfrac{1}{2}$，即 $b=\\sqrt{3}$，故 $E$ 的方程为：$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$；\n\n【小问 2 详解】\n由题意可得 $l_{BC}:y=k(x-1)+1$，设 $B(x_1,y_1)$、$C(x_2,y_2)$，\n由 $B$ 关于直线 $y=x$ 对称的点为 $D$，则 $D(y_1,x_1)$，\n联立 $\\begin{cases}\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1\\\\y=k(x-1)+1\\end{cases}$，消去 $y$ 得：$\\left(4k^2+3\\right)x^2-8k(k-1)x+4k^2-8k-8=0$，\n由 $\\dfrac{1^2}{4}+\\dfrac{1^2}{3}=\\dfrac{7}{12}<1$，故 $A$ 在椭圆内部，故 $\\Delta>0$ 恒成立，有 $x_1+x_2=\\dfrac{8k(k-1)}{4k^2+3}$、$x_1x_2=\\dfrac{4k^2-8k-8}{4k^2+3}$，\n则 $y_1+y_2=k(x_1-1)+1+k(x_2-1)+1=k(x_1+x_2)-2k+2$，\n$y_1y_2=\\left[k(x_1-1)+1\\right]\\cdot\\left[k(x_2-1)+1\\right]=k^2x_1x_2+(k-k^2)(x_1+x_2)+k^2-2k+1$，\n$l_{CD}:y=\\dfrac{y_2-x_1}{x_2-y_1}(x-y_1)+x_1$，联立 $\\begin{cases}y=\\dfrac{y_2-x_1}{x_2-y_1}(x-y_1)+x_1\\\\y=x\\end{cases}$，\n则 $x=\\dfrac{y_2-x_1}{x_2-y_1}(x-y_1)+x_1$，即 $(x_2-y_1)x=(y_2-x_1)x-(y_2-x_1)y_1+x_1(x_2-y_1)$，\n整理得 $x=\\dfrac{x_1x_2-y_1y_2}{(x_1+x_2)-(y_1+y_2)}$，即 $Q\\left(\\dfrac{x_1x_2-y_1y_2}{(x_1+x_2)-(y_1+y_2)},\\dfrac{x_1x_2-y_1y_2}{(x_1+x_2)-(y_1+y_2)}\\right)$，\n点 $B$ 到直线 $AQ$ 的距离 $d_1=\\dfrac{|x_1-y_1|}{\\sqrt{2}}$，点 $C$ 到直线 $AQ$ 的距离 $d_2=\\dfrac{|x_2-y_2|}{\\sqrt{2}}$，\n又 $|AQ|=\\sqrt{2}|x_Q-1|$，则 $S_{\\triangle ABQ}=\\dfrac{1}{2}\\cdot\\sqrt{2}|x_Q-1|\\cdot\\dfrac{|x_1-y_1|}{\\sqrt{2}}$，$S_{\\triangle ACQ}=\\dfrac{1}{2}\\cdot\\sqrt{2}|x_Q-1|\\cdot\\dfrac{|x_2-y_2|}{\\sqrt{2}}$，\n故 $|S_{\\triangle ABQ}-S_{\\triangle ACQ}|=\\dfrac{\\sqrt{2}}{2}|x_Q-1|\\cdot\\left|\\dfrac{|x_1-y_1|}{\\sqrt{2}}-\\dfrac{|x_2-y_2|}{\\sqrt{2}}\\right|=\\dfrac{1}{2}|x_Q-1|\\cdot\\left\\\\|x_1-y_1\\right|-|x_2-y_2\\\\|$\\n$=\\dfrac{1}{2}\\left|\\dfrac{x_1x_2-y_1y_2}{(x_1+x_2)-(y_1+y_2)}-1\\right|\\cdot\\left|(x_1x_2-y_1y_2)-(x_1+x_2)+(y_1+y_2)\\right|$\\n$=\\dfrac{1}{2}\\left|(x_1x_2-y_1y_2)-(x_1+x_2)+(y_1+y_2)\\right|$\\n$=\\dfrac{1}{2}\\left|x_1x_2-k^2x_1x_2-(k-k^2)(x_1+x_2)-k^2+2k-1-(x_1+x_2)+k(x_1+x_2)-2k+2\\right|$\\n$=\\dfrac{1}{2}\\left|(1-k^2)x_1x_2-(1-k^2)(x_1+x_2)-k^2+1\\right|$\\n$=\\dfrac{1}{2}\\left|\\dfrac{(1-k^2)(4k^2-8k-8)}{4k^2+3}-\\dfrac{(1-k^2)8k(k-1)}{4k^2+3}-k^2+1\\right|$\\n$=\\dfrac{1}{2}\\left|\\dfrac{4k^2-8k-8-4k^4+8k^3-8k^2}{4k^2+3}-\\dfrac{8k^2-8k-8k^4+8k^3}{4k^2+3}+\\dfrac{4k^4-3k^2+4k^2+3}{4k^2+3}\\right|$\\n$=\\dfrac{1}{2}\\left|\\dfrac{5k^2-5}{4k^2+3}\\right|=\\dfrac{5}{8}$，\n即有 $\\left|5k^2-5\\right|=5k^2+\\dfrac{15}{4}$，若 $k^2>1$，则 $5=\\dfrac{15}{4}$，无解，不符；\n则 $k^2<1$，有 $5-5k^2=5k^2+\\dfrac{15}{4}$，解得 $k=\\pm\\dfrac{\\sqrt{2}}{4}$；\n故 $k=\\pm\\dfrac{\\sqrt{2}}{4}$．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": [
+      {
+        "src": "assets/figures/q19-ans4.png",
+        "label": "解析图"
+      }
+    ]
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q20",
+    "number": 20,
+    "type": "解答题",
+    "score": null,
+    "question": "设函数 $f(x)=x^2+mx-4e^{nx-1}(n\\in\\mathbf{Z})$，曲线 $y=f(x)$ 在点 $(-1,f(-1))$ 处的切线方程为 $4x+e^2y+e^2+8=0$．\n（1）求 $m$，$n$ 的值；\n（2）求 $f(x)$ 的极值点个数；\n（3）求 $y=kx-1(k>0)$ 与 $f(x)$ 交点个数．",
+    "options": [],
+    "answer": "（1）$m=2$，$n=1$　（2）$f(x)$ 有两个极值点　（3）交点个数为（卷面缺失）",
+    "explanation": "【分析】（1）借助导数的几何意义可得 $f'(-1)=-4e^{-2}$、$f(-1)=-1-4e^{-2}$，计算即可得；\n\n（2）求导得到 $f'(x)$ 后，再利用导数研究函数 $f'(x)$ 单调性，即可得 $f'(x)$ 变号零点个数，即可得 $f(x)$ 极值点个数；\n\n（3）构造函数 $h(x)=x^2+2x-4e^{x-1}-kx+1$，利用导数计算可得 $h'(x)=2g(x)-k$，再分 $k>2-2\\ln2$ 及 $0<k\\leq2-2\\ln2$ 进行讨论，当 $k>2-2\\ln2$，结合（2）中所得可得 $h(x)$ 在 $\\mathbf{R}$ 上单调递减，结合零点存在性定理即可得 $h(x)$ 在 $\\mathbf{R}$ 上零点个数，即可得 $y=kx-1(k>0)$ 与 $f(x)$ 交点个数；当 $0<k\\leq2-2\\ln2$ 时，可得 $h'(x)=0$ 有两个实根，分别设为 $x_3$、$x_4$，且 $x_3<x_4$，则得 $h(x)$ 单调性，计算可得 $h(x_3)<0$、$h(x_4)<0$，再利用零点存在性定理即可得 $h(x)$ 在 $\\mathbf{R}$ 上零点个数，即可得 $y=kx-1(k>0)$ 与 $f(x)$ 交点个数．\n\n【小问 1 详解】\n$f'(x)=2x+m-4ne^{nx-1}$，则 $f'(-1)=-2+m-4ne^{-n-1}=-4e^{-2}$，\n$f(-1)=1-m-4e^{-n-1}=\\dfrac{-e^2-8+4}{e^2}=-1-4e^{-2}$，又 $n\\in\\mathbf{Z}$，解得 $\\begin{cases}m=2\\\\n=1\\end{cases}$；\n\n【小问 2 详解】\n由（1）得 $f(x)=x^2+2x-4e^{x-1}$，则 $f'(x)=2x+2-4e^{x-1}=2\\left(x+1-2e^{x-1}\\right)$，\n令 $g(x)=x+1-2e^{x-1}$，则 $g'(x)=1-2e^{x-1}$，\n令 $g'(x)=1-2e^{x-1}=0$，解得 $x=1-\\ln2$，\n则当 $x\\in(-\\infty,1-\\ln2)$ 时，$g'(x)>0$，当 $x\\in(1-\\ln2,+\\infty)$ 时，$g'(x)<0$，\n故 $g(x)$ 在 $(-\\infty,1-\\ln2)$ 上单调递增，在 $(1-\\ln2,+\\infty)$ 上单调递减，\n又 $g(1-\\ln2)=1-\\ln2+1-2e^{\\ln2}=1-\\ln2>0$，\n$g(-1)=-1+1-2e^{-2}=-2e^{-2}<0$，$g(1)=1+1-2e^0=0$，\n故存在 $x_1\\in(-1,1-\\ln2)$，使得 $f'(x_1)=0$，且有 $f'(1)=0$，\n则当 $x\\in(-\\infty,x_1)\\cup(1,+\\infty)$ 时，$f'(x)<0$，当 $x\\in(x_1,1)$ 时，$f'(x)>0$，\n故 $f(x)$ 在 $(-\\infty,x_1)$、$(1,+\\infty)$ 上单调递减，在 $(x_1,1)$ 上单调递增，\n故 $f(x)$ 有两个极值点；\n\n【小问 3 详解】\n令 $x^2+2x-4e^{x-1}=kx-1$，则 $x^2+2x-4e^{x-1}-kx+1=0$，\n令 $h(x)=x^2+2x-4e^{x-1}-kx+1$，则 $h'(x)=2x+2-4e^{x-1}-k=2g(x)-k$；\n若 $k\\geq2g(1-\\ln2)=2-2\\ln2$，则 $h'(x)\\leq0$ 恒成立（不恒为零），\n故 $h(x)$ 在 $\\mathbf{R}$ 上单调递减，又 $h(0)=-4e^{-1}+1-1+\\dfrac{4}{e}<0$，\n当 $x\\to-\\infty$ 时，$h(x)\\to+\\infty$，故 $h(x)$ 在 $\\mathbf{R}$ 上有唯一零点，\n即 $y=kx-1(k>0)$ 与 $f(x)$ 有唯一交点；\n若 $0<k<2-2\\ln2$ 时，$2g(x)-k=0$ 有两个实根，\n设这两个实根分别为 $x_3$、$x_4$，且 $x_3<x_4$，则 $x_3\\in(x_1,1-\\ln2)$、$x_4\\in(1-\\ln2,1)$，\n则当 $x\\in(-\\infty,x_3)\\cup(x_4,+\\infty)$ 时，$h'(x)<0$，当 $x\\in(x_3,x_4)$ 时，$h'(x)>0$，\n故 $h(x)$ 在 $(-\\infty,x_3)$、$(x_4,+\\infty)$ 上单调递减，在 $(x_3,x_4)$ 上单调递增，\n故 $h(x_3)$ 为 $h(x)$ 的极小值，$h(x_4)$ 为 $h(x)$ 的极大值，且 $h(x_3)<h(x_4)$，\n由 $h'(x_4)=2x_4+2-4e^{x_4-1}-k=0$，则 $4e^{x_4-1}=2x_4+2-k$，\n则 $h(x_4)=x_4^2+2x_4-4e^{x_4-1}-kx_4+1=x_4^2+2x_4-(2x_4+2-k)-kx_4+1$\\n$=x_4^2-kx_4+k-1=(x_4-1)\\left[x_4-(k-1)\\right]$，\n由 $0<k\\leq2-2\\ln2$，则 $k-1\\leq1-2\\ln2<x_4$，\n则有 $x_4-1<0$、$x_4-(k-1)>0$，\n故 $h(x_4)<0$，则 $h(x_3)<h(x_4)<0$，\n又 $x\\to-\\infty$ 时，$h(x)\\to+\\infty$，故 $h(x)$ 在 $(-\\infty,x_3)$ 上存在唯一零点，\n即 $y=kx-1(k>0)$ 与 $f(x)$ 有唯一交点；\n\n综上所述：$y=kx-1(k>0)$ 与 $f(x)$ 交点个数为 1．",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "gaokao-2026-beijing-math-q21",
+    "number": 21,
+    "type": "解答题",
+    "score": null,
+    "question": "设 $A=(a_{ij})_{m\\times n}$ 是一个 $m$ 行 $n$ 列的数阵，且数阵中的每一项 $a_{ij}\\in\\{-1,1\\}$，都等于 1 或 $-1$．若对任意 $1\\leq i,p\\leq m$，$1\\leq j,q\\leq n$，其中 $i\\neq p$，$j\\neq q$，且 $|i-p|-|j-q|=2$，都有 $a_{ij}+a_{iq}+a_{pj}+a_{pq}=0$，则称数阵 $A$ 具有性质 $P$．\n（1）判断下列两个数表是否具有性质 $P$．\n$A_1=$\\begin{pmatrix}1&1&-1&1\\\\-1&1&-1&1\\\\1&1&-1&-1\\end{pmatrix}，$A_2=$\\begin{pmatrix}1&1&1&-1\\\\1&-1&1&-1\\\\-1&1&-1&1\\end{pmatrix}；\n（2）若 $m=5,n=4$，则数阵 $A$ 中 1 的个数最多是多少？\n（3）若 $m=n=6$，$a_{11}=1$，且数阵 $A$ 具有性质 $P$，证明：对任意 $i,j\\in\\{1,2,3,4,5,6\\}$，都有 $a_{ij}=a_{i1}a_{1j}$．",
+    "options": [],
+    "answer": "（1）数表 $A_1$ 不具有性质 $P$，数表 $A_2$ 具有性质 $P$　（2）12　（3）证明见解析",
+    "explanation": "【分析】（1）性质 $P$ 的下标约束条件，选取符合要求的四元组代入验证，若存在不满足和为 0 的组合则不具有性质 $P$，反之则具有性质 $P$．\n（2）由性质 $P$ 的和约束推导行列记号的等价乘积约束，确定每行 1 的最大可行数量，结合行之间的符号交替规律计算总 1 的个数的上界，构造符合条件的实例证明上界可达．\n（3）利用性质 $P$ 的乘积等价性质，结合 $a_{11}=1$ 的初始条件，先验证差为 2 的下标组合，再通过递推推广到所有下标 $i,j$，完成证明．\n\n【小问 1 详解】\n对于 $A_1$，只有两行，所以行距只能为 2．\n要满足 $|$ 行距 $|-|$ 列距 $|=2$，列距只能为 0．\n取第 1、2 行和第 1、4 列，四个顶点之和为 $1+(-1)+1+1=2\\neq0$．\n所以 $A_1$ 不具有性质 $P$．\n对于 $A_2$，行距为 1 时，列距只能为 3；行距为 2 时，不存在符合条件的列距．\n因此，只需检验相邻两行与第 1、4 列组成的两个矩形．\n第 1、2 行对应的四个顶点之和为 $1+(-1)+1+(-1)=0$．\n第 2、3 行对应的四个顶点之和为 $1+(-1)+(-1)+1=0$．\n所以 $A_2$ 具有性质 $P$．\n\n【小问 2 详解】\n设第 $i$ 行元素之和为 $s_i=\\displaystyle\\sum_{j=1}^{4}a_{ij}$．\n先考察第 1 行与第 4 行．\n令 $x_j=a_{1j}+a_{4j}(j=1,2,3,4)$．\n对 $j=1,2,3$，第 1、4 行的行距为 3，第 $j$、$j+1$ 列的列距为 1，由性质 $P$ 得 $x_j+x_{j+1}=0$．\n因此 $x_2=-x_1$，$x_3=x_1$，$x_4=-x_1$．从而 $s_1+s_4=x_1+x_2+x_3+x_4=0$．\n同理，考察第 2 行与第 5 行，可得 $s_2+s_5=0$．\n所以整数数阵所有元素之和为 $s_1+s_2+s_3+s_4+s_5=s_3\\leq4$．\n设数阵中 1 的个数为 $N$．\n数阵中共有 20 个数，因此 $-1$ 的个数为 $20-N$，从而 $N-(20-N)\\leq4$．解得 $N\\leq12$．\n下面说明 12 可以达到．\n取 $A=\\begin{pmatrix}1&-1&-1&1\\\\-1&1&1&-1\\\\-1&1&1&-1\\\\1&-1&-1&1\\end{pmatrix}$．\n该数阵中共有 12 个 1．\n对于 $m=5,n=4$ 的数阵，可能的行距、列距组合只有 $(1,3),(3,1),(4,2)$．\n当行距、列距为 $(1,3)$ 时，相邻两行第 1、4 列的四个数之和均为 0；\n当行距、列距为 $(3,1)$ 时，第 1、4 行以及第 2、5 行对应各列的元素之和均为 0；\n当行距、列距为 $(4,2)$ 时，第 1、5 行与相距 2 的两列组成的四个数之和也为 0．\n所以该数阵具有性质 $P$，且 1 的个数为 12．\n因此，1 的个数最多为 12．\n\n【小问 3 详解】\n略",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": [
+      {
+        "src": "assets/figures/q21-ans1.png",
+        "label": "解析图"
+      }
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "id": "gaokao-2026-national-math-p2",
+  "title": "2026 全国 2 卷高考数学",
+  "exam": "高考",
+  "year": 2026,
+  "province": "全国",
+  "subject": "数学",
+  "question_count": 19,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "由仓库所有者提供并确认纳入 CNExams 项目。"
+  },
+  "updated_at": "2026-12-10"
+}

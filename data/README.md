@@ -5,21 +5,22 @@
 ```text
 data/
 ├── catalog.json
+├── catalog.js
 └── gaokao/
     └── 2026/
-        └── guangdong/
-            └── chemistry/
-                ├── paper.json
-                ├── questions.json
-                ├── data.js
-                ├── originals/
-                └── assets/
+        ├── guangdong/chemistry/
+        ├── national/math/paper-1/
+        ├── national/math/paper-2/
+        ├── shanghai/math/spring/
+        ├── shanghai/math/autumn/
+        ├── beijing/math/
+        └── tianjin/math/
 ```
 
 ## 每套试卷包含
 
 - `paper.json`：试卷元数据与原卷清单。
-- `questions.json`：结构化题干、答案、解析和配图路径。
+- `questions.json`：结构化题干、选项、答案、解析和配图路径。
 - `data.js`：供静态页面直接加载的浏览器数据版本。
 - `originals/`：空白卷、解析卷等原卷 PDF/Word。
 - `assets/`：题目页、解析页、题目配图和解析配图。
@@ -28,6 +29,12 @@ data/
 
 ## 当前数据集
 
-- 2026 广东高考化学：20 题，2 份 PDF 原卷。
+- 2026 广东高考化学：20 题。
+- 2026 全国 1 卷高考数学：19 题。
+- 2026 全国 2 卷高考数学：19 题。
+- 2026 上海春考高考数学：21 题。
+- 2026 上海秋考高考数学：21 题。
+- 2026 北京高考数学：21 题。
+- 2026 天津高考数学：20 题。
 
 新增数据集前请阅读 [数据与授权政策](../docs/data-policy.md)。

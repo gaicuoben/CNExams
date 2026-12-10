@@ -1,22 +1,29 @@
 (() => {
   'use strict';
 
-  const dataset = window.CNEXAMS_DATASET;
-  if (!dataset || !Array.isArray(dataset.questions)) {
-    throw new Error('CNExams dataset is not loaded.');
+  const catalog = window.CNEXAMS_CATALOG;
+  if (!catalog || !Array.isArray(catalog.datasets) || !catalog.datasets.length) {
+    throw new Error('CNExams catalog is not loaded.');
   }
 
-  const datasetBase = 'data/gaokao/2026/guangdong/chemistry/';
-  const questions = dataset.questions.slice().sort((a, b) => a.number - b.number);
   const state = {
-    filtered: questions,
-    currentNumber: questions[0]?.number ?? 1,
+    entry: null,
+    dataset: null,
+    questions: [],
+    filtered: [],
+    currentNumber: 1,
     view: 'question',
   };
 
   const elements = {
+    datasetSelect: document.getElementById('datasetSelect'),
+    datasetEyebrow: document.getElementById('datasetEyebrow'),
+    datasetTitle: document.getElementById('datasetTitle'),
+    datasetDescription: document.getElementById('datasetDescription'),
     questionCount: document.getElementById('questionCount'),
     figureCount: document.getElementById('figureCount'),
+    originalCount: document.getElementById('originalCount'),
+    footerDataset: document.getElementById('footerDataset'),
     visibleCount: document.getElementById('visibleCount'),
     searchInput: document.getElementById('searchInput'),
     questionList: document.getElementById('questionList'),
@@ -24,6 +31,7 @@
     questionPages: document.getElementById('questionPages'),
     questionTitle: document.getElementById('questionTitle'),
     questionText: document.getElementById('questionText'),
+    questionOptions: document.getElementById('questionOptions'),
     questionFigures: document.getElementById('questionFigures'),
     questionPageFigure: document.getElementById('questionPageFigure'),
     questionPageImage: document.getElementById('questionPageImage'),
@@ -32,10 +40,14 @@
     answerFigures: document.getElementById('answerFigures'),
     answerPageFigure: document.getElementById('answerPageFigure'),
     answerPageImage: document.getElementById('answerPageImage'),
+    compareGrid: document.getElementById('compareGrid'),
+    compareFallback: document.getElementById('compareFallback'),
     compareQuestionPage: document.getElementById('compareQuestionPage'),
     compareAnswerPage: document.getElementById('compareAnswerPage'),
     compareQuestionImage: document.getElementById('compareQuestionImage'),
     compareAnswerImage: document.getElementById('compareAnswerImage'),
+    compareBlankLink: document.getElementById('compareBlankLink'),
+    compareSolutionLink: document.getElementById('compareSolutionLink'),
     pageIndicator: document.getElementById('pageIndicator'),
     prevButton: document.getElementById('prevButton'),
     nextButton: document.getElementById('nextButton'),
@@ -43,16 +55,65 @@
     solutionPaperLink: document.getElementById('solutionPaperLink'),
   };
 
+  function datasetBase() {
+    return `data/${state.entry.path}/`;
+  }
+
   function assetUrl(path) {
-    return new URL(path, new URL(datasetBase, window.location.href)).href;
+    return new URL(path, new URL(datasetBase(), window.location.href)).href;
   }
 
   function currentQuestion() {
-    return questions.find((question) => question.number === state.currentNumber) ?? questions[0];
+    return state.questions.find((question) => question.number === state.currentNumber) ?? state.questions[0];
   }
 
   function plainText(value) {
     return String(value ?? '').replace(/\s+/g, ' ').trim();
+  }
+
+  function typesetMath() {
+    if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+      window.MathJax.typesetPromise([
+        elements.questionText,
+        elements.questionOptions,
+        elements.answerText,
+        elements.explanationText,
+      ]).catch(() => {});
+    }
+  }
+
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = src;
+      script.onload = () => {
+        script.remove();
+        resolve();
+      };
+      script.onerror = () => {
+        script.remove();
+        reject(new Error(`Failed to load ${src}`));
+      };
+      document.body.append(script);
+    });
+  }
+
+  function renderDatasetHeader() {
+    const { paper, questions } = state.dataset;
+    const figureCount = questions.reduce(
+      (total, question) => total + (question.figures?.length ?? 0) + (question.answer_figures?.length ?? 0),
+      0,
+    );
+    const originalCount = paper.originals?.length ?? 0;
+
+    elements.datasetEyebrow.textContent = `${paper.year} ${paper.exam.toUpperCase()} · ${paper.province.toUpperCase()} · ${paper.subject.toUpperCase()}`;
+    elements.datasetTitle.textContent = paper.title;
+    elements.datasetDescription.textContent = `完整收录 ${questions.length} 道题的结构化题干、参考答案、逐题解析、题目配图与原卷文件。所有资源均使用站内相对路径，可直接静态部署。`;
+    elements.questionCount.textContent = String(questions.length);
+    elements.figureCount.textContent = String(figureCount);
+    elements.originalCount.textContent = String(originalCount);
+    elements.footerDataset.textContent = `${paper.title} · ${questions.length} 题 · 静态前端`;
+    document.title = `CNExams · ${paper.title}`;
   }
 
   function renderList() {
@@ -91,6 +152,24 @@
     }
   }
 
+  function renderOptions(options) {
+    elements.questionOptions.replaceChildren();
+    const items = options ?? [];
+    elements.questionOptions.hidden = items.length === 0;
+    for (const option of items) {
+      const row = document.createElement('div');
+      row.className = 'option-item';
+      const key = document.createElement('span');
+      key.className = 'option-key';
+      key.textContent = option.key;
+      const content = document.createElement('span');
+      content.className = 'option-content';
+      content.textContent = option.content_md;
+      row.append(key, content);
+      elements.questionOptions.append(row);
+    }
+  }
+
   function renderFigures(container, figures) {
     container.replaceChildren();
     for (const figure of figures ?? []) {
@@ -123,92 +202,155 @@
     const question = currentQuestion();
     if (!question) return;
 
+    const pageParts = [];
+    if (question.question_page) pageParts.push(`题目第 ${question.question_page} 页`);
+    if (question.answer_page) pageParts.push(`解析第 ${question.answer_page} 页`);
+    if (question.score !== null && question.score !== undefined) pageParts.push(`${question.score} 分`);
+
     elements.questionType.textContent = question.type;
-    elements.questionPages.textContent = `题目第 ${question.question_page} 页 · 解析第 ${question.answer_page} 页`;
+    elements.questionPages.textContent = pageParts.join(' · ');
     elements.questionTitle.textContent = `第 ${question.number} 题`;
     elements.questionText.textContent = question.question;
+    renderOptions(question.options);
     elements.answerText.textContent = question.answer || '暂无答案';
     elements.explanationText.textContent = question.explanation || '暂无解析';
 
     renderFigures(elements.questionFigures, question.figures);
     renderFigures(elements.answerFigures, question.answer_figures);
 
-    elements.questionPageImage.src = assetUrl(question.question_image);
-    elements.questionPageImage.alt = `第 ${question.number} 题原卷题目页`;
-    elements.answerPageImage.src = assetUrl(question.answer_image);
-    elements.answerPageImage.alt = `第 ${question.number} 题原卷解析页`;
-    elements.questionPageFigure.hidden = false;
-    elements.answerPageFigure.hidden = false;
+    const hasQuestionPage = Boolean(question.question_image);
+    const hasAnswerPage = Boolean(question.answer_image);
+    elements.questionPageFigure.hidden = !hasQuestionPage;
+    elements.answerPageFigure.hidden = !hasAnswerPage;
+    if (hasQuestionPage) {
+      elements.questionPageImage.src = assetUrl(question.question_image);
+      elements.questionPageImage.alt = `第 ${question.number} 题原卷题目页`;
+    }
+    if (hasAnswerPage) {
+      elements.answerPageImage.src = assetUrl(question.answer_image);
+      elements.answerPageImage.alt = `第 ${question.number} 题原卷解析页`;
+    }
 
-    elements.compareQuestionPage.textContent = String(question.question_page);
-    elements.compareAnswerPage.textContent = String(question.answer_page);
-    elements.compareQuestionImage.src = assetUrl(question.question_image);
-    elements.compareAnswerImage.src = assetUrl(question.answer_image);
+    const hasComparePages = hasQuestionPage && hasAnswerPage;
+    elements.compareGrid.hidden = !hasComparePages;
+    elements.compareFallback.hidden = hasComparePages;
+    if (hasComparePages) {
+      elements.compareQuestionPage.textContent = String(question.question_page);
+      elements.compareAnswerPage.textContent = String(question.answer_page);
+      elements.compareQuestionImage.src = assetUrl(question.question_image);
+      elements.compareAnswerImage.src = assetUrl(question.answer_image);
+    }
 
-    const index = questions.findIndex((item) => item.number === question.number);
-    elements.pageIndicator.textContent = `${index + 1} / ${questions.length}`;
+    const index = state.questions.findIndex((item) => item.number === question.number);
+    elements.pageIndicator.textContent = `${index + 1} / ${state.questions.length}`;
     elements.prevButton.disabled = index <= 0;
-    elements.nextButton.disabled = index >= questions.length - 1;
+    elements.nextButton.disabled = index >= state.questions.length - 1;
 
     renderList();
+    setTimeout(typesetMath, 0);
+  }
+
+  function updateHash() {
+    try {
+      const params = new URLSearchParams();
+      params.set('dataset', state.entry.id);
+      params.set('q', String(state.currentNumber));
+      history.replaceState(null, '', `#${params.toString()}`);
+    } catch (_) {
+      // Some file:// browsers restrict History API updates.
+    }
   }
 
   function selectQuestion(number, updateHash = true) {
     state.currentNumber = number;
     renderQuestion();
-    if (updateHash) {
-      try {
-        history.replaceState(null, '', `#q${number}`);
-      } catch (_) {
-        // Some file:// browsers restrict History API updates.
-      }
-    }
+    if (updateHash) updateHash();
   }
 
   function move(delta) {
-    const index = questions.findIndex((question) => question.number === state.currentNumber);
-    const next = questions[index + delta];
+    const index = state.questions.findIndex((question) => question.number === state.currentNumber);
+    const next = state.questions[index + delta];
     if (next) selectQuestion(next.number);
   }
 
   function filterQuestions() {
     const query = elements.searchInput.value.trim().toLowerCase();
-    state.filtered = questions.filter((question) => {
+    state.filtered = state.questions.filter((question) => {
       if (!query) return true;
-      return [question.number, question.type, question.question, question.answer, question.explanation]
-        .join(' ')
-        .toLowerCase()
-        .includes(query);
+      return [
+        question.number,
+        question.type,
+        question.question,
+        question.answer,
+        question.explanation,
+        ...(question.options ?? []).map((option) => `${option.key} ${option.content_md}`),
+      ].join(' ').toLowerCase().includes(query);
     });
     renderList();
   }
 
   function initLinks() {
-    for (const original of dataset.paper.originals ?? []) {
-      const link = original.format === 'pdf' && original.title === '空白卷'
+    for (const original of state.dataset.paper.originals ?? []) {
+      const link = original.title === '空白卷'
         ? elements.blankPaperLink
-        : original.format === 'pdf' && original.title === '解析卷'
+        : original.title === '解析卷'
           ? elements.solutionPaperLink
           : null;
-      if (link) link.href = assetUrl(original.path);
-    }
-  }
-
-  function initHash() {
-    const match = window.location.hash.match(/^#q(\d+)$/);
-    if (match) {
-      const number = Number(match[1]);
-      if (questions.some((question) => question.number === number)) {
-        state.currentNumber = number;
+      if (link) {
+        link.href = assetUrl(original.path);
+        link.textContent = `下载${original.title} ${original.format.toUpperCase()}`;
       }
     }
+    elements.compareBlankLink.href = elements.blankPaperLink.href;
+    elements.compareSolutionLink.href = elements.solutionPaperLink.href;
   }
 
-  elements.questionCount.textContent = String(questions.length);
-  elements.figureCount.textContent = String(questions.reduce(
-    (total, question) => total + (question.figures?.length ?? 0) + (question.answer_figures?.length ?? 0),
-    0,
-  ));
+  function parseHash() {
+    const hash = window.location.hash.slice(1);
+    if (!hash) return {};
+    if (/^q\d+$/.test(hash)) return { q: Number(hash.slice(1)) };
+    return Object.fromEntries(new URLSearchParams(hash).entries());
+  }
+
+  async function loadDataset(id, questionNumber = 1) {
+    const entry = catalog.datasets.find((item) => item.id === id) ?? catalog.datasets[0];
+    elements.datasetSelect.disabled = true;
+    try {
+      await loadScript(`data/${entry.path}/data.js`);
+      const dataset = window.CNEXAMS_DATASET;
+      if (!dataset || !Array.isArray(dataset.questions)) {
+        throw new Error(`Invalid dataset: ${entry.id}`);
+      }
+      state.entry = entry;
+      state.dataset = dataset;
+      state.questions = dataset.questions.slice().sort((a, b) => a.number - b.number);
+      state.filtered = state.questions;
+      state.currentNumber = state.questions.some((question) => question.number === questionNumber)
+        ? questionNumber
+        : state.questions[0]?.number ?? 1;
+      elements.datasetSelect.value = entry.id;
+      elements.searchInput.value = '';
+      renderDatasetHeader();
+      initLinks();
+      renderQuestion();
+      setView('question');
+    } finally {
+      elements.datasetSelect.disabled = false;
+    }
+  }
+
+  function initDatasetSelect() {
+    for (const entry of catalog.datasets) {
+      const option = document.createElement('option');
+      option.value = entry.id;
+      option.textContent = `${entry.title} · ${entry.question_count} 题`;
+      elements.datasetSelect.append(option);
+    }
+    elements.datasetSelect.addEventListener('change', () => {
+      loadDataset(elements.datasetSelect.value, 1);
+    });
+  }
+
   elements.searchInput.addEventListener('input', filterQuestions);
   elements.prevButton.addEventListener('click', () => move(-1));
   elements.nextButton.addEventListener('click', () => move(1));
@@ -223,8 +365,9 @@
     if (event.key === 'ArrowRight') move(1);
   });
 
-  initLinks();
-  initHash();
-  renderQuestion();
-  setView('question');
+  window.addEventListener('load', typesetMath);
+
+  initDatasetSelect();
+  const hash = parseHash();
+  loadDataset(hash.dataset ?? catalog.datasets[0].id, Number(hash.q) || 1);
 })();

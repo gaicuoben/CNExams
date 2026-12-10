@@ -25,7 +25,8 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           node --check app.js
-          node --check data/gaokao/2026/guangdong/chemistry/data.js
+          node --check data/catalog.js
+          while IFS= read -r file; do node --check "$file"; done < <(find data -name data.js -type f | sort)
 
       - name: Validate JSON and relative resources
         run: |
@@ -36,17 +37,29 @@ jobs:
           root = Path.cwd()
           catalog = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))
           assert catalog["datasets"], "catalog must contain at least one dataset"
+          catalog_js = (root / "data/catalog.js").read_text(encoding="utf-8")
+          prefix = "window.CNEXAMS_CATALOG = "
+          assert catalog_js.startswith(prefix) and catalog_js.rstrip().endswith(";")
+          assert json.loads(catalog_js[len(prefix):].rstrip()[:-1]) == catalog
 
           for entry in catalog["datasets"]:
               dataset_dir = root / "data" / entry["path"]
               paper = json.loads((dataset_dir / "paper.json").read_text(encoding="utf-8"))
               questions = json.loads((dataset_dir / "questions.json").read_text(encoding="utf-8"))
+              data_js = (dataset_dir / "data.js").read_text(encoding="utf-8")
+              prefix = "window.CNEXAMS_DATASET = "
+              assert data_js.startswith(prefix) and data_js.rstrip().endswith(";")
+              assert json.loads(data_js[len(prefix):].rstrip()[:-1]) == {"paper": paper, "questions": questions}
+
               assert paper["question_count"] == len(questions), entry["id"]
               assert len({q["id"] for q in questions}) == len(questions), entry["id"]
 
               paths = [item["path"] for item in paper["originals"]]
               for question in questions:
-                  paths.extend([question["question_image"], question["answer_image"]])
+                  if question.get("question_image"):
+                      paths.append(question["question_image"])
+                  if question.get("answer_image"):
+                      paths.append(question["answer_image"])
                   paths.extend(item["src"] for item in question["figures"])
                   paths.extend(item["src"] for item in question["answer_figures"])
 
@@ -56,5 +69,6 @@ jobs:
                   assert ".." not in path.parts, f"parent path: {relative}"
                   assert (dataset_dir / path).is_file(), f"missing resource: {dataset_dir / relative}"
 
-          print(f"OK: {len(catalog['datasets'])} dataset(s), all relative resources resolved")
+          total = sum(item["question_count"] for item in catalog["datasets"])
+          print(f"OK: {len(catalog['datasets'])} dataset(s), {total} questions, all relative resources resolved")
           PY
