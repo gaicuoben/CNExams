@@ -11,8 +11,8 @@
     dataset: null,
     questions: [],
     filtered: [],
-    currentNumber: 1,
-    view: 'question',
+    currentNumber: null,
+    drawerOpen: false,
   };
 
   const elements = {
@@ -22,7 +22,8 @@
     catalogSummary: document.getElementById('catalogSummary'),
     totalDatasets: document.getElementById('totalDatasets'),
     totalQuestions: document.getElementById('totalQuestions'),
-    totalYears: document.getElementById('totalYears'),
+    totalSubjects: document.getElementById('totalSubjects'),
+    totalRegions: document.getElementById('totalRegions'),
     datasetSelect: document.getElementById('datasetSelect'),
     datasetEyebrow: document.getElementById('datasetEyebrow'),
     datasetTitle: document.getElementById('datasetTitle'),
@@ -33,34 +34,30 @@
     footerDataset: document.getElementById('footerDataset'),
     visibleCount: document.getElementById('visibleCount'),
     searchInput: document.getElementById('searchInput'),
-    questionList: document.getElementById('questionList'),
-    questionType: document.getElementById('questionType'),
-    questionPages: document.getElementById('questionPages'),
-    questionTitle: document.getElementById('questionTitle'),
-    questionText: document.getElementById('questionText'),
-    questionOptions: document.getElementById('questionOptions'),
-    questionFigures: document.getElementById('questionFigures'),
-    questionPageFigure: document.getElementById('questionPageFigure'),
-    questionPageImage: document.getElementById('questionPageImage'),
-    answerText: document.getElementById('answerText'),
-    explanationText: document.getElementById('explanationText'),
-    answerFigures: document.getElementById('answerFigures'),
-    answerPageFigure: document.getElementById('answerPageFigure'),
-    answerPageImage: document.getElementById('answerPageImage'),
-    compareGrid: document.getElementById('compareGrid'),
-    compareFallback: document.getElementById('compareFallback'),
-    compareQuestionPage: document.getElementById('compareQuestionPage'),
-    compareAnswerPage: document.getElementById('compareAnswerPage'),
-    compareQuestionImage: document.getElementById('compareQuestionImage'),
-    compareAnswerImage: document.getElementById('compareAnswerImage'),
-    compareBlankLink: document.getElementById('compareBlankLink'),
-    compareSolutionLink: document.getElementById('compareSolutionLink'),
-    pageIndicator: document.getElementById('pageIndicator'),
-    prevButton: document.getElementById('prevButton'),
-    nextButton: document.getElementById('nextButton'),
+    questionNav: document.getElementById('questionNav'),
+    questionStream: document.getElementById('questionStream'),
     blankPaperLink: document.getElementById('blankPaperLink'),
     solutionPaperLink: document.getElementById('solutionPaperLink'),
+    drawerOverlay: document.getElementById('drawerOverlay'),
+    questionDrawer: document.getElementById('questionDrawer'),
+    drawerClose: document.getElementById('drawerClose'),
+    drawerTitle: document.getElementById('drawerTitle'),
+    drawerType: document.getElementById('drawerType'),
+    drawerPages: document.getElementById('drawerPages'),
+    drawerQuestionText: document.getElementById('drawerQuestionText'),
+    drawerOptions: document.getElementById('drawerOptions'),
+    drawerAnswer: document.getElementById('drawerAnswer'),
+    drawerExplanation: document.getElementById('drawerExplanation'),
+    drawerKnowledge: document.getElementById('drawerKnowledge'),
+    drawerFigures: document.getElementById('drawerFigures'),
+    drawerBlankLink: document.getElementById('drawerBlankLink'),
+    drawerPrev: document.getElementById('drawerPrev'),
+    drawerNext: document.getElementById('drawerNext'),
+    drawerIndicator: document.getElementById('drawerIndicator'),
   };
+
+  const regionOrder = ['全国', '北京', '天津', '上海', '广东', '山东', '江苏', '河北', '河南', '湖北', '湖南', '浙江', '江西', '云南', '贵州', '四川', '黑吉辽蒙', '陕晋青宁'];
+  const regionRank = Object.fromEntries(regionOrder.map((name, index) => [name, index]));
 
   function datasetBase() {
     return `data/${state.entry.path}/`;
@@ -70,22 +67,17 @@
     return new URL(path, new URL(datasetBase(), window.location.href)).href;
   }
 
-  function currentQuestion() {
-    return state.questions.find((question) => question.number === state.currentNumber) ?? state.questions[0];
-  }
-
   function plainText(value) {
     return String(value ?? '').replace(/\s+/g, ' ').trim();
   }
 
+  function currentQuestion() {
+    return state.questions.find((question) => question.number === state.currentNumber) ?? null;
+  }
+
   function typesetMath() {
     if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
-      window.MathJax.typesetPromise([
-        elements.questionText,
-        elements.questionOptions,
-        elements.answerText,
-        elements.explanationText,
-      ]).catch(() => {});
+      window.MathJax.typesetPromise([elements.questionStream, elements.drawerBody || elements.questionDrawer]).catch(() => {});
     }
   }
 
@@ -106,6 +98,7 @@
   }
 
   function showCatalog() {
+    closeDrawer(false);
     elements.catalogView.hidden = false;
     elements.paperView.hidden = true;
     document.title = 'CNExams · 中高考真题数据集';
@@ -120,13 +113,21 @@
   }
 
   function renderCatalog() {
-    const datasets = catalog.datasets.slice().sort((a, b) => b.year - a.year || a.province.localeCompare(b.province, 'zh-CN'));
+    const datasets = catalog.datasets.slice().sort((a, b) =>
+      b.year - a.year ||
+      (regionRank[a.province] ?? 999) - (regionRank[b.province] ?? 999) ||
+      a.subject.localeCompare(b.subject, 'zh-CN') ||
+      a.title.localeCompare(b.title, 'zh-CN')
+    );
     const years = [...new Set(datasets.map((item) => item.year))];
     const totalQuestions = datasets.reduce((total, item) => total + item.question_count, 0);
+    const subjects = new Set(datasets.map((item) => item.subject));
+    const regions = new Set(datasets.map((item) => item.province));
 
     elements.totalDatasets.textContent = String(datasets.length);
     elements.totalQuestions.textContent = String(totalQuestions);
-    elements.totalYears.textContent = String(years.length);
+    elements.totalSubjects.textContent = String(subjects.size);
+    elements.totalRegions.textContent = String(regions.size);
     elements.catalogSummary.textContent = `${datasets.length} 套试卷 · ${totalQuestions} 道题 · ${years.length} 个年份`;
     elements.catalogYears.replaceChildren();
 
@@ -145,9 +146,9 @@
 
       const regionList = document.createElement('div');
       regionList.className = 'region-list';
-      const regions = [...new Set(yearDatasets.map((item) => item.province))];
+      const regionsInYear = [...new Set(yearDatasets.map((item) => item.province))];
 
-      for (const region of regions) {
+      for (const region of regionsInYear) {
         const regionDatasets = yearDatasets.filter((item) => item.province === region);
         const regionSection = document.createElement('section');
         regionSection.className = 'region-section';
@@ -156,39 +157,30 @@
         regionName.className = 'region-name';
         regionName.textContent = region;
 
-        const paperGrid = document.createElement('div');
-        paperGrid.className = 'paper-grid';
-
+        const rows = document.createElement('div');
+        rows.className = 'ledger-rows';
         for (const entry of regionDatasets) {
-          const card = document.createElement('a');
-          card.className = 'paper-card-link';
-          card.href = `#dataset=${encodeURIComponent(entry.id)}&q=1`;
+          const row = document.createElement('a');
+          row.className = 'ledger-row';
+          row.href = `#dataset=${encodeURIComponent(entry.id)}&q=1`;
 
-          const top = document.createElement('div');
-          top.className = 'paper-card-top';
           const subject = document.createElement('span');
-          subject.className = 'paper-card-subject';
+          subject.className = 'ledger-subject';
           subject.textContent = entry.subject;
-          const count = document.createElement('span');
-          count.className = 'paper-card-count';
-          count.textContent = `${entry.question_count} 题`;
-          top.append(subject, count);
-
-          const body = document.createElement('div');
-          const title = document.createElement('h3');
+          const title = document.createElement('span');
+          title.className = 'ledger-title';
           title.textContent = entry.title;
-          const description = document.createElement('p');
-          description.textContent = `${entry.exam} · ${entry.province} · ${entry.subject}`;
-          body.append(title, description);
-
-          const action = document.createElement('span');
-          action.className = 'paper-card-action';
-          action.textContent = '进入逐题浏览 →';
-          card.append(top, body, action);
-          paperGrid.append(card);
+          const count = document.createElement('span');
+          count.className = 'ledger-count';
+          count.textContent = `${entry.question_count} 题`;
+          const arrow = document.createElement('span');
+          arrow.className = 'ledger-arrow';
+          arrow.textContent = '↗';
+          row.append(subject, title, count, arrow);
+          rows.append(row);
         }
 
-        regionSection.append(regionName, paperGrid);
+        regionSection.append(regionName, rows);
         regionList.append(regionSection);
       }
 
@@ -203,58 +195,20 @@
       (total, question) => total + (question.figures?.length ?? 0) + (question.answer_figures?.length ?? 0),
       0,
     );
-    const originalCount = paper.originals?.length ?? 0;
-
-    elements.datasetEyebrow.textContent = `${paper.year} ${paper.exam.toUpperCase()} · ${paper.province.toUpperCase()} · ${paper.subject.toUpperCase()}`;
+    elements.datasetEyebrow.textContent = `${paper.year} ${paper.exam} · ${paper.province} · ${paper.subject}`;
     elements.datasetTitle.textContent = paper.title;
-    elements.datasetDescription.textContent = `完整收录 ${questions.length} 道题的结构化题干、参考答案、逐题解析、题目配图与原卷文件。所有资源均使用站内相对路径，可直接静态部署。`;
+    elements.datasetDescription.textContent = `共 ${questions.length} 道题。题目连续展示，点击任意题目可在右侧查看答案、解析与知识点。`;
     elements.questionCount.textContent = String(questions.length);
     elements.figureCount.textContent = String(figureCount);
-    elements.originalCount.textContent = String(originalCount);
-    elements.footerDataset.textContent = `${paper.title} · ${questions.length} 题 · 静态前端`;
+    elements.originalCount.textContent = String(paper.originals?.length ?? 0);
+    elements.footerDataset.textContent = `${paper.title} · ${questions.length} 题`;
     document.title = `CNExams · ${paper.title}`;
   }
 
-  function renderList() {
-    elements.questionList.replaceChildren();
-    elements.visibleCount.textContent = String(state.filtered.length);
-
-    if (!state.filtered.length) {
-      const empty = document.createElement('p');
-      empty.className = 'empty-state';
-      empty.textContent = '没有匹配的题目';
-      elements.questionList.append(empty);
-      return;
-    }
-
-    for (const question of state.filtered) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'question-item' + (question.number === state.currentNumber ? ' active' : '');
-      button.dataset.number = String(question.number);
-      button.setAttribute('aria-current', question.number === state.currentNumber ? 'true' : 'false');
-
-      const number = document.createElement('span');
-      number.className = 'question-number';
-      number.textContent = String(question.number).padStart(2, '0');
-
-      const summary = document.createElement('span');
-      summary.className = 'question-summary';
-      const title = document.createElement('strong');
-      title.textContent = `第 ${question.number} 题 · ${question.type}`;
-      const preview = document.createElement('small');
-      preview.textContent = plainText(question.question).slice(0, 42);
-      summary.append(title, preview);
-      button.append(number, summary);
-      button.addEventListener('click', () => selectQuestion(question.number));
-      elements.questionList.append(button);
-    }
-  }
-
-  function renderOptions(options) {
-    elements.questionOptions.replaceChildren();
+  function renderOptions(container, options) {
+    container.replaceChildren();
     const items = options ?? [];
-    elements.questionOptions.hidden = items.length === 0;
+    container.hidden = items.length === 0;
     for (const option of items) {
       const row = document.createElement('div');
       row.className = 'option-item';
@@ -262,10 +216,10 @@
       key.className = 'option-key';
       key.textContent = option.key;
       const content = document.createElement('span');
-      content.className = 'option-content';
+      content.className = 'option-content rich-text';
       content.textContent = option.content_md;
       row.append(key, content);
-      elements.questionOptions.append(row);
+      container.append(row);
     }
   }
 
@@ -285,91 +239,203 @@
     }
   }
 
-  function setView(view) {
-    state.view = view;
-    for (const tab of document.querySelectorAll('.tab')) {
-      const active = tab.dataset.view === view;
-      tab.classList.toggle('active', active);
-      tab.setAttribute('aria-selected', active ? 'true' : 'false');
+  function questionMeta(question) {
+    const parts = [];
+    if (question.score !== null && question.score !== undefined) parts.push(`${question.score} 分`);
+    if (question.question_page) parts.push(`原卷第 ${question.question_page} 页`);
+    return parts.join(' · ');
+  }
+
+  function createQuestionCard(question) {
+    const card = document.createElement('article');
+    card.className = 'question-card';
+    card.id = `question-${question.number}`;
+    card.dataset.number = String(question.number);
+    card.tabIndex = 0;
+    card.setAttribute('role', 'button');
+    card.setAttribute('aria-label', `第 ${question.number} 题，查看答案与解析`);
+
+    const head = document.createElement('div');
+    head.className = 'question-card-head';
+    const number = document.createElement('span');
+    number.className = 'question-number';
+    number.textContent = `QUESTION ${String(question.number).padStart(2, '0')}`;
+    const meta = document.createElement('div');
+    meta.className = 'question-meta';
+    const type = document.createElement('span');
+    type.className = 'pill';
+    type.textContent = question.type;
+    const pages = document.createElement('span');
+    pages.textContent = questionMeta(question);
+    meta.append(type, pages);
+    head.append(number, meta);
+
+    const text = document.createElement('div');
+    text.className = 'rich-text question-text';
+    text.textContent = question.question;
+
+    const options = document.createElement('div');
+    options.className = 'option-list';
+    renderOptions(options, question.options);
+
+    const figures = document.createElement('div');
+    figures.className = 'figure-grid';
+    renderFigures(figures, question.figures);
+
+    const foot = document.createElement('div');
+    foot.className = 'question-card-foot';
+    const hint = document.createElement('span');
+    hint.className = 'question-hint';
+    hint.textContent = '点击题目查看答案、解析与知识点';
+    const button = document.createElement('button');
+    button.className = 'detail-button';
+    button.type = 'button';
+    button.textContent = '查看详情 →';
+    foot.append(hint, button);
+
+    const open = () => openDrawer(question.number);
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        open();
+      }
+    });
+    card.append(head, text, options, figures, foot);
+    return card;
+  }
+
+  function renderQuestionNav() {
+    elements.questionNav.replaceChildren();
+    elements.visibleCount.textContent = String(state.filtered.length);
+    if (!state.filtered.length) {
+      const empty = document.createElement('p');
+      empty.className = 'empty-state';
+      empty.textContent = '没有匹配的题目';
+      elements.questionNav.append(empty);
+      return;
     }
-    for (const pane of document.querySelectorAll('.pane')) {
-      pane.hidden = pane.id !== `pane-${view}`;
+    for (const question of state.filtered) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'nav-item' + (question.number === state.currentNumber ? ' active' : '');
+      button.dataset.number = String(question.number);
+      const number = document.createElement('span');
+      number.className = 'nav-number';
+      number.textContent = String(question.number).padStart(2, '0');
+      const summary = document.createElement('span');
+      const title = document.createElement('strong');
+      title.textContent = `第 ${question.number} 题 · ${question.type}`;
+      const preview = document.createElement('small');
+      preview.textContent = plainText(question.question).slice(0, 30);
+      summary.append(title, preview);
+      button.append(number, summary);
+      button.addEventListener('click', () => {
+        scrollToQuestion(question.number);
+        openDrawer(question.number);
+      });
+      elements.questionNav.append(button);
     }
   }
 
-  function renderQuestion() {
-    const question = currentQuestion();
-    if (!question) return;
-
-    const pageParts = [];
-    if (question.question_page) pageParts.push(`题目第 ${question.question_page} 页`);
-    if (question.answer_page) pageParts.push(`解析第 ${question.answer_page} 页`);
-    if (question.score !== null && question.score !== undefined) pageParts.push(`${question.score} 分`);
-
-    elements.questionType.textContent = question.type;
-    elements.questionPages.textContent = pageParts.join(' · ');
-    elements.questionTitle.textContent = `第 ${question.number} 题`;
-    elements.questionText.textContent = question.question;
-    renderOptions(question.options);
-    elements.answerText.textContent = question.answer || '暂无答案';
-    elements.explanationText.textContent = question.explanation || '暂无解析';
-
-    renderFigures(elements.questionFigures, question.figures);
-    renderFigures(elements.answerFigures, question.answer_figures);
-
-    const hasQuestionPage = Boolean(question.question_image);
-    const hasAnswerPage = Boolean(question.answer_image);
-    elements.questionPageFigure.hidden = !hasQuestionPage;
-    elements.answerPageFigure.hidden = !hasAnswerPage;
-    if (hasQuestionPage) {
-      elements.questionPageImage.src = assetUrl(question.question_image);
-      elements.questionPageImage.alt = `第 ${question.number} 题原卷题目页`;
+  function renderQuestionStream() {
+    elements.questionStream.replaceChildren();
+    if (!state.filtered.length) {
+      const empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = '没有匹配的题目，请调整搜索关键词。';
+      elements.questionStream.append(empty);
+      return;
     }
-    if (hasAnswerPage) {
-      elements.answerPageImage.src = assetUrl(question.answer_image);
-      elements.answerPageImage.alt = `第 ${question.number} 题原卷解析页`;
+    for (const question of state.filtered) {
+      elements.questionStream.append(createQuestionCard(question));
     }
-
-    const hasComparePages = hasQuestionPage && hasAnswerPage;
-    elements.compareGrid.hidden = !hasComparePages;
-    elements.compareFallback.hidden = hasComparePages;
-    if (hasComparePages) {
-      elements.compareQuestionPage.textContent = String(question.question_page);
-      elements.compareAnswerPage.textContent = String(question.answer_page);
-      elements.compareQuestionImage.src = assetUrl(question.question_image);
-      elements.compareAnswerImage.src = assetUrl(question.answer_image);
-    }
-
-    const index = state.questions.findIndex((item) => item.number === question.number);
-    elements.pageIndicator.textContent = `${index + 1} / ${state.questions.length}`;
-    elements.prevButton.disabled = index <= 0;
-    elements.nextButton.disabled = index >= state.questions.length - 1;
-
-    renderList();
     setTimeout(typesetMath, 0);
   }
 
-  function updateHash() {
-    try {
-      const params = new URLSearchParams();
-      params.set('dataset', state.entry.id);
-      params.set('q', String(state.currentNumber));
-      history.replaceState(null, '', `#${params.toString()}`);
-    } catch (_) {
-      // Some file:// browsers restrict History API updates.
+  function setActiveQuestion(number) {
+    state.currentNumber = number;
+    for (const item of elements.questionNav.querySelectorAll('.nav-item')) {
+      item.classList.toggle('active', Number(item.dataset.number) === number);
+    }
+    for (const card of elements.questionStream.querySelectorAll('.question-card')) {
+      card.classList.toggle('active', Number(card.dataset.number) === number);
     }
   }
 
-  function selectQuestion(number, updateHash = true) {
-    state.currentNumber = number;
-    renderQuestion();
-    if (updateHash) updateHash();
+  function scrollToQuestion(number) {
+    const card = document.getElementById(`question-${number}`);
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  function move(delta) {
+  function renderDrawer() {
+    const question = currentQuestion();
+    if (!question) return;
+    const index = state.questions.findIndex((item) => item.number === question.number);
+    elements.drawerTitle.textContent = `第 ${question.number} 题`;
+    elements.drawerType.textContent = question.type;
+    elements.drawerPages.textContent = questionMeta(question);
+    elements.drawerQuestionText.textContent = question.question;
+    renderOptions(elements.drawerOptions, question.options);
+    elements.drawerAnswer.textContent = question.answer || '暂无答案';
+    elements.drawerExplanation.textContent = question.explanation || '暂无解析';
+    renderFigures(elements.drawerFigures, question.answer_figures);
+
+    elements.drawerKnowledge.replaceChildren();
+    const points = question.knowledge_points ?? question.knowledgePoints ?? [];
+    if (Array.isArray(points) && points.length) {
+      for (const point of points) {
+        const tag = document.createElement('span');
+        tag.className = 'knowledge-tag';
+        tag.textContent = String(point);
+        elements.drawerKnowledge.append(tag);
+      }
+    } else {
+      const subjectTag = document.createElement('span');
+      subjectTag.className = 'knowledge-tag';
+      subjectTag.textContent = state.dataset.paper.subject;
+      const typeTag = document.createElement('span');
+      typeTag.className = 'knowledge-tag';
+      typeTag.textContent = question.type;
+      const note = document.createElement('span');
+      note.className = 'knowledge-note';
+      note.textContent = '该题尚未标注细分知识点，当前显示学科与题型。';
+      elements.drawerKnowledge.append(subjectTag, typeTag, note);
+    }
+
+    elements.drawerIndicator.textContent = `${index + 1} / ${state.questions.length}`;
+    elements.drawerPrev.disabled = index <= 0;
+    elements.drawerNext.disabled = index >= state.questions.length - 1;
+    setTimeout(typesetMath, 0);
+  }
+
+  function openDrawer(number) {
+    if (!state.questions.some((question) => question.number === number)) return;
+    state.drawerOpen = true;
+    setActiveQuestion(number);
+    renderDrawer();
+    elements.drawerOverlay.hidden = false;
+    elements.questionDrawer.hidden = false;
+    document.body.style.overflow = 'hidden';
+    updateHash(number);
+  }
+
+  function closeDrawer(updateUrl = true) {
+    state.drawerOpen = false;
+    elements.drawerOverlay.hidden = true;
+    elements.questionDrawer.hidden = true;
+    document.body.style.overflow = '';
+    if (updateUrl && state.entry) updateHash(null);
+  }
+
+  function moveDrawer(delta) {
     const index = state.questions.findIndex((question) => question.number === state.currentNumber);
     const next = state.questions[index + delta];
-    if (next) selectQuestion(next.number);
+    if (next) {
+      setActiveQuestion(next.number);
+      renderDrawer();
+      updateHash(next.number);
+    }
   }
 
   function filterQuestions() {
@@ -385,7 +451,8 @@
         ...(question.options ?? []).map((option) => `${option.key} ${option.content_md}`),
       ].join(' ').toLowerCase().includes(query);
     });
-    renderList();
+    renderQuestionNav();
+    renderQuestionStream();
   }
 
   function initLinks() {
@@ -397,11 +464,21 @@
           : null;
       if (link) {
         link.href = assetUrl(original.path);
-        link.textContent = `下载${original.title} ${original.format.toUpperCase()}`;
+        link.textContent = `${original.title} ${original.format.toUpperCase()}`;
       }
     }
-    elements.compareBlankLink.href = elements.blankPaperLink.href;
-    elements.compareSolutionLink.href = elements.solutionPaperLink.href;
+    elements.drawerBlankLink.href = elements.blankPaperLink.href;
+  }
+
+  function updateHash(number = null) {
+    try {
+      const params = new URLSearchParams();
+      params.set('dataset', state.entry.id);
+      if (number !== null) params.set('q', String(number));
+      history.replaceState(null, '', `#${params.toString()}`);
+    } catch (_) {
+      // Some file:// browsers restrict History API updates.
+    }
   }
 
   function parseHash() {
@@ -411,30 +488,30 @@
     return Object.fromEntries(new URLSearchParams(hash).entries());
   }
 
-  async function loadDataset(id, questionNumber = 1) {
+  async function loadDataset(id, questionNumber = null) {
     const entry = catalog.datasets.find((item) => item.id === id) ?? catalog.datasets[0];
     elements.datasetSelect.disabled = true;
     try {
       await loadScript(`data/${entry.path}/data.js`);
       const dataset = window.CNEXAMS_DATASET;
-      if (!dataset || !Array.isArray(dataset.questions)) {
-        throw new Error(`Invalid dataset: ${entry.id}`);
-      }
+      if (!dataset || !Array.isArray(dataset.questions)) throw new Error(`Invalid dataset: ${entry.id}`);
       state.entry = entry;
       state.dataset = dataset;
       state.questions = dataset.questions.slice().sort((a, b) => a.number - b.number);
       state.filtered = state.questions;
-      state.currentNumber = state.questions.some((question) => question.number === questionNumber)
-        ? questionNumber
-        : state.questions[0]?.number ?? 1;
+      state.currentNumber = null;
       elements.datasetSelect.value = entry.id;
       elements.searchInput.value = '';
       renderDatasetHeader();
       initLinks();
-      renderQuestion();
-      setView('question');
+      renderQuestionNav();
+      renderQuestionStream();
       showPaper();
-      updateHash();
+      if (questionNumber !== null && state.questions.some((question) => question.number === questionNumber)) {
+        openDrawer(questionNumber);
+      } else {
+        updateHash(null);
+      }
     } finally {
       elements.datasetSelect.disabled = false;
     }
@@ -447,30 +524,28 @@
       option.textContent = `${entry.title} · ${entry.question_count} 题`;
       elements.datasetSelect.append(option);
     }
-    elements.datasetSelect.addEventListener('change', () => {
-      loadDataset(elements.datasetSelect.value, 1);
-    });
+    elements.datasetSelect.addEventListener('change', () => loadDataset(elements.datasetSelect.value, null));
   }
 
   elements.searchInput.addEventListener('input', filterQuestions);
-  elements.prevButton.addEventListener('click', () => move(-1));
-  elements.nextButton.addEventListener('click', () => move(1));
-
-  for (const tab of document.querySelectorAll('.tab')) {
-    tab.addEventListener('click', () => setView(tab.dataset.view));
-  }
+  elements.drawerClose.addEventListener('click', () => closeDrawer());
+  elements.drawerOverlay.addEventListener('click', () => closeDrawer());
+  elements.drawerPrev.addEventListener('click', () => moveDrawer(-1));
+  elements.drawerNext.addEventListener('click', () => moveDrawer(1));
 
   document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && state.drawerOpen) closeDrawer();
+    if (!state.drawerOpen) return;
     if (event.target.matches('input, textarea, select')) return;
-    if (event.key === 'ArrowLeft') move(-1);
-    if (event.key === 'ArrowRight') move(1);
+    if (event.key === 'ArrowLeft') moveDrawer(-1);
+    if (event.key === 'ArrowRight') moveDrawer(1);
   });
 
   window.addEventListener('load', typesetMath);
   window.addEventListener('hashchange', () => {
     const hash = parseHash();
     if (hash.dataset) {
-      loadDataset(hash.dataset, Number(hash.q) || 1);
+      loadDataset(hash.dataset, hash.q ? Number(hash.q) : null);
     } else {
       showCatalog();
     }
@@ -480,7 +555,7 @@
   renderCatalog();
   const hash = parseHash();
   if (hash.dataset) {
-    loadDataset(hash.dataset, Number(hash.q) || 1);
+    loadDataset(hash.dataset, hash.q ? Number(hash.q) : null);
   } else {
     showCatalog();
   }

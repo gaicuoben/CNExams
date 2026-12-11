@@ -34,6 +34,14 @@
     },
     "answer": {"type": "string"},
     "explanation": {"type": "string"},
+    "knowledge_points": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "knowledgePoints": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
     "question_page": {"type": ["integer", "null"], "minimum": 1},
     "answer_page": {"type": ["integer", "null"], "minimum": 1},
     "question_image": {"type": ["string", "null"]},

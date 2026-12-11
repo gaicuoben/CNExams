@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CNExams 中高考真题结构化数据集：包含 2026 高考数学、广东高考化学等试卷，含答案、解析、配图与原卷 PDF。">
+  <meta name="description" content="CNExams 中高考真题结构化数据集：按年份、地区与学科整理题干、选项、答案、解析、配图与原卷。">
   <title>CNExams · 中高考真题数据集</title>
   <link rel="stylesheet" href="styles.css">
   <script>
@@ -21,13 +21,13 @@
       <span class="brand-mark" aria-hidden="true">CN</span>
       <span>
         <strong>CNExams</strong>
-        <small>中高考真题数据集</small>
+        <small>中高考真题档案</small>
       </span>
     </a>
     <nav class="header-nav" aria-label="主导航">
       <a href="#catalog">数据集</a>
       <a href="data/catalog.json" target="_blank" rel="noopener">目录 JSON</a>
-      <a href="https://github.com/Chengchengya/CNExams" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/gaicuoben/CNExams" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
 
@@ -35,17 +35,33 @@
     <section class="catalog-view" id="catalogView">
       <div class="catalog-hero">
         <div class="hero-copy">
-          <p class="eyebrow">CNEXAMS · OPEN EXAM DATASET</p>
-          <h1>按年份与地区浏览真题</h1>
-          <p class="hero-description">结构化收录中高考真题、选项、答案、解析、配图与原卷文件。选择地区和试卷后，再进入逐题浏览。</p>
+          <p class="eyebrow">OPEN EXAM ARCHIVE · 2026</p>
+          <h1>把真题，<br>编成一部<span>档案。</span></h1>
+          <p class="hero-description">按年份、地区与学科整理题干、选项、答案、解析、配图与原卷。连续阅读题目，点击任意一题查看详细解析。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#catalog-years">进入数据集目录</a>
+            <a class="button secondary" href="data/catalog.json" target="_blank" rel="noopener">查看目录 JSON</a>
+          </div>
         </div>
-        <div class="hero-stats" aria-label="数据集总览">
-          <div><strong id="totalDatasets">0</strong><span>套试卷</span></div>
-          <div><strong id="totalQuestions">0</strong><span>道题目</span></div>
-          <div><strong id="totalYears">0</strong><span>个年份</span></div>
-        </div>
+        <aside class="archive-specimen" aria-label="档案样例">
+          <div class="specimen-top"><span>CNE / 2026</span><span>GUANGDONG · CHEMISTRY</span></div>
+          <div class="specimen-body">
+            <span class="specimen-number">01</span>
+            <p>中国的桥，中国的美。桥如诗，桥如画，一桥横跨，连接南北。</p>
+            <small>2026 广东高考化学 · 第 1 题</small>
+          </div>
+          <div class="specimen-bottom"><span>结构化题干</span><span>答案与解析</span><span>原卷对照</span></div>
+        </aside>
       </div>
-      <div class="catalog-heading">
+
+      <div class="catalog-stats" aria-label="数据集总览">
+        <div><strong id="totalDatasets">0</strong><span>套试卷</span></div>
+        <div><strong id="totalQuestions">0</strong><span>道题目</span></div>
+        <div><strong id="totalSubjects">0</strong><span>个学科</span></div>
+        <div><strong id="totalRegions">0</strong><span>个地区</span></div>
+      </div>
+
+      <div class="catalog-heading" id="catalog-years">
         <div>
           <p class="eyebrow">DATASET CATALOG</p>
           <h2>数据集目录</h2>
@@ -56,123 +72,94 @@
     </section>
 
     <div id="paperView" hidden>
-    <a class="back-link" href="#catalog">← 返回数据集目录</a>
-    <section class="hero" id="dataset">
-      <div class="hero-copy">
-        <p class="eyebrow" id="datasetEyebrow">2026 GAOKAO · GUANGDONG · CHEMISTRY</p>
-        <h1 id="datasetTitle">2026 广东高考化学</h1>
-        <p class="hero-description" id="datasetDescription">完整收录 20 道题的结构化题干、参考答案、逐题解析、题目配图与原卷 PDF。所有资源均使用站内相对路径，可直接静态部署。</p>
-        <label class="dataset-picker">
-          <span>选择试卷</span>
-          <select id="datasetSelect" aria-label="选择试卷"></select>
-        </label>
-        <div class="hero-actions">
-          <a class="button primary" id="blankPaperLink" href="#" target="_blank" rel="noopener">下载空白卷 PDF</a>
-          <a class="button secondary" id="solutionPaperLink" href="#" target="_blank" rel="noopener">下载解析卷 PDF</a>
-        </div>
-      </div>
-      <div class="hero-stats" aria-label="数据集统计">
-        <div><strong id="questionCount">20</strong><span>题目</span></div>
-        <div><strong id="figureCount">0</strong><span>配图</span></div>
-        <div><strong id="originalCount">2</strong><span>原卷 PDF</span></div>
-      </div>
-    </section>
-
-    <section class="workspace" aria-label="试题浏览">
-      <aside class="sidebar">
-        <div class="sidebar-heading">
+      <section class="paper-hero">
+        <a class="back-link" href="#catalog">← 返回数据集目录</a>
+        <div class="paper-hero-grid">
           <div>
-            <p class="eyebrow">QUESTION INDEX</p>
-            <h2>题目导航</h2>
+            <p class="eyebrow" id="datasetEyebrow">2026 GAOKAO</p>
+            <h1 id="datasetTitle">试卷标题</h1>
+            <p class="hero-description" id="datasetDescription"></p>
+            <label class="dataset-picker">
+              <span>切换试卷</span>
+              <select id="datasetSelect" aria-label="选择试卷"></select>
+            </label>
           </div>
-          <span class="count-badge" id="visibleCount">20</span>
-        </div>
-        <label class="search-box">
-          <span aria-hidden="true">⌕</span>
-          <input id="searchInput" type="search" placeholder="搜索题干、答案或解析" autocomplete="off">
-        </label>
-        <nav id="questionList" class="question-list" aria-label="题目列表"></nav>
-      </aside>
-
-      <article class="viewer">
-        <div class="viewer-toolbar">
-          <div class="tabs" role="tablist" aria-label="视图切换">
-            <button class="tab active" type="button" role="tab" aria-selected="true" data-view="question">题目</button>
-            <button class="tab" type="button" role="tab" aria-selected="false" data-view="analysis">答案与解析</button>
-            <button class="tab" type="button" role="tab" aria-selected="false" data-view="compare">原卷对照</button>
-          </div>
-          <div class="pager">
-            <button id="prevButton" type="button" aria-label="上一题">←</button>
-            <span id="pageIndicator">1 / 20</span>
-            <button id="nextButton" type="button" aria-label="下一题">→</button>
-          </div>
-        </div>
-
-        <div class="question-heading">
-          <div class="question-meta">
-            <span class="pill" id="questionType">选择题</span>
-            <span class="muted" id="questionPages"></span>
-          </div>
-          <h2 id="questionTitle">第 1 题</h2>
-        </div>
-
-        <section class="pane active" id="pane-question" role="tabpanel">
-          <div class="paper-card">
-            <h3>题干</h3>
-            <div id="questionText" class="rich-text"></div>
-            <div id="questionOptions" class="option-list" hidden></div>
-          </div>
-          <div id="questionFigures" class="figure-grid"></div>
-          <figure class="page-preview" id="questionPageFigure" hidden>
-            <figcaption>原卷题目页</figcaption>
-            <img id="questionPageImage" alt="原卷题目页">
-          </figure>
-        </section>
-
-        <section class="pane" id="pane-analysis" role="tabpanel" hidden>
-          <div class="answer-card">
-            <span>参考答案</span>
-            <strong id="answerText"></strong>
-          </div>
-          <div class="paper-card">
-            <h3>逐题解析</h3>
-            <div id="explanationText" class="rich-text"></div>
-          </div>
-          <div id="answerFigures" class="figure-grid"></div>
-          <figure class="page-preview" id="answerPageFigure" hidden>
-            <figcaption>原卷解析页</figcaption>
-            <img id="answerPageImage" alt="原卷解析页">
-          </figure>
-        </section>
-
-        <section class="pane compare-pane" id="pane-compare" role="tabpanel" hidden>
-          <div class="compare-grid" id="compareGrid">
-            <figure>
-              <figcaption>题目页 · 第 <span id="compareQuestionPage"></span> 页</figcaption>
-              <img id="compareQuestionImage" alt="题目页面对照图">
-            </figure>
-            <figure>
-              <figcaption>解析页 · 第 <span id="compareAnswerPage"></span> 页</figcaption>
-              <img id="compareAnswerImage" alt="解析页面对照图">
-            </figure>
-          </div>
-          <div class="compare-fallback" id="compareFallback" hidden>
-            <h3>原卷对照</h3>
-            <p>本套试卷未生成逐题页图，可下载原卷 PDF 后按题号查阅。</p>
+          <div class="paper-hero-side">
+            <div class="paper-stats">
+              <div><strong id="questionCount">0</strong><span>题目</span></div>
+              <div><strong id="figureCount">0</strong><span>配图</span></div>
+              <div><strong id="originalCount">0</strong><span>原卷</span></div>
+            </div>
             <div class="hero-actions">
-              <a class="button primary" id="compareBlankLink" href="#" target="_blank" rel="noopener">打开空白卷 PDF</a>
-              <a class="button secondary" id="compareSolutionLink" href="#" target="_blank" rel="noopener">打开解析卷 PDF</a>
+              <a class="button primary" id="blankPaperLink" href="#" target="_blank" rel="noopener">空白卷 PDF</a>
+              <a class="button secondary" id="solutionPaperLink" href="#" target="_blank" rel="noopener">解析卷 PDF</a>
             </div>
           </div>
-        </section>
-      </article>
-    </section>
+        </div>
+      </section>
+
+      <section class="paper-workspace" aria-label="试题浏览">
+        <aside class="question-sidebar">
+          <div class="sidebar-heading">
+            <div>
+              <p class="eyebrow">QUESTION INDEX</p>
+              <h2>题目导航</h2>
+            </div>
+            <span class="count-badge" id="visibleCount">0</span>
+          </div>
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="搜索题干、答案或解析" autocomplete="off">
+          </label>
+          <nav id="questionNav" class="question-nav" aria-label="题目列表"></nav>
+        </aside>
+
+        <div class="question-stream" id="questionStream" aria-live="polite"></div>
+      </section>
     </div>
   </main>
 
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="question-drawer" id="questionDrawer" aria-label="题目详情" hidden>
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow">QUESTION DETAIL</p>
+        <h2 id="drawerTitle">第 1 题</h2>
+        <div class="drawer-meta"><span class="pill" id="drawerType"></span><span id="drawerPages"></span></div>
+      </div>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="关闭详情">×</button>
+    </div>
+    <div class="drawer-body" id="drawerBody">
+      <section class="drawer-question">
+        <h3>题干</h3>
+        <div id="drawerQuestionText" class="rich-text"></div>
+        <div id="drawerOptions" class="option-list"></div>
+      </section>
+      <section class="answer-block">
+        <span>参考答案</span>
+        <strong id="drawerAnswer"></strong>
+      </section>
+      <section class="drawer-section">
+        <h3>逐题解析</h3>
+        <div id="drawerExplanation" class="rich-text"></div>
+      </section>
+      <section class="drawer-section">
+        <h3>知识点</h3>
+        <div id="drawerKnowledge" class="knowledge-list"></div>
+      </section>
+      <div id="drawerFigures" class="figure-grid"></div>
+      <a class="button secondary drawer-paper-link" id="drawerBlankLink" href="#" target="_blank" rel="noopener">打开原卷 PDF 对照</a>
+    </div>
+    <div class="drawer-footer">
+      <button id="drawerPrev" type="button">← 上一题</button>
+      <span id="drawerIndicator">1 / 1</span>
+      <button id="drawerNext" type="button">下一题 →</button>
+    </div>
+  </aside>
+
   <footer class="site-footer">
     <span>CNExams · 结构化真题数据</span>
-    <span id="footerDataset">2026 广东高考化学 · 20 题 · 静态前端</span>
+    <span id="footerDataset">按年份与地区浏览中高考真题</span>
   </footer>
 
   <script src="data/catalog.js"></script>

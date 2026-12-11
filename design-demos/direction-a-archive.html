@@ -1,0 +1,365 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>方向 A · 真题档案局</title><style>
+:root{--paper:#f3efe6;--ink:#1e211d;--muted:#6f7168;--red:#b13b2e;--line:#d7d0c2;--card:#faf7f0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{max-width:1240px;margin:auto;padding:0 42px}header{height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:14px;align-items:center}.seal{width:42px;height:42px;background:var(--red);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-size:19px;border-radius:2px}.brand b{font-family:"Noto Serif SC","Songti SC",serif;font-size:22px;letter-spacing:.04em}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.18em}
+nav{display:flex;gap:28px;font-size:13px;color:var(--muted)}nav a:first-child{color:var(--red)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:70px;padding:78px 0 64px;align-items:end}.kicker{font-size:12px;letter-spacing:.22em;color:var(--red);margin:0 0 18px}.hero h1{font-family:"Noto Serif SC","Songti SC",serif;font-size:76px;line-height:1.08;letter-spacing:-.04em;margin:0 0 24px;font-weight:700}.hero h1 em{font-style:normal;color:var(--red)}.hero p{max-width:620px;color:var(--muted);font-size:16px;margin:0}.hero-actions{display:flex;gap:14px;margin-top:30px}.btn{padding:12px 20px;border:1px solid var(--ink);font-size:13px}.btn.primary{background:var(--ink);color:var(--paper)}
+.specimen{border:1px solid var(--line);background:var(--card);padding:18px;transform:rotate(1.2deg);box-shadow:14px 18px 0 rgba(30,33,29,.06)}.specimen img{width:100%;height:210px;object-fit:contain;background:#fff;border:1px solid #e5dfd3}.specimen-meta{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);padding-top:12px}.specimen-meta b{color:var(--red)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:68px}.stat{padding:24px 0;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font-family:Georgia,serif;font-size:38px;line-height:1}.stat span{font-size:12px;color:var(--muted)}
+.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:26px}.section-head h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:34px;margin:0}.section-head span{color:var(--muted);font-size:12px;letter-spacing:.14em}
+.year-band{display:flex;align-items:baseline;gap:20px;padding:18px 0;border-top:3px double var(--ink);border-bottom:1px solid var(--line);margin-bottom:26px}.year-band strong{font-family:Georgia,serif;font-size:54px;line-height:1}.year-band span{color:var(--muted);font-size:13px}
+.region-ledger{display:grid;grid-template-columns:130px 1fr;gap:26px;padding:22px 0;border-bottom:1px solid var(--line)}.region-label b{font-family:"Noto Serif SC","Songti SC",serif;font-size:22px}.region-label small{display:block;color:var(--muted);margin-top:4px}.ledger-row{display:grid;grid-template-columns:64px 1fr 70px 24px;gap:14px;align-items:center;padding:11px 12px;border-bottom:1px dashed #dcd5c8;transition:.15s}.ledger-row:hover{background:#ebe4d7;transform:translateX(3px)}.ledger-subject{color:var(--red);font-size:12px;font-weight:700}.ledger-title{font-size:14px}.ledger-count{color:var(--muted);font-size:12px;text-align:right}.ledger-arrow{color:var(--red)}
+footer{margin-top:80px;padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px;display:flex;justify-content:space-between}
+@media(max-width:860px){.wrap{padding:0 22px}.hero{grid-template-columns:1fr;padding-top:50px}.hero h1{font-size:52px}.specimen{max-width:440px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.region-ledger{grid-template-columns:1fr;gap:8px}.ledger-row{grid-template-columns:48px 1fr 52px 16px}nav{display:none}}
+</style></head><body>
+<header><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;width:100%"><a class="brand" href="#"><span class="seal">CN</span><span><b>CNExams</b><small>中高考真题档案</small></span></a><nav><a href="#">数据集</a><a href="#">目录 JSON</a><a href="#">GitHub</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="kicker">OPEN EXAM ARCHIVE · 2026</p><h1>把真题，<br>编成一部<em>档案。</em></h1><p>按年份、地区与学科整理的 58 套高考试卷。题干、选项、答案、解析、配图与原卷，一处查阅。</p><div class="hero-actions"><a class="btn primary" href="#catalog">进入数据集目录</a><a class="btn" href="data/catalog.json">查看目录 JSON</a></div></div><aside class="specimen"><img src="data:image/png;base64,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" alt="真实物理试题配图"><div class="specimen-meta"><span>2026 · 上海 · 物理</span><b>试题配图 / 原卷对照</b></div></aside></section>
+<section class="stats"><div class="stat"><strong>58</strong><span>套试卷</span></div><div class="stat"><strong>979</strong><span>道题目</span></div><div class="stat"><strong>9</strong><span>个学科</span></div><div class="stat"><strong>18</strong><span>个地区</span></div></section>
+<section id="catalog"><div class="section-head"><h2>数据集目录</h2><span>YEAR / REGION / SUBJECT</span></div><div class="year-band"><strong>2026</strong><span>高考 · 58 套试卷 · 979 道题</span></div><section class="region-ledger">
+          <div class="region-label"><span>全国</span><small>6 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-national-math-p1&q=1">
+              <span class="ledger-subject">数学</span>
+              <span class="ledger-title">2026 全国 1 卷高考数学</span>
+              <span class="ledger-count">19 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-national-math-p2&q=1">
+              <span class="ledger-subject">数学</span>
+              <span class="ledger-title">2026 全国 2 卷高考数学</span>
+              <span class="ledger-count">19 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-national-english-p1&q=1">
+              <span class="ledger-subject">英语</span>
+              <span class="ledger-title">2026 全国 1 卷高考英语</span>
+              <span class="ledger-count">10 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-national-english-p2&q=1">
+              <span class="ledger-subject">英语</span>
+              <span class="ledger-title">2026 全国 2 卷高考英语</span>
+              <span class="ledger-count">10 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-national-chinese-p1&q=1">
+              <span class="ledger-subject">语文</span>
+              <span class="ledger-title">2026 全国 1 卷高考语文</span>
+              <span class="ledger-count">6 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-national-chinese-p2&q=1">
+              <span class="ledger-subject">语文</span>
+              <span class="ledger-title">2026 全国 2 卷高考语文</span>
+              <span class="ledger-count">6 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>北京</span><small>1 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-beijing-math&q=1">
+              <span class="ledger-subject">数学</span>
+              <span class="ledger-title">2026 北京高考数学</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>天津</span><small>1 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-tianjin-math&q=1">
+              <span class="ledger-subject">数学</span>
+              <span class="ledger-title">2026 天津高考数学</span>
+              <span class="ledger-count">20 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>上海</span><small>3 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-shanghai-math-spring&q=1">
+              <span class="ledger-subject">数学</span>
+              <span class="ledger-title">2026 上海春考高考数学</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-shanghai-math-autumn&q=1">
+              <span class="ledger-subject">数学</span>
+              <span class="ledger-title">2026 上海秋考高考数学</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-shanghai-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 上海高考物理</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>广东</span><small>6 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-guangdong-chemistry&q=1">
+              <span class="ledger-subject">化学</span>
+              <span class="ledger-title">2026 广东高考化学</span>
+              <span class="ledger-count">20 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-guangdong-history&q=1">
+              <span class="ledger-subject">历史</span>
+              <span class="ledger-title">2026 广东高考历史</span>
+              <span class="ledger-count">19 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-guangdong-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 广东高考地理</span>
+              <span class="ledger-count">11 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-guangdong-politics&q=1">
+              <span class="ledger-subject">政治</span>
+              <span class="ledger-title">2026 广东高考政治</span>
+              <span class="ledger-count">20 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-guangdong-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 广东高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-guangdong-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 广东高考生物</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>山东</span><small>5 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-shandong-history&q=1">
+              <span class="ledger-subject">历史</span>
+              <span class="ledger-title">2026 山东高考历史</span>
+              <span class="ledger-count">19 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-shandong-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 山东高考地理</span>
+              <span class="ledger-count">10 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-shandong-politics&q=1">
+              <span class="ledger-subject">政治</span>
+              <span class="ledger-title">2026 山东高考政治</span>
+              <span class="ledger-count">20 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-shandong-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 山东高考物理</span>
+              <span class="ledger-count">18 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-shandong-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 山东高考生物</span>
+              <span class="ledger-count">25 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>江苏</span><small>2 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-jiangsu-history&q=1">
+              <span class="ledger-subject">历史</span>
+              <span class="ledger-title">2026 江苏高考历史</span>
+              <span class="ledger-count">20 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-jiangsu-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 江苏高考物理</span>
+              <span class="ledger-count">16 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>河北</span><small>3 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-hebei-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 河北高考地理</span>
+              <span class="ledger-count">10 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hebei-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 河北高考物理</span>
+              <span class="ledger-count">16 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hebei-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 河北高考生物</span>
+              <span class="ledger-count">23 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>河南</span><small>3 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-henan-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 河南高考地理</span>
+              <span class="ledger-count">9 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-henan-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 河南高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-henan-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 河南高考生物</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>湖北</span><small>3 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-hubei-history&q=1">
+              <span class="ledger-subject">历史</span>
+              <span class="ledger-title">2026 湖北高考历史</span>
+              <span class="ledger-count">19 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hubei-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 湖北高考地理</span>
+              <span class="ledger-count">8 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hubei-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 湖北高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>湖南</span><small>4 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-hunan-history&q=1">
+              <span class="ledger-subject">历史</span>
+              <span class="ledger-title">2026 湖南高考历史</span>
+              <span class="ledger-count">19 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hunan-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 湖南高考地理</span>
+              <span class="ledger-count">9 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hunan-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 湖南高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hunan-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 湖南高考生物</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>浙江</span><small>5 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-zhejiang-history-jan&q=1">
+              <span class="ledger-subject">历史</span>
+              <span class="ledger-title">2026 浙江 1 月高考历史</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-zhejiang-history-jun&q=1">
+              <span class="ledger-subject">历史</span>
+              <span class="ledger-title">2026 浙江 6 月高考历史</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-zhejiang-physics-jan&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 浙江 1 月高考物理</span>
+              <span class="ledger-count">20 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-zhejiang-biology-jan&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 浙江 1 月高考生物</span>
+              <span class="ledger-count">25 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-zhejiang-english-jan&q=1">
+              <span class="ledger-subject">英语</span>
+              <span class="ledger-title">2026 浙江 1 月高考英语</span>
+              <span class="ledger-count">10 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>江西</span><small>1 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-jiangxi-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 江西高考生物</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>云南</span><small>4 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-yunnan-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 云南高考地理</span>
+              <span class="ledger-count">9 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-yunnan-politics&q=1">
+              <span class="ledger-subject">政治</span>
+              <span class="ledger-title">2026 云南高考政治</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-yunnan-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 云南高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-yunnan-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 云南高考生物</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>贵州</span><small>2 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-guizhou-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 贵州高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-guizhou-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 贵州高考生物</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>四川</span><small>2 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-sichuan-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 四川高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-sichuan-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 四川高考生物</span>
+              <span class="ledger-count">20 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>黑吉辽蒙</span><small>4 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-hljlm-history&q=1">
+              <span class="ledger-subject">历史</span>
+              <span class="ledger-title">2026 黑吉辽蒙高考历史</span>
+              <span class="ledger-count">20 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hljlm-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 黑吉辽蒙高考地理</span>
+              <span class="ledger-count">10 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hljlm-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 黑吉辽蒙高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-hljlm-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 黑吉辽蒙高考生物</span>
+              <span class="ledger-count">25 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section><section class="region-ledger">
+          <div class="region-label"><span>陕晋青宁</span><small>3 套</small></div>
+          <div class="ledger-rows"><a class="ledger-row" href="#dataset=gaokao-2026-sjqn-geography&q=1">
+              <span class="ledger-subject">地理</span>
+              <span class="ledger-title">2026 陕晋青宁高考地理</span>
+              <span class="ledger-count">10 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-sjqn-physics&q=1">
+              <span class="ledger-subject">物理</span>
+              <span class="ledger-title">2026 陕晋青宁高考物理</span>
+              <span class="ledger-count">15 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a><a class="ledger-row" href="#dataset=gaokao-2026-sjqn-biology&q=1">
+              <span class="ledger-subject">生物</span>
+              <span class="ledger-title">2026 陕晋青宁高考生物</span>
+              <span class="ledger-count">21 题</span>
+              <span class="ledger-arrow">↗</span>
+            </a></div>
+        </section></section>
+</main><footer class="wrap"><span>CNExams · 结构化真题数据</span><span>所有资源使用站内相对路径</span></footer></body></html>
