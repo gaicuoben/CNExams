@@ -56,7 +56,7 @@
     drawerIndicator: document.getElementById('drawerIndicator'),
   };
 
-  const regionOrder = ['全国', '北京', '天津', '上海', '广东', '山东', '江苏', '河北', '河南', '湖北', '湖南', '浙江', '江西', '云南', '贵州', '四川', '黑吉辽蒙', '陕晋青宁'];
+  const regionOrder = ['全国', '北京', '天津', '上海', '广东', '山东', '江苏', '江苏苏州', '安徽', '山西', '河北', '河南', '湖北', '湖南', '浙江', '江西', '云南', '贵州', '四川', '甘肃', '黑吉辽蒙', '陕晋青宁'];
   const regionRank = Object.fromEntries(regionOrder.map((name, index) => [name, index]));
 
   function datasetBase() {

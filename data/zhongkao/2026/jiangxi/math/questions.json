@@ -1,0 +1,576 @@
+[
+  {
+    "id": "zhongkao-2026-jiangxi-math-q01",
+    "number": 1,
+    "type": "单选题",
+    "score": null,
+    "question": "下列图书馆标志不是轴对称图形的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "见选项图"
+      },
+      {
+        "key": "B",
+        "content_md": "见选项图"
+      },
+      {
+        "key": "C",
+        "content_md": "见选项图"
+      },
+      {
+        "key": "D",
+        "content_md": "见选项图"
+      }
+    ],
+    "answer": "B",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q1-optA.png",
+        "label": "选项A"
+      },
+      {
+        "src": "assets/figures/q1-optB.png",
+        "label": "选项B"
+      },
+      {
+        "src": "assets/figures/q1-optC.png",
+        "label": "选项C"
+      },
+      {
+        "src": "assets/figures/q1-optD.png",
+        "label": "选项D"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q02",
+    "number": 2,
+    "type": "单选题",
+    "score": null,
+    "question": "2025年是“十四五”规划收官之年，是中国式现代化进程中具有重要意义的一年。我国经济顶压前行、向新向优发展，民生保障更加有力，社会大局保持稳定，第二个百年奋斗目标新征程实现良好开局。初步核算，2025年国民总收入为1393700亿元，用科学记数法表示为（ ）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "$0.13937\\times10^{15}$"
+      },
+      {
+        "key": "B",
+        "content_md": "$1.3937\\times10^{7}$"
+      },
+      {
+        "key": "C",
+        "content_md": "$1.3937\\times10^{14}$"
+      },
+      {
+        "key": "D",
+        "content_md": "$1.3937\\times10^{16}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q03",
+    "number": 3,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，已知$a\\parallel b$，$\\angle1=40^\\circ$，则$\\angle2$的度数为（ ）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "$40^\\circ$"
+      },
+      {
+        "key": "B",
+        "content_md": "$100^\\circ$"
+      },
+      {
+        "key": "C",
+        "content_md": "$120^\\circ$"
+      },
+      {
+        "key": "D",
+        "content_md": "$140^\\circ$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q3-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q04",
+    "number": 4,
+    "type": "单选题",
+    "score": null,
+    "question": "下列运算正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "$m+2m=3m$"
+      },
+      {
+        "key": "B",
+        "content_md": "$3m^2-m^2=3$"
+      },
+      {
+        "key": "C",
+        "content_md": "$m^3\\cdot m^2=m^6$"
+      },
+      {
+        "key": "D",
+        "content_md": "$m^2\\div m^2=m$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q05",
+    "number": 5,
+    "type": "单选题",
+    "score": null,
+    "question": "如图是2020—2024年全国城市环境功能区达标率统计图，则下列说法正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "2024年夜间达标率较2020年提高了1.2%"
+      },
+      {
+        "key": "B",
+        "content_md": "夜间达标率逐年上升"
+      },
+      {
+        "key": "C",
+        "content_md": "2022年昼间达标率最高"
+      },
+      {
+        "key": "D",
+        "content_md": "昼间达标率逐年上升"
+      }
+    ],
+    "answer": "B",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q5-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q06",
+    "number": 6,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，观察函数$y=x^2+3x-3$的图象，可以发现方程$x^2+3x-3=0$在0，1之间有根。取0，1的平均数0.5，当$x=0.5$时，$y<0$，进一步可知这个根在0.5和1之间，则与方程$x^2+3x-3=0$另一根更接近的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "-4.5"
+      },
+      {
+        "key": "B",
+        "content_md": "-4"
+      },
+      {
+        "key": "C",
+        "content_md": "-3.5"
+      },
+      {
+        "key": "D",
+        "content_md": "-3"
+      }
+    ],
+    "answer": "B",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q6-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q07",
+    "number": 7,
+    "type": "填空题",
+    "score": null,
+    "question": "有理数$-\\frac12$的倒数是________。",
+    "options": [],
+    "answer": "-2",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q08",
+    "number": 8,
+    "type": "填空题",
+    "score": null,
+    "question": "在平面直角坐标系中，将点$(2,1)$向左平移3个单位长度后得到的对应点的坐标为________。",
+    "options": [],
+    "answer": "(-1,1)",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q09",
+    "number": 9,
+    "type": "填空题",
+    "score": null,
+    "question": "我国智能制造蓬勃发展，某工厂引进$A,B$两种智能机器来加工某种零件。已知$A$每小时比$B$多加工50个零件，加工1400个零件所用时间与$B$加工1230个零件所用时间相等。设$B$每小时加工$x$个零件，$A,B$每小时各加工多少个零件，可列分式方程为________。",
+    "options": [],
+    "answer": "$\\frac{1400}{x+50}=\\frac{1230}{x}$",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q10",
+    "number": 10,
+    "type": "填空题",
+    "score": null,
+    "question": "生活中的剪刀蕴含着数学知识。如图10-1是某剪刀，其结构主要包括刀刃、剪柄和指圈。当剪刀张开最大时，其理想化模型如图10-2，剪刀所在直线与指圈所在半圆相切。已知$AC$与$BD$相交于点$O$，$CE$为半圆的直径，$OC=9$，$CE=6$，则此时张角$\\angle AOB$的大小为________。",
+    "options": [],
+    "answer": "150",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q10-fig1.png",
+        "label": "图1"
+      },
+      {
+        "src": "assets/figures/q10-fig2.png",
+        "label": "图2"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q11",
+    "number": 11,
+    "type": "填空题",
+    "score": null,
+    "question": "如图，在矩形$ABCD$中，$AB=3$，$BC=4$，$E$是边$AD$上的动点，连接$BE$，过点$C$作$CF\\perp BE$于点$F$。当$\\triangle BFC$面积最大时，$DE$的长为________。",
+    "options": [],
+    "answer": "1",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q11-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q12",
+    "number": 12,
+    "type": "填空题",
+    "score": null,
+    "question": "如图，点$P$在直线$y=-x+b(b>0)$上，过$P$作$x$轴、$y$轴的垂线，垂足分别为$A,B$，矩形$OAPB$的面积为1（$O$为坐标原点）。若满足条件的点$P$有且仅有三个，则点$P$的横坐标为________。",
+    "options": [],
+    "answer": "$1$或$1\\pm\\sqrt2$",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q12-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q13",
+    "number": 13,
+    "type": "解答题",
+    "score": null,
+    "question": "（1）计算：$2^{-1}+(-1)^2-\\left|-\\frac12\\right|$；\n（2）解不等式：$\\frac{3x-1}{2}<x$。",
+    "options": [],
+    "answer": "（1）$1$；\n\n（2）$x<1$",
+    "explanation": "（1）原式$=\\frac12+1-\\frac12=1$。\n（2）去分母：$3x-1<2x$；移项：$3x-2x<1$；合并同类项：$x<1$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q14",
+    "number": 14,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，$D,E$分别在$\\triangle ABC$的边$BA,CA$的延长线上，$DE\\parallel BC$，$AD=3$，$AB=5$，$DE=5$，求$BC$的长。",
+    "options": [],
+    "answer": "$BC=\\frac{25}{3}$",
+    "explanation": "因为$DE\\parallel BC$，所以$\\angle B=\\angle D$，$\\angle C=\\angle E$，故$\\triangle ABC\\backsim\\triangle ADE$。\n所以$\\frac{AB}{AD}=\\frac{BC}{DE}$。由$AD=3$，$AB=5$，$DE=5$，得$\\frac53=\\frac{BC}{5}$，所以$BC=\\frac{25}{3}$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q14-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q15",
+    "number": 15,
+    "type": "解答题",
+    "score": null,
+    "question": "先化简：$\\left(\\frac1{x-1}+1\\right)\\div\\frac{x}{x^2-1}$，再从0，1，2中选择一个合适的数作为$x$代入求值。",
+    "options": [],
+    "answer": "$3$",
+    "explanation": "原式$=\\left(\\frac1{x-1}+\\frac{x-1}{x-1}\\right)\\cdot\\frac{(x+1)(x-1)}{x}=\\frac{x}{x-1}\\cdot\\frac{(x+1)(x-1)}{x}=x+1$。\n因为$x\\ne0$且$x\\ne\\pm1$，所以取$x=2$，原式$=2+1=3$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q16",
+    "number": 16,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，在$8\\times8$的正方形网格中，$\\triangle ABC$的顶点$A,C$均在格点上，$\\angle A=90^\\circ$，$\\angle C=30^\\circ$，$MN$为$\\triangle ABC$的中位线。\n（1）请仅用无刻度直尺作$\\angle ABC$的平分线，交$MN$于点$P$（保留作图痕迹）；\n（2）若网格中小正方形的边长为1，则（1）中$BP$的长为________。",
+    "options": [],
+    "answer": "（2）$2\\sqrt3$",
+    "explanation": "（1）作图如图所示。\n（2）$BP=2\\sqrt3$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q16-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q17",
+    "number": 17,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，$AD$为$\\odot O$的直径，$AD=4$，$B,C$是$\\odot O$上的点，四边形$OABC$为菱形。\n（1）求$\\widehat{AC}$的长；\n（2）延长$AD$到点$P$，使得$DP=2$，求证：$PC$是$\\odot O$的切线。",
+    "options": [],
+    "answer": "（1）$\\frac{4\\pi}{3}$；\n\n（2）证明见解析",
+    "explanation": "（1）连接$OB$。因为四边形$OABC$为菱形，所以$OA=AB$，$AB\\parallel OC$。又$OA=OB$，所以$\\triangle AOB$是等边三角形，$\\angle A=60^\\circ$，$\\angle AOC=120^\\circ$。$OA=\\frac12AD=2$，所以$\\widehat{AC}$的长为$\\frac{120\\times\\pi\\times2}{180}=\\frac{4\\pi}{3}$。\n（2）连接$CD$。由（1）知$\\angle COD=60^\\circ$，$OC=OD$，所以$\\triangle COD$是等边三角形，$\\angle OCD=60^\\circ$。又$DP=2$，$CD=OD=2$，所以$\\angle DCP=\\angle CPD=30^\\circ$，$\\angle OCP=\\angle OCD+\\angle DCP=90^\\circ$，所以$PC$是$\\odot O$的切线。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q17-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q18",
+    "number": 18,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，我国古代数学典籍《周易》用“卦”描述事物的变化规律，八卦包括“乾、坤、震、巽、坎、离、艮、兑”八个卦象，每个卦象由三个爻（yáo）组成，其中“—”表示阳爻，“”表示阴爻。\n（1）若从八个卦象中随机抽取一个卦象，则抽到的卦象只有两个阳爻的概率是________；\n（2）现从“乾、坤、震、巽”中随机抽取两个卦象，请用画树状图或列表法，求抽到的卦象中每个卦象至少有一个阳爻的概率。",
+    "options": [],
+    "answer": "（1）$\\frac38$；\n\n（2）$\\frac12$",
+    "explanation": "（1）$\\frac38$。\n（2）记“乾、坤、震、巽”分别为$a,b,c,d$，列表如下：共有12种等可能结果，其中满足条件的结果有$(a,c),(a,d),(c,a),(c,d),(d,a),(d,c)$共6种，所以所求概率$P=\\frac6{12}=\\frac12$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q18-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q19",
+    "number": 19,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，四边形$ABCD$是平行四边形，$A(-2,m)$，$B(2,0)$，$C(0,-1)$，点$D$在$x$轴上，反比例函数$y=\\frac{k}{x}(k<0)$的图象经过点$A$。\n（1）求反比例函数的表达式；\n（2）$P$为边$BC$上的一点，直线$AP$交双曲线另一交于点$Q$，当$\\triangle ABP$的面积等于$\\square ABCD$的面积的$\\frac14$时，求点$Q$的坐标。",
+    "options": [],
+    "answer": "（1）$y=-\\frac2x$；\n\n（2）$Q(2,-1)$",
+    "explanation": "（1）过点$A$作$AM\\perp x$轴于点$M$。因为四边形$ABCD$为平行四边形，所以$AD\\parallel BC$，$AD=BC$，$\\angle ADM=\\angle CBO$。又$\\angle AMD=\\angle BOC=90^\\circ$，所以$\\triangle ADM\\backsim\\triangle CBO$（AAS）。$AM=CO=1$，$(-2,1)$。$k=(-2)\\times1=-2$，所以反比例函数表达式为$y=-\\frac2x$。\n（2）因为$\\triangle ABP$的面积等于$\\square ABCD$的面积的$\\frac14$，所以$P$为$BC$的中点，$P$的坐标为$(1,-\\frac12)$。设直线$AP$表达式为$y=ax+b$，由$\\begin{cases}-2a+b=1\\\\a+b=-\\frac12\\end{cases}$解得$\\begin{cases}a=-\\frac12\\\\b=0\\end{cases}$，所以直线$AP$为$y=-\\frac12x$，即经过坐标原点。由中心对称得$Q(2,-1)$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q19-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q20",
+    "number": 20,
+    "type": "解答题",
+    "score": null,
+    "question": "“以球之名，为城而战”，2025年江西省城市足球超级联赛于7月12日在南昌八一体育场拉开帷幕。赛事成功举办极大激发了参赛球员和群众的城市归属感，推动了文旅相关产业的发展。在常规赛阶段，南北两个赛区，采取赛区内主客场双循环积分制（两队之间进行两场比赛），北区共20场，南区共30场。每胜一场得$y$分，平一场得1分，负一场得0分。以下是常规赛结束时积分及进/失球个数部分数据。\n根据以上信息解答下列问题：\n（1）$x=$________，$y=$________，$m=$________；\n（2）分别求两个赛区平均每场比赛进球个数；\n（3）现收集了7名球员每个人的进球个数（最多的进7球），甲乙两位同学对这组数据进行分析，得到如下结果：甲：平均数为3，极差为4；乙：众数为2，平均数为4。试分别判断甲乙两人的分析是否有一定的可信度，并说明理由。",
+    "options": [],
+    "answer": "（1）$x=3,y=1,m=12$；\n\n（2）北区$2.15$，南区$2.5$；\n\n（3）甲、乙的分析均没有可信度",
+    "explanation": "（1）由题意得$\\begin{cases}4x+3y=15\\\\6x+2y=20\\end{cases}$，解得$\\begin{cases}x=3\\\\y=1\\end{cases}$。常规赛中，北区每队比赛场次为8，南昌队3胜2平，所以$m=3\\times3+3\\times1+2\\times0=12$。\n（2）北区总进球数为$7+4+7+10+10+15=43$，平均每场$\\bar x_北=\\frac{43}{20}=2.15$；南区总进球数为$16+17+8+8+15+11=75$，平均每场$\\bar x_南=\\frac{75}{30}=2.5$。\n（3）甲的分析没有可信度：若极差为4且最多为7，则最小数为3，7个数的平均数应大于3，不可能等于3。乙的分析也没有可信度：若众数为2，则最小数为2，又最多为7，极差应为5，与极差为4矛盾。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q20-fig1.png",
+        "label": "图1"
+      },
+      {
+        "src": "assets/figures/q20-fig2.png",
+        "label": "图2"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q21",
+    "number": 21,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，在$\\triangle ABC$中，$AB=AC$，$\\angle BAC=30^\\circ$，点$P$在$BC$的延长线上，将$AP$绕点$A$按逆时针方向旋转$30^\\circ$得到$AQ$，连接$CQ,PQ$。\n（1）求证：$BP=CQ$；\n（2）若$\\angle CAP=15^\\circ$，$PQ=2\\sqrt2$，求$BP$的长。",
+    "options": [],
+    "answer": "$BP=4$",
+    "explanation": "（1）因为$AP$绕点$A$旋转$30^\\circ$得到$AQ$，所以$AP=AQ$，$\\angle PAQ=30^\\circ$。又$\\angle BAC=30^\\circ$，所以$\\angle BAP=\\angle CAQ$。$AB=AC$，故$\\triangle ABP\\backsim\\triangle ACQ$（SAS），所以$BP=CQ$。\n（2）过点$Q$作$QH\\perp BC$，交$BC$的延长线于点$H$。$\\angle AB=AC$，$AP=AQ$，$\\angle BAC=\\angle PAQ=30^\\circ$，所以$\\angle ACB=75^\\circ$，$\\angle APQ=\\angle AQP=75^\\circ$。$\\angle CAP=15^\\circ$，所以$\\angle APB=60^\\circ$，$\\angle QPH=45^\\circ$，$\\angle QCH=30^\\circ$。$PQ=2\\sqrt2$，所以$QH=2\\sqrt2\\sin45^\\circ=2$。又$BP=CQ=2QH=4$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q21-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q22",
+    "number": 22,
+    "type": "解答题",
+    "score": null,
+    "question": "为了测量一个圆柱型土坑的深度，某数学兴趣小组想利用已学习的镜面反射法进行测量，具体研究方法与过程如表。\n根据以上信息，完成下列任务（结果精确到0.01m）：\n任务一：计算点$C$离水平地面的高度；\n任务二：计算$\\angle GCF=$________$^\\circ$，$\\angle BCG=$________$^\\circ$；\n任务三：计算土坑的深度。",
+    "options": [],
+    "answer": "$15.59$；$15$；$6.80$",
+    "explanation": "（1）连接$DE$，过点$C$作$CK\\perp GF$交$GF$于$K$，交$DE$于$H$，则$CH\\perp DE$。因为$\\angle CAB=30^\\circ$，$\\angle CBD=60^\\circ$，所以$\\angle ACB=30^\\circ$，$BC=AB=18$。在$\\text{Rt}\\triangle CBH$中，$CH=BC\\cdot\\sin60^\\circ=18\\times\\frac{\\sqrt3}{2}=9\\sqrt3\\approx15.588\\approx15.59$，即点$C$离水平地面的高度约为$15.59$m。\n（2）$\\angle GCF=30^\\circ-15^\\circ=15^\\circ$。因为$\\angle BCH=60^\\circ$，所以$\\angle BCG=30^\\circ$。\n（3）在$\\text{Rt}\\triangle CBH$中，$\\angle GCK=\\angle BCH=30^\\circ-15^\\circ=15^\\circ$，$\\angle CGK=75^\\circ$，所以$\\triangle CGK\\backsim\\triangle CFK$（ASA），$CK=GK$。在$\\text{Rt}\\triangle CGK$中，$HK=CK\\cdot\\tan75^\\circ\\approx6\\times3.732=22.392$，所以$GK=FK=6$，$HK=22.392-15.588=6.804\\approx6.80$，即土坑深度约为$6.80$m。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q22-fig1.png",
+        "label": ""
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangxi-math-q23",
+    "number": 23,
+    "type": "解答题",
+    "score": null,
+    "question": "若两条不共顶点的抛物线，都经过对方的顶点，那么称这两条抛物线互为“伴随对称抛物线”。\n（1）试判断$y=x^2-4x+4$与$y=-x^2+2x$是否互为“伴随对称抛物线”，并说明理由；\n（2）如图1，若$C_1:y=a_1(x-h_1)^2+k_1$与$C_2:y=a_2(x-h_2)^2+k_2$互为“伴随对称抛物线”，顶点分别为$A_1,A_2$，记$C_1,C_2$组成的图形为$C$。\n①试猜想$a_1$与$a_2$的数量关系，并证明；\n②进一步探究可知$C$为中心对称图形，请确定$C$的对称中心的位置（直接写出结果）；\n③如图2，若$C_1:y=x^2$，$h_2>0$，$B_1,B_2$分别为$C_1,C_2$上的点，且四边形$A_1B_1A_2B_2$为正方形，求$(h_2-2)(h_2-1)$的值。",
+    "options": [],
+    "answer": "（1）是；\n\n（2）①$a_1a_2=-1$；\n②$\\left(\\frac{h_1+h_2}{2},\\frac{k_1+k_2}{2}\\right)$；\n③$4$",
+    "explanation": "（1）$y=x^2-4x+4$的顶点为$(2,0)$，把$x=2$代入$y=-x^2+2x$，得$y=-4+4=0$；$y=-x^2+2x=-(x-1)^2+1$的顶点为$(1,1)$，把$x=1$代入$y=x^2-4x+4$，得$y=1-4+4=1$。两条抛物线都经过对方顶点，所以互为“伴随对称抛物线”。\n（2）①设$a_1+a_2=0$，证明如下：$A_1(h_1,k_1)$，$A_2(h_2,k_2)$，两式相加得$(a_1+a_2)(h_1-h_2)^2=0$，所以$h_1=h_2$，从而$a_1+a_2=0$。$C$的对称中心为线段$A_1A_2$的中点，坐标为$\\left(\\frac{h_1+h_2}{2},\\frac{k_1+k_2}{2}\\right)$。\n③因为$C_1:y=x^2$，所以$C_2:y=-(x-h_2)^2$。设$B_1(x_1,y_1),B_2(x_2,y_2)$，则$\\frac{x_1}{2}=\\frac{h_2-x_2}{2}$，$y_1=\\frac{x_2-h_2}{2}$，即$x_1=\\frac{h_2-x_2}{2}$，$y_1=\\frac{x_2-h_2}{2}$。又$k_2=h_2^2$，所以$x_2=h_2^2-y_1$。化简得$h_2^3-2h_2^2-h_2=2$，即$(h_2-2)(h_2-1)=h_2^3-3h_2^2+2h_2=4$。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q23-fig1.png",
+        "label": "图1"
+      },
+      {
+        "src": "assets/figures/q23-fig2.png",
+        "label": "图2"
+      }
+    ],
+    "answer_figures": []
+  }
+]

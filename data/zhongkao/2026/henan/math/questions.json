@@ -1,0 +1,643 @@
+[
+  {
+    "id": "zhongkao-2026-henan-math-q01",
+    "number": 1,
+    "type": "单选题",
+    "score": null,
+    "question": "某地一天早晨的气温是 -3 ℃，到中午升高了 5 ℃，则中午的气温是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "-3 ℃"
+      },
+      {
+        "key": "B",
+        "content_md": "-2 ℃"
+      },
+      {
+        "key": "C",
+        "content_md": "2 ℃"
+      },
+      {
+        "key": "D",
+        "content_md": "5 ℃"
+      }
+    ],
+    "answer": "C",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q02",
+    "number": 2,
+    "type": "单选题",
+    "score": null,
+    "question": "今年我国六五环境日的主题为“全面绿色转型，共建美丽中国”. 将“共建美丽中国”这六个汉字分别写在某正方体的表面上，如图是它的一种展开图，则在原正方体中，与“建”字所在面相对的面上的汉字是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "美"
+      },
+      {
+        "key": "B",
+        "content_md": "丽"
+      },
+      {
+        "key": "C",
+        "content_md": "中"
+      },
+      {
+        "key": "D",
+        "content_md": "国"
+      }
+    ],
+    "answer": "B",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q2-fig1.jpg",
+        "label": "（第2题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q03",
+    "number": 3,
+    "type": "单选题",
+    "score": null,
+    "question": "下列调查中，适宜用全面调查（普查）的是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "检查某载人飞船的零部件质量"
+      },
+      {
+        "key": "B",
+        "content_md": "检测一条河流的水质情况"
+      },
+      {
+        "key": "C",
+        "content_md": "了解某市中学生的课外阅读时间"
+      },
+      {
+        "key": "D",
+        "content_md": "调查一批玉米种子的发芽率"
+      }
+    ],
+    "answer": "A",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q04",
+    "number": 4,
+    "type": "单选题",
+    "score": null,
+    "question": "已知 x = 2 是关于 x 的方程 x² - mx = 6 的一个根，则 m 的值为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "5"
+      },
+      {
+        "key": "B",
+        "content_md": "-5"
+      },
+      {
+        "key": "C",
+        "content_md": "1"
+      },
+      {
+        "key": "D",
+        "content_md": "-1"
+      }
+    ],
+    "answer": "D",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q05",
+    "number": 5,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，△ABC 与 △A′B′C′ 关于直线 l 对称，∠C = 90°，AC = 8，BC = 6，则 A′B′ 的长为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "6"
+      },
+      {
+        "key": "B",
+        "content_md": "8"
+      },
+      {
+        "key": "C",
+        "content_md": "10"
+      },
+      {
+        "key": "D",
+        "content_md": "12"
+      }
+    ],
+    "answer": "C",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q5-fig1.jpg",
+        "label": "（第5题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q06",
+    "number": 6,
+    "type": "单选题",
+    "score": null,
+    "question": "如图是高铁线路上某高压线支撑结构的部分示意图，已知 AB ∥ CD，∠1 = 50°，∠2 = 30°，则 ∠3 的度数为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "90°"
+      },
+      {
+        "key": "B",
+        "content_md": "80°"
+      },
+      {
+        "key": "C",
+        "content_md": "70°"
+      },
+      {
+        "key": "D",
+        "content_md": "60°"
+      }
+    ],
+    "answer": "B",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q6-fig1.jpg",
+        "label": "高铁高压线支撑结构实物图"
+      },
+      {
+        "src": "assets/figures/q6-fig2.jpg",
+        "label": "（第6题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q07",
+    "number": 7,
+    "type": "单选题",
+    "score": null,
+    "question": "下列式子中，运算结果为 x² - 4 的是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "(x - 2)²"
+      },
+      {
+        "key": "B",
+        "content_md": "(x + 2)(2 - x)"
+      },
+      {
+        "key": "C",
+        "content_md": "(x + 2)(x - 2)"
+      },
+      {
+        "key": "D",
+        "content_md": "x(x - 4)"
+      }
+    ],
+    "answer": "C",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q08",
+    "number": 8,
+    "type": "单选题",
+    "score": null,
+    "question": "2026 年 3 月，我国自主研发的 SYT80（T1200 级）超高强度碳纤维发布，这是全世界第一款量产的 T1200 级碳纤维产品. SYT80 超高强度碳纤维拉伸强度突破 8×10³ 兆帕，普通钢材的拉伸强度约为 8×10² 兆帕. 数据“8×10³”是“8×10²”的",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "2 倍"
+      },
+      {
+        "key": "B",
+        "content_md": "5 倍"
+      },
+      {
+        "key": "C",
+        "content_md": "8 倍"
+      },
+      {
+        "key": "D",
+        "content_md": "10 倍"
+      }
+    ],
+    "answer": "D",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q09",
+    "number": 9,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，在平面直角坐标系中，矩形 OABC 的边 OC 在 x 轴上，对角线 OB，AC 交于点 P，OA = 2，OC = 4. 将矩形 OABC 向左平移，当点 P 的对应点落在 y 轴上时，点 A 的对应点的坐标为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "(-2, 2)"
+      },
+      {
+        "key": "B",
+        "content_md": "(-2, 1)"
+      },
+      {
+        "key": "C",
+        "content_md": "(0, 2)"
+      },
+      {
+        "key": "D",
+        "content_md": "(0, 1)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q9-fig1.jpg",
+        "label": "（第9题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q10",
+    "number": 10,
+    "type": "单选题",
+    "score": null,
+    "question": "团扇始于汉代，盛于唐宋，寓意“团圆友善”. 劳动课上，小红想在自己制作的团扇边缘选一段弧进行装饰. 如图，已知扇面边缘为 ⊙O，扇柄所在直线经过圆心 O，她过扇柄端点 P 作 PA，PB 分别与 ⊙O 相切于点 A，B，得到弧 AB（AB 上方带弧线符号）. 若 ⊙O 的半径为 9 cm，∠APB = 60°，则小红想要装饰的弧 AB 的长为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "3π cm"
+      },
+      {
+        "key": "B",
+        "content_md": "6π cm"
+      },
+      {
+        "key": "C",
+        "content_md": "9π cm"
+      },
+      {
+        "key": "D",
+        "content_md": "27π cm"
+      }
+    ],
+    "answer": "B",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q10-fig1.jpg",
+        "label": "团扇实物图"
+      },
+      {
+        "src": "assets/figures/q10-fig2.jpg",
+        "label": "（第10题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q11",
+    "number": 11,
+    "type": "填空题",
+    "score": null,
+    "question": "请写出一个图象经过第一、三象限的正比例函数表达式________.",
+    "options": [],
+    "answer": "y = x（答案不唯一）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q12",
+    "number": 12,
+    "type": "填空题",
+    "score": null,
+    "question": "方程 2/(x+1) = 1/x 的解为________.",
+    "options": [],
+    "answer": "x = 1",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q13",
+    "number": 13,
+    "type": "填空题",
+    "score": null,
+    "question": "如图，AB 为 ⊙O 的直径，C，D 为 ⊙O 上两点，∠ADC = 40°，则 ∠CAB 的度数为________.",
+    "options": [],
+    "answer": "50°",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q13-fig1.jpg",
+        "label": "（第13题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q14",
+    "number": 14,
+    "type": "填空题",
+    "score": null,
+    "question": "在钢琴上弹奏不同的琴键，能够发出高低不同的声音，当同时弹奏两个相邻的白色琴键时，发出的声音构成二度音程. 如图是钢琴键盘的一部分，从 F，G，A，B 四个白色琴键中随机选两个琴键同时弹奏，发出的声音构成二度音程的概率为________.",
+    "options": [],
+    "answer": "1/2",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q14-fig1.jpg",
+        "label": "（第14题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q15",
+    "number": 15,
+    "type": "填空题",
+    "score": null,
+    "question": "如图，在 △ABC 中，AB = AC = 5，BC = 6，CD 是角平分线. 点 E 为边 BC 上一点，连接 AE，交 CD 于点 F，连接 BF. 若 AE = 2√5，则 BF 的长为________.",
+    "options": [],
+    "answer": "2√2 或 10√2/3",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q15-fig1.jpg",
+        "label": "（第15题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q16",
+    "number": 16,
+    "type": "解答题",
+    "score": null,
+    "question": "(1) 计算：(3 - π)⁰ - 2⁻¹ + √(1/4).\n(2) 解不等式组：3x - 1 ≤ 2（①），2x + 5 ≥ x + 3（②），完成以下解答过程.\ni) 解不等式①，得________.\nii) 解不等式②，得________.\niii) 把不等式①和②的解集在数轴上表示出来.\niv) 所以，原不等式组的解集是________.",
+    "options": [],
+    "answer": "(1) 原式 = 1 - 1/2 + 1/2 = 1.（3 分、5 分）\n(2) i) x ≤ 1（1 分）；ii) x ≥ -2（2 分）；iii) 把不等式①和②的解集在数轴上表示出来（数轴图：-2 与 1 处为实心点，两解集重叠部分为 -2 到 1）（4 分）；iv) 所以，原不等式组的解集是 -2 ≤ x ≤ 1（5 分）.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q16-fig1.jpg",
+        "label": "（第16题）数轴（-3 至 3）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q17",
+    "number": 17,
+    "type": "解答题",
+    "score": null,
+    "question": "加强中小学科技教育是服务国家创新驱动发展战略、培养未来科技创新人才的重要路径. 某学校科创社团组装了甲、乙两个投篮机器人，准备从中选一个参加青少年科技创新大赛. 为此，该社团对两个投篮机器人分别进行了 10 组测试（每组测试投篮 10 次，以投进次数作为测试成绩），并对测试成绩整理、描述、分析如下.\n根据以上信息，回答下列问题.\n(1) 表中 a 的值为________，b 的值为________，s₁²________s₂²（填“>”“=”或“<”）.\n(2) 你认为科创社团应选哪个投篮机器人参加青少年科技创新大赛？请说明理由.",
+    "options": [],
+    "answer": "(1) a 的值为 7，b 的值为 9，s₁² < s₂²（6 分）.\n(2) 应选甲投篮机器人（7 分）. 因为甲、乙两个投篮机器人测试成绩的平均数相同，中位数相同，但甲的方差小于乙的方差，说明甲投篮机器人的成绩更稳定（9 分）.（注：答案不唯一，合理即可）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q17-fig1.jpg",
+        "label": "测试成绩统计图（甲、乙 10 组测试投进次数折线图）"
+      },
+      {
+        "src": "assets/figures/q17-fig2.jpg",
+        "label": "测试成绩统计表：统计量 甲/乙 —— 平均数 7.1/7.1；中位数 a/7；众数 8/b；方差 s₁²/s₂²"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q18",
+    "number": 18,
+    "type": "解答题",
+    "score": null,
+    "question": "近视可防可控不可逆，保持“一尺、一拳、一寸”的正确书写姿势能有效预防近视. 小文发现，一本书的长度加上她的一拳长是 1 尺，这本书长度的 2 倍比她的一拳长的 3 倍多 1 尺. 这本书的长度和小文的一拳长分别是多少尺？",
+    "options": [],
+    "answer": "设这本书的长度是 x 尺，小文的一拳长是 y 尺. 根据题意，得 x + y = 1，2x - 3y = 1（5 分）. 解这个方程组，得 x = 0.8，y = 0.2. 答：这本书的长度是 0.8 尺，小文的一拳长是 0.2 尺（9 分）.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q18-fig1.jpg",
+        "label": "正确书写姿势（距离一尺、胸离一拳、笔离一寸）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q19",
+    "number": 19,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，在 ▱ABCD 中，点 E 为边 BC 上一点，连接 AE.\n(1) 请用无刻度的直尺和圆规作 ∠DCM，使 ∠DCM = ∠BAE，且射线 CM 交边 AD 于点 F（保留作图痕迹，不写作法）.\n(2) 判断线段 BE 与 (1) 中得到的线段 DF 的数量关系，并给出证明.",
+    "options": [],
+    "answer": "(1) （正确作图）（4 分）.\n(2) BE = DF（5 分）.（注：若没有写出结果，但后续说理正确，不扣分）\n方法 1：∵ 四边形 ABCD 是平行四边形，∴ AB = CD，∠B = ∠D. 由作图可知，∠BAE = ∠DCF. ∴ △ABE ≌ △CDF. ∴ BE = DF（9 分）.\n方法 2：∵ 四边形 ABCD 是平行四边形，∴ AD ∥ BC，∠BAD = ∠BCD，AD = BC，∠BEA = ∠EAF. 由作图可知，∠DCF = ∠BAE. ∴ ∠EAF = ∠ECF. ∴ ∠BEA = ∠ECF. ∴ AE ∥ CF. ∵ AD ∥ BC，∴ 四边形 AECF 是平行四边形. ∴ CE = AF. ∵ BC = AD，∴ BE = DF（9 分）.（注：本题有多种方法，其他方法请参照给分）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q19-fig1.jpg",
+        "label": "（第19题）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q20",
+    "number": 20,
+    "type": "解答题",
+    "score": null,
+    "question": "今年是红军长征胜利 90 周年，为传承红色基因、厚植爱国情怀，某校学生上午 8:00 从学校出发步行到长征纪念广场开展研学活动，学生步行的平均速度 v (km/h) 与步行全程所用时间 t (h) 的函数关系如图 1 所示.\n(1) 求 v 关于 t 的函数表达式.\n(2) 如果学生从学校出发步行到长征纪念广场所用时间不超过 2.5 h，那么学生步行的平均速度至少为多少？\n(3) 学生出发 0.25 h 后，李老师带着补给物品从学校出发，沿与学生相同的路线先去补给点，为学生整理、发放补给物品后，再去长征纪念广场. 李老师、学生已走路程 y (km) 与学生步行时间 t (h) 的函数关系如图 2 所示. 下列三个说法：\n① 李老师在补给点停留的时间为 1 h；\n② 李老师比学生先到达长征纪念广场；\n③ 学生从学校到补给点所走路程为 4 km.\n其中正确说法的序号是________.",
+    "options": [],
+    "answer": "(1) 由题意知，v 是 t 的反比例函数，当 t = 4 时，v = 2. ∴ v = 8/t（3 分）.\n(2) 把 t = 2.5 代入 v = 8/t，得 v = 3.2 (km/h). 对于函数 v = 8/t，当 t > 0 时，t 越小，v 越大. ∴ 学生步行的平均速度 v 至少为 3.2 km/h（7 分）.\n(3) ②③（9 分）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q20-fig1.jpg",
+        "label": "图1（v(km/h) 随 t(h) 变化的图象，过点约 (2, 4)）"
+      },
+      {
+        "src": "assets/figures/q20-fig2.jpg",
+        "label": "图2（李老师、学生已走路程 y(km) 与 t(h) 关系图象）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q21",
+    "number": 21,
+    "type": "解答题",
+    "score": null,
+    "question": "某学校为提高地下车库入口的行车安全性，计划对其进行改造. 为此，某数学兴趣小组开展了综合与实践活动，记录如下.\n【活动主题】地下车库入口改造.\n【采集信息】图 1 是地下车库入口示意图. ① 点 C，B，D 在同一水平线上，点 E，A，F 在同一水平线上，CD ∥ EF. ② 斜坡 AB 的长为 10 m，∠BAF = 26.4°. ③ 车库限高 2.7 m.\n【设计方案】如图 2，保持点 A 不动，将点 B 沿射线 BD 平移到点 B′，使 ∠B′AF = 18.4°.\n【完成任务】任务一：求 BB′ 的长.\n任务二：调整限高. 经计算，点 C 到斜坡 AB′ 的距离约为 3.47 m. 在保障行车安全的前提下，车库限高标志上的数值最大可为________.（结果均保留一位小数）\n请帮数学兴趣小组完成表中的两个任务（参考数据：sin 26.4° ≈ 0.44，cos 26.4° ≈ 0.90，tan 26.4° ≈ 0.50，sin 18.4° ≈ 0.32，cos 18.4° ≈ 0.95，tan 18.4° ≈ 0.33）.",
+    "options": [],
+    "answer": "任务一：（解题用图：在题图 2 基础上，过点 A 作 AH ⊥ CD，垂足为点 H，图中标注限高 ? m 标志）过点 A 作 AH ⊥ CD，垂足为点 H. 由题意知，∠ABH = ∠BAF = 26.4°，∠AB′H = ∠B′AF = 18.4°. 在 Rt△ABH 中，∵ sin ∠ABH = AH/AB，cos ∠ABH = BH/AB，\n∴ AH = AB sin ∠ABH = 10 sin 26.4° ≈ 4.4，BH = AB cos ∠ABH = 10 cos 26.4° ≈ 9.0. 在 Rt△AB′H 中，∵ tan ∠AB′H = AH/B′H，∴ B′H = AH / tan ∠AB′H ≈ 4.4 / tan 18.4° ≈ 13.33. ∴ BB′ = B′H - BH ≈ 4.3. ∴ BB′ 的长约为 4.3 m.（注：本问有多种方法，\n其他方法请参照给分）\n任务二：3.4",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q21-fig1.jpg",
+        "label": "图1（地下车库入口示意图，含限高 2.7 m 标志）"
+      },
+      {
+        "src": "assets/figures/q21-fig2.jpg",
+        "label": "图2（点 B 沿射线 BD 平移到点 B′ 示意图）"
+      },
+      {
+        "src": "assets/figures/q21-fig3.jpg",
+        "label": "图3（限高标志 2.7 m → ? m）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q22",
+    "number": 22,
+    "type": "解答题",
+    "score": null,
+    "question": "定义：若点 P，Q 在同一抛物线上，且点 Q 的横坐标比点 P 的横坐标大 3，则称点 Q 是点 P 的“黄金搭档点”. 例如，抛物线 y = x² 上，点 (3, 9) 是点 (0, 0) 的“黄金搭档点”.\n(1) 点 A(0, -3) 和点 B 在抛物线 y = x² + bx + c 上，点 B 是点 A 的“黄金搭档点”，且点 B 的纵坐标为 12. 求 b，c 的值.\n(2) 点 M，N 在 (1) 中的抛物线上，且点 N 是点 M 的“黄金搭档点”. ① 若点 M，N 的纵坐标相等，求点 M，N 的横坐标. ② 抛物线上 M，N 两点之间的部分（含 M，N 两点）记为图象 W，设点 M 的横坐标为 m，当 -5/2 < m < 0 时，若图象 W 上的最高点和最低点到 x 轴的距离之和为 5，请直接写出 m 的值.",
+    "options": [],
+    "answer": "（本页含第 22 题前半部分，方法 2 及第②问见参考答案第 4 页）\n(1) ∵ 点 A(0, -3) 在抛物线 y = x² + bx + c 上，∴ c = -3. 由题意知，点 B 的坐标为 (3, 12). ∴ 9 + 3b - 3 = 12. ∴ b = 2.\n(2) ① 方法 1：设点 M 的横坐标为 t，则点 N 的横坐标为 t + 3. 由(1)知，抛物线的表达式为 y = x² + 2x - 3. ∵ 点 M，N 的纵坐标相等，∴ t² + 2t - 3 = (t + 3)² + 2(t + 3) - 3. ∴ t = -5/2. ∴ t + 3 = -5/2 + 3 = 1/2.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-henan-math-q23",
+    "number": 23,
+    "type": "解答题",
+    "score": null,
+    "question": "在菱形 ABCD 中，∠BAD = 120°，AB = 4. 将边 AB 绕点 A 逆时针旋转至 AE，记旋转角为 α. 作射线 DE，在射线 DE 上取一点 H，使 BH = BE，连接 CH.\n(1) 观察猜想：当 α = 30° 时，如图 1，∠BEH 的度数为________，CH 的长为________.\n(2) 探究证明：当 0° < α < 120° 时，(1) 中的两个结论是否仍然成立？若成立，请仅就图 2 的情形进行证明；若不成立，请说明理由.\n(3) 拓展延伸：当 0° < α < 120° 时，若 △DCH 的面积为 4√2，请直接写出此时旋转角 α 的度数.",
+    "options": [],
+    "answer": "(1) ∠BEH 的度数为 60°，CH 的长为 4（2 分）.\n(2) 两个结论仍然成立（4 分）.（注：若没有写出结果，但后续说理正确，不扣分）∵ 四边形 ABCD 是菱形，∠BAD = 120°，AB = 4，∴ AB = AD = BC = 4，AD ∥ BC. ∴ ∠ABC = 180° - ∠BAD = 60°. ∵ AB = AE，∴ AD = AE = AB. ∵ ∠BAE = α，∴ ∠AEB = 90° - α/2，\n∠AED = 1/2[180° - (120° - α)] = 30° + α/2. ∴ ∠BEH = 180° - ∠AEB - ∠AED = 60°（6 分）. ∵ BE = BH，∴ △BEH 为等边三角形. ∴ ∠EBH = 60°. ∴ ∠ABC = ∠EBH. ∴ ∠ABE = ∠CBH. ∵ BE = BH，AB = CB，\n∴ △ABE ≌ △CBH. ∴ AE = CH. ∴ CH = 4（8 分）.（注：本问有多种方法，其他方法请参照给分）\n(3) 15° 或 105°（10 分）.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q23-fig1.jpg",
+        "label": "图1（α = 30° 时菱形 ABCD 旋转及 H 点情形）"
+      },
+      {
+        "src": "assets/figures/q23-fig2.jpg",
+        "label": "图2（一般情形菱形 ABCD 旋转及 H 点情形）"
+      }
+    ],
+    "answer_figures": []
+  }
+]

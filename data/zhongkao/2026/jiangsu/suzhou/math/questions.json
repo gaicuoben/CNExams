@@ -1,0 +1,668 @@
+[
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q01",
+    "number": 1,
+    "type": "单选题",
+    "score": null,
+    "question": "−2 的相反数为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "2"
+      },
+      {
+        "key": "B",
+        "content_md": "−2"
+      },
+      {
+        "key": "C",
+        "content_md": "1/2"
+      },
+      {
+        "key": "D",
+        "content_md": "−1/2"
+      }
+    ],
+    "answer": "A",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q02",
+    "number": 2,
+    "type": "单选题",
+    "score": null,
+    "question": "根据苏州市统计局公报显示，截止 2025 年末，苏州市常住人口约 1305 万人，比上年末增长 0.5%，常住人口城镇化率达 82.9%，比上年提高 0.2 个百分点。数据“13 050 000”用科学记数法可表示为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "1.305×10⁶"
+      },
+      {
+        "key": "B",
+        "content_md": "13.05×10⁶"
+      },
+      {
+        "key": "C",
+        "content_md": "1.305×10⁷"
+      },
+      {
+        "key": "D",
+        "content_md": "13.05×10⁷"
+      }
+    ],
+    "answer": "C",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q03",
+    "number": 3,
+    "type": "单选题",
+    "score": null,
+    "question": "下列硬纸片可以沿虚线折叠成长方体纸盒的是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "（选项A的展开图，见本题 figures）"
+      },
+      {
+        "key": "B",
+        "content_md": "（选项B的展开图，见本题 figures）"
+      },
+      {
+        "key": "C",
+        "content_md": "（选项C的展开图，见本题 figures）"
+      },
+      {
+        "key": "D",
+        "content_md": "（选项D的展开图，见本题 figures）"
+      }
+    ],
+    "answer": "B",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q3-fig1.jpg",
+        "label": "选项A展开图"
+      },
+      {
+        "src": "assets/figures/q3-fig2.jpg",
+        "label": "选项B展开图"
+      },
+      {
+        "src": "assets/figures/q3-fig3.jpg",
+        "label": "选项C展开图"
+      },
+      {
+        "src": "assets/figures/q3-fig4.jpg",
+        "label": "选项D展开图"
+      },
+      {
+        "src": "assets/figures/q3-fig5.jpg",
+        "label": "第3题图（长方体纸盒）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q04",
+    "number": 4,
+    "type": "单选题",
+    "score": null,
+    "question": "一组数据 2，m，3，3，5 的平均数为 3，则 m 的值为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "5"
+      },
+      {
+        "key": "B",
+        "content_md": "4"
+      },
+      {
+        "key": "C",
+        "content_md": "3"
+      },
+      {
+        "key": "D",
+        "content_md": "2"
+      }
+    ],
+    "answer": "D",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q05",
+    "number": 5,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，△ABC 中，∠A=55°，∠ACB=65°，延长 BC 至 D，过 C 作 CE∥AB，则 ∠DCE 的度数是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "50°"
+      },
+      {
+        "key": "B",
+        "content_md": "55°"
+      },
+      {
+        "key": "C",
+        "content_md": "60°"
+      },
+      {
+        "key": "D",
+        "content_md": "65°"
+      }
+    ],
+    "answer": "C",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q5-fig1.jpg",
+        "label": "第5题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q06",
+    "number": 6,
+    "type": "单选题",
+    "score": null,
+    "question": "若 (x+4)²−1=(x+m)(x+n)，其中 m>n，则 m−n 的值为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "1"
+      },
+      {
+        "key": "B",
+        "content_md": "2"
+      },
+      {
+        "key": "C",
+        "content_md": "3"
+      },
+      {
+        "key": "D",
+        "content_md": "4"
+      }
+    ],
+    "answer": "B",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q07",
+    "number": 7,
+    "type": "单选题",
+    "score": null,
+    "question": "《九章算术》中有一道“雀燕集称之衡”问题：“今有五雀、六燕，集称之衡。雀俱重，燕俱轻。一雀一燕交而处，衡适平。并燕、雀重一斤。问雀、燕一枚各重几何？”题意是：现有 5 只雀，6 只燕，将雀和燕分别聚集到一起称重。聚在一起的雀重，聚在一起的燕轻。若将其中 1 只雀和 1 只燕互换位置，则二者轻重相同。已知 5 只雀和 6 只燕总重 1 斤（注：中国古代 1 斤=16 两）。则 1 只雀和 1 只燕分别重多少？若假设每只雀、燕的重量分别为 x，y 两，根据题意，可列出的方程组为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "方程组 4x+y=5y+x，5x+6y=16"
+      },
+      {
+        "key": "B",
+        "content_md": "方程组 5x+y=6y+x，5x+6y=16"
+      },
+      {
+        "key": "C",
+        "content_md": "方程组 4x+y=5y+x，x+y=16"
+      },
+      {
+        "key": "D",
+        "content_md": "方程组 5x+y=6y+x，x+y=16"
+      }
+    ],
+    "answer": "A",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q08",
+    "number": 8,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，在矩形 ABCD 中，AB=3，BC=2。E 是 AB 边上的动点（点 E 在 A、B 之间运动，不与 A，B 重合），过 E 作 CE 的垂线交 AD 边于点 F，则 AE+AF 的最大值是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "21/8"
+      },
+      {
+        "key": "B",
+        "content_md": "3"
+      },
+      {
+        "key": "C",
+        "content_md": "25/8"
+      },
+      {
+        "key": "D",
+        "content_md": "27/8"
+      }
+    ],
+    "answer": "C",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q8-fig1.jpg",
+        "label": "第8题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q09",
+    "number": 9,
+    "type": "填空题",
+    "score": null,
+    "question": "若 √(x−3) 有意义，则 x 的取值范围是 ▲ .",
+    "options": [],
+    "answer": "x≥3",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q10",
+    "number": 10,
+    "type": "填空题",
+    "score": null,
+    "question": "点 P(−2，a) 在一次函数 y=2x+1 的图像上，则 a 的值为 ▲ .",
+    "options": [],
+    "answer": "−3",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q11",
+    "number": 11,
+    "type": "填空题",
+    "score": null,
+    "question": "一只不透明的袋子中装有 4 个白球、3 个黄球和 n 个红球，这些球除颜色外都相同，搅匀后从中任意摸出一个球，要使摸出红球的可能性最小，n 的值可以是 ▲ .（填写一个符合要求的正整数即可）",
+    "options": [],
+    "answer": "1（答案不唯一）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q12",
+    "number": 12,
+    "type": "填空题",
+    "score": null,
+    "question": "若 2x+y+2=0，则代数式 x+(1/2)y+3 的值为 ▲ .",
+    "options": [],
+    "answer": "2",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q13",
+    "number": 13,
+    "type": "填空题",
+    "score": null,
+    "question": "如图，Rt△ABC 中，∠ACB=90°，BC=6，分别以点 A，B 为圆心，大于 1/2 AB 的长为半径画弧，两弧相交于点 D，E。过 D，E 两点作直线，分别交 AB，AC 于点 F，G，连接 CF。若 CF=5，则 AG= ▲ .",
+    "options": [],
+    "answer": "25/4",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q13-fig1.jpg",
+        "label": "第13题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q14",
+    "number": 14,
+    "type": "填空题",
+    "score": null,
+    "question": "苏州园林中的月洞门（如图①），形如满月，通过“框景”手法将自然月华与人文意境交融，核心寓意是“圆满”、“圆融”与“天人合一”。某月洞门示意图如图②所示，其内廓由弧ABC、线段 CD、DE、EA 四部分构成，AE，CD 分别垂直于地面 l。经测量，该月洞门的最高点 B 到地面的距离为 21 分米，AE=CD=3 分米，DE=12 分米，则弧ABC 所在圆的半径为 ▲ 分米。",
+    "options": [],
+    "answer": "10",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q14-fig1.jpg",
+        "label": "图①（月洞门实景照片）"
+      },
+      {
+        "src": "assets/figures/q14-fig2.jpg",
+        "label": "图②（月洞门示意图）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q15",
+    "number": 15,
+    "type": "填空题",
+    "score": null,
+    "question": "如图，关于 x 的二次函数 y=x²−2mx+m²+1 的图像为抛物线 C，直线 y=a 与抛物线 C 交于 A，B 两点，过抛物线 C 的顶点作 x 轴的平行线 l，过 A，B 分别作 l 的垂线，垂足为 M，N。若四边形 ABNM 为正方形，则 a= ▲ .",
+    "options": [],
+    "answer": "5",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q15-fig1.jpg",
+        "label": "第15题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q16",
+    "number": 16,
+    "type": "填空题",
+    "score": null,
+    "question": "如图，在等边 △ABC 中，D，E 分别是 AB，AC 边上的点，AB=2。将 △ADE 沿 DE 翻折得到 △A′DE，若点 A′ 恰好落在边 BC 上，则线段 AD 长度的最小值为 ▲ .",
+    "options": [],
+    "answer": "4√3−6",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q16-fig1.jpg",
+        "label": "第16题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q17",
+    "number": 17,
+    "type": "解答题",
+    "score": null,
+    "question": "计算：(π−1)⁰+√9+|−5|.",
+    "options": [],
+    "answer": "解：原式=1+3+5=9.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q18",
+    "number": 18,
+    "type": "解答题",
+    "score": null,
+    "question": "解不等式组：{ 2x−1>3x−5；(x+1)/2 − x/3 > 1/6 }",
+    "options": [],
+    "answer": "解：解不等式 2x−1>3x−5，得 x<4；解不等式 (x+1)/2−x/3>1/6，得 x>−2. ∴不等式组的解集是 −2<x<4.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q19",
+    "number": 19,
+    "type": "解答题",
+    "score": null,
+    "question": "先化简，再求值：(x²−2x+1)/(x²−1) ÷ (1/x − 1/(x+1))，其中 x=3.",
+    "options": [],
+    "answer": "解：原式=(x−1)²/((x+1)(x−1)) ÷ 1/(x(x+1)) = (x−1)²/((x+1)(x−1)) · x(x+1) = x²−x. 当 x=3 时，原式=3²−3=6.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q20",
+    "number": 20,
+    "type": "解答题",
+    "score": null,
+    "question": "为传承红色基因，弘扬革命文化，学校团委倾情推出“青春荟萃·追光少年”特别活动，邀你奔赴一场青春与红色记忆的邂逅。活动项目如下表所示：\n项目 | 主题\nA | 红色光影——革命事迹影展\nB | 红色工坊——袖章主题手作\nC | 红色出发——重走红色五卅\nD | 红色讲述——苏州解放故事\n甲、乙两位同学分别从 A、B、C、D 四个项目中任意选择一个项目参加。\n(1) 甲同学选择项目 C 的概率为 ▲ ；\n(2) 求甲、乙两位同学选择相同项目的概率。（请用树状图或列表等方法说明理由）",
+    "options": [],
+    "answer": "解：\n\n(1) 1/4；\n\n(2) 用树状图列出所有等可能的结果：（树状图：从“开始”分出甲选择 A、B、C、D 四个分支，每个分支下再分出乙选择 A、B、C、D 四个分支，共 16 种等可能结果；用表格法列出的结果见参考答案第 2 页）∴P（甲、乙两位同学选择相同项目）=1/4.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q20-fig1.jpg",
+        "label": "活动宣传图（青春荟萃·追光少年——特别活动）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q21",
+    "number": 21,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，在▱ABCD 中，点 E，F 分别是边 AD，BC 的中点。\n(1) 求证：四边形 BFDE 是平行四边形；\n(2) 若 ∠ABC=60°，AB=4，BC=6，求▱BFDE 的面积。",
+    "options": [],
+    "answer": "(1) 证明：∵四边形 ABCD 是平行四边形，∴AD=BC，AD∥BC. ∵点 E，F 分别是边 AD，BC 的中点，∴DE=1/2 AD，BF=1/2 BC，∴DE=BF. 又∵DE∥BF，∴四边形 BFDE 是平行四边形.\n(2) 解：如图1，过 A 作 AG⊥BC，垂足为 G. ∵在 Rt△ABG 中，∠ABC=60°，AB=4，∴AG=2√3. 又∵BC=6，BF=1/2 BC，∴BF=3. ∴▱BFDE 的面积=BF×AG=6√3.（图1：▱ABCD 中 E 在 AD 上、F 在 BC 上，AG 为 A 到 BC 的虚线垂线段，G 落在 B 与 F 之间）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q21-fig1.jpg",
+        "label": "第21题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q22",
+    "number": 22,
+    "type": "解答题",
+    "score": null,
+    "question": "某校为了了解八年级学生的课外阅读一周累计时长，随机抽取了该校八年级部分学生进行问卷调查，对调查所得到的数据进行整理、描述和分析，部分信息如下：\n课外阅读一周累计时长统计表：\n组别 | 累计时长（单位：分）| 人数\nA | 0<t≤60 | 8\nB | 60<t≤120 | 12\nC | 120<t≤180 | 25\nD | 180<t≤240 | m\nE | t>240 | 6\n课外阅读一周累计时长扇形统计图见本题 figures（图中标有 B 20%、E n%，以及 A、C、D 各组）。\n请根据以上信息，完成下列问题：\n(1) 上述图表中，m= ▲ ，n= ▲ ；\n(2) 在扇形统计图中，“C 组”所对应的扇形的圆心角为 ▲ °；\n(3) 若该校八年级学生一共有 1020 人，请估计该校八年级课外阅读一周累计时长超过 120 分钟的学生人数。",
+    "options": [],
+    "answer": "解：\n\n(1) m=9，n=10；\n(2) 150；\n(3) (25+9+6)/60=2/3，1020×2/3=680（人）.\n答：该校八年级学生课外阅读一周累计时长超过 120 分钟的学生人数约为 680 人.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q22-fig1.jpg",
+        "label": "第22题图（课外阅读一周累计时长扇形统计图）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q23",
+    "number": 23,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，一次函数 y=ax+b 的图像经过点 A(−4,0)，B(0,2)，点 P 在一次函数的图像上，过点 P 分别作 x 轴和 y 轴的平行线交反比例函数 y=k/x（k>0，x>0）的图像于 M，N 两点，连接 MN。\n(1) 求 a，b 的值；\n(2) 若 △PMN 是腰长为 3 的等腰直角三角形，求点 P 的坐标和 k 的值。",
+    "options": [],
+    "answer": "解：\n\n(1) ∵一次函数 y=ax+b 的图像经过点 A(−4,0)，B(0,2)，……（本页解答到此中断，未完部分续见参考答案第 3 页）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q23-fig1.jpg",
+        "label": "第23题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q24",
+    "number": 24,
+    "type": "解答题",
+    "score": null,
+    "question": "如图①，点 O 位于竖直墙面 l 上，平面镜 AB 与墙面 l 平行，从点 O 射出一束激光，经过平面镜 AB 的反射，在墙面 l 上形成一个光点 C，OC 所在直线垂直于水平面。入射光线 OP 与平面镜 AB 的夹角 ∠OPA=60°。（根据光的反射定律可知：反射光线与镜面的夹角等于入射光线与镜面的夹角）\n(1) 求证：△OPC 是等边三角形；\n(2) 如图②，将图①中的平面镜 AB 绕点 P 顺时针旋转 7.5° 到 A′B′ 位置，入射光线 OP 经过平面镜的反射后，在墙面 l 上形成光点 E，点 E 在直线 OC 上。\n① ∠OPE= ▲ °；\n② 若 OC=60 厘米，求光点向下移动的距离 CE 的长。（结果保留根号）",
+    "options": [],
+    "answer": "解：\n\n(1) 如图2. ∵∠APO=60°，∴∠BPC=∠APO=60°. ∴∠OPC=180°−∠APO−∠BPC=60°. ∵AB∥l，∴∠POC=∠APO=60°. ∴△OPC 是等边三角形.\n(2) ①75.\n②如图3，过点 P 作 PF⊥l，垂足为 F. ∵△OPC 是等边三角形，且 OC=60，∴CF=1/2·OC=30. ∵在△PCF 中，∠PFC=90°，∠PCF=60°，∴PF=√3·CF=30√3. ∵∠OPE=75°，∠POC=60°，∴∠PEO=180°−∠OPE−∠POC=45°. ∴∠EPF=45°，∴EF=PF=30√3，∴CE=EF−CF=30√3−30.\n∴光点向下移动的距离 CE 的长为（30√3−30）厘米.\n（图2：竖直墙面 l 上一点 O，平面镜 AB 与 l 平行，入射光线 O→P，反射光线 P→C；图3：平面镜旋转为 A′B′ 后，过 P 作 PF⊥l 垂足 F，反射光线 P→E，虚线 PC 为旋转前反射光线）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q24-fig1.jpg",
+        "label": "图①（激光经平面镜反射示意图）"
+      },
+      {
+        "src": "assets/figures/q24-fig2.jpg",
+        "label": "图②（平面镜旋转后反射示意图）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q25",
+    "number": 25,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，P 是以 AB 为直径的 ⊙O 外一点，C 为 ⊙O 上的一点，PA 是 ⊙O 的切线，BC∥OP，D 为 OB 的中点，连接 DP 交 OC 于 E。\n(1) 求证：PC 是 ⊙O 的切线；\n(2) 若 OA=2，PA=4.\n① 求 BC 的长；\n② 求 tan∠PEC 的值.",
+    "options": [],
+    "answer": "(1) 证明：∵PA 为 ⊙O 的切线，∴PA⊥OA，∴∠PAO=90°. ∵BC∥OP，∴∠AOP=∠B，∠COP=∠OCB. ∵OB=OC，∴∠B=∠OCB，∴∠AOP=∠COP.\n在△AOP 和△COP 中，OA=OC，∠AOP=∠COP，OP=OP，\n∴△AOP≌△COP，\n∴∠PCO=∠PAO=90°.\n又∵OC 是 ⊙O 的半径，∴PC 为 ⊙O 的切线.\n(2) 解：①如图4，连接 AC. ∵△PAO 中，∠PAO=90°，OA=2，PA=4，∴OP=√(OA²+PA²)=2√5. ∵AB 是 ⊙O 的直径，∴∠ACB=90°. ∵∠B=∠AOP，∴cosB=cos∠AOP=√5/5. ∴BC/AB=√5/5，∴BC=(4/5)√5.\n②方法一：如图4，取 OC 的中点 F，连接 DF. ∵△AOP≌△COP，∴PA=PC=4. ∵点 D，F 分别为 OB，OC 的中点，∴DF 是△OBC 的中位线，∴DF∥BC，OF=CF=1/2·OC=1，DF=1/2·BC=(2/5)√5. ∵BC∥OP，∴DF∥OP，∴△DEF∽△PEO，∴EF/OE=DF/OP=1/5，∴EF=1/6·OF=1/6. ∴CE=EF+CF=7/6.\n在 Rt△PCE 中，tan∠PEC=PC/CE=4÷(7/6)=24/7.\n方法二：如图5，过点 D 作 DG∥OC，交 PO 的延长线于点 G. ∴∠ODG=∠BOC. ∵BC∥OP，∴∠GOD=∠B，∴△ODG∽△BOC. ∴OG/BC=DG/OC=OD/BO=1/2，∴OG=1/2·BC=(2/5)√5，DG=1/2·OC=1. ∵DG∥OC，∴△POE∽△PGD，∴PO/PG=OE/DG，∴2√5÷(12√5/5)=OE/1，∴OE=5/6，∴CE=OC−OE=7/6.\n∵△AOP≌△COP，∴PA=PC=4.\n在 Rt△PCE 中，tan∠PEC=PC/CE=4÷(7/6)=24/7.\n（解答中引用的图4、图5 本页未印出，见参考答案第 5 页）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q25-fig1.jpg",
+        "label": "第25题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q26",
+    "number": 26,
+    "type": "解答题",
+    "score": null,
+    "question": "如图①，对某条笔直道路的三个路口的红绿灯情况进行观测发现：路口 A，C 的绿灯持续时间为 40 秒，红灯持续时间为 40 秒，路口 B 的绿灯持续时间为 30 秒，红灯持续时间为 30 秒。各路口红绿灯随时间 t（秒）的变化情况如图②所示，例如当 t=10 时，路口 A 为绿灯，路口 B 为红灯，路口 C 为绿灯。已知路口 A 到路口 B，C 的距离分别为 600 米和 1000 米。（为了研究方便，黄灯时间和路口宽度忽略不计）\n请根据上述信息，解决下列问题：\n(1) 甲驾驶汽车在道路上以 15 米/秒的速度匀速行驶，且恰好在绿灯刚亮起时（即 t=0）通过 A 路口，请判断其是否能不停车通过 B 路口，并说明理由；\n(2) 乙驾驶汽车在道路上以速度 v（米/秒）匀速行驶，且恰好在绿灯亮起 10 秒时（即 t=10）通过 A 路口，若其能在 100 秒前（含 100 秒，即 t≤100）不停车连续通过 B，C 两个路口，求其行驶速度 v 的取值范围；\n(3) 对于匀速行驶的汽车，是否存在速度 v（米/秒），使得该车在 0～20 秒内（含 0 秒和 20 秒）任意时刻通过 A 路口后，都能在 180 秒前（含 180 秒，即 t≤180）不停车连续通过 B，C 两个路口。若存在，请直接写出 v 的取值范围；若不存在，请说明理由。\n（说明：不停车通过路口是指到达路口时，路口为绿灯状态。）",
+    "options": [],
+    "answer": "解：\n\n(1) 能不停车通过 B 路口；\n∵600÷15=40，\n∴甲到达 B 路口的时间是 40 秒，处于绿灯状态.\n(2) 设乙驾驶汽车离开 A 路口的路程为 s.\n∴s=v(t−10).\n要使得其在 100 秒前能不停车连续通过 B，C 两个路口，则要求汽车在 30 秒到 60 秒之间通过 B 路口，60 秒到 100 秒之间通过 C 路口.\n∴{v(30−10)≤600，v(60−10)≥600}，且 {v(60−10)≤1000，v(100−10)≥1000}.\n解得 12≤v≤30 且 100/9≤v≤20.\n∴满足条件的行驶速度 v 的取值范围为 12≤v≤20.\n(3) 25/4≤v≤20/3 或 15≤v≤50/3.",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q26-fig1.jpg",
+        "label": "图①（笔直道路三个路口 A、B、C 红绿灯及汽车示意图）"
+      },
+      {
+        "src": "assets/figures/q26-fig2.jpg",
+        "label": "图②（各路口红绿灯变化情况示意图，横轴时间 t/S，纵轴路程 s/m，实线绿灯亮、虚线红灯亮）"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-jiangsu-suzhou-math-q27",
+    "number": 27,
+    "type": "解答题",
+    "score": null,
+    "question": "将一个二次函数 y=ax²+bx+c 与一个一次函数 y=mx+n 求和，可以得到一个新的二次函数 y=ax²+(b+m)x+(c+n)，我们将这种得到新二次函数的方法叫做二次函数对一次函数的“吸收”。“吸收”得到的新二次函数叫做“吸收函数”。\n(1) 若二次函数 y=x² 对一次函数 y=mx+n“吸收”，所得“吸收函数”的图像与 x 轴的交点坐标为 (−2,0)，(4,0)，求 m，n 的值；\n(2) 已知二次函数 y=x²+2x−3 对一次函数 y=mx+n“吸收”。\n① 若所得“吸收函数”的最小值与 y=x²+2x−3 的最小值相等，求 n 的取值范围；\n② 若所得“吸收函数”的图像顶点为 M，且与一次函数 y=mx+n 的图像交于 A，B 两点。当 △ABM 的面积为 4 时，求 m 的值.",
+    "options": [],
+    "answer": "解：\n\n(1) 由题意，吸收函数的表达式为 y=x²+mx+n. 根据题意，得 {4−2m+n=0，16+4m+n=0}，解得 {m=−2，n=−8}.\n(2) ①∵y=x²+2x−3=(x+1)²−4，∴y=x²+2x−3 的最小值为 −4. 由题意，吸收函数的表达式为 y=x²+(m+2)x+n−3. 根据题意，得 [4(n−3)−(m+2)²]/4=−4. ∴n=(m+2)²/4−1. ∵m≠0，∴n≥−1.\n②如图6，过点 M 作 y 轴平行线 l 交 AB 于点 N，过点 A，B 分别作 l 的垂线段，垂足为 C，D.……（本页解答到此中断，②的后续计算续见参考答案第 6 页）",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  }
+]

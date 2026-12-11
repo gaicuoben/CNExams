@@ -6,16 +6,25 @@
 data/
 ├── catalog.json
 ├── catalog.js
-└── gaokao/
+├── gaokao/
+│   └── 2026/
+│       ├── guangdong/chemistry/
+│       ├── national/math/paper-1/
+│       ├── national/math/paper-2/
+│       ├── shanghai/math/spring/
+│       ├── shanghai/math/autumn/
+│       ├── beijing/math/
+│       ├── tianjin/math/
+│       └── ...
+└── zhongkao/
     └── 2026/
-        ├── guangdong/chemistry/
-        ├── national/math/paper-1/
-        ├── national/math/paper-2/
-        ├── shanghai/math/spring/
-        ├── shanghai/math/autumn/
-        ├── beijing/math/
-        ├── tianjin/math/
-        └── ...
+        ├── jiangxi/math/
+        ├── shanxi/math/
+        ├── yunnan/math/
+        ├── anhui/math/
+        ├── jiangsu/suzhou/math/
+        ├── henan/math/
+        └── gansu/math/
 ```
 
 ## 每套试卷包含
@@ -30,7 +39,7 @@ data/
 
 ## 当前数据集
 
-当前共 **58 套 2026 高考试卷、979 道题**：
+当前共 **65 套 2026 中考试卷、1152 道题**：
 
 - 语文：2 套，12 题。
 - 数学：6 套，121 题。
@@ -41,6 +50,7 @@ data/
 - 政治：3 套，61 题。
 - 历史：8 套，158 题。
 - 地理：9 套，86 题。
+- 中考数学：7 套，173 题。
 
 完整清单见 `catalog.json`。
 

@@ -17,8 +17,9 @@ CNExams 以真题数据本身为核心，使用 HTML、CSS、JavaScript 构建�
 | 高考 | 2026 | 政治 | 3 | 61 | 空白卷 PDF、解析卷 PDF |
 | 高考 | 2026 | 历史 | 8 | 158 | 空白卷 PDF、解析卷 PDF |
 | 高考 | 2026 | 地理 | 9 | 86 | 空白卷 PDF、解析卷 PDF |
+| 中考 | 2026 | 数学 | 7 | 173 | 空白卷 PDF、解析卷 PDF（江西暂缺独立解析卷） |
 
-合计 **58 套试卷、979 题、116 份原卷 PDF**。具体地区与试卷清单见 `data/catalog.json`。
+合计 **65 套试卷、1152 题、129 份原卷 PDF**。具体地区与试卷清单见 `data/catalog.json`。
 
 当前未找到 Word 原卷；如后续获得 Word 文件，将放入对应数据集的 `originals/` 目录并在 `paper.json` 中登记。
 
@@ -48,8 +49,8 @@ CNExams/
 ├── data/
 │   ├── catalog.json
 │   ├── catalog.js
-│   └── gaokao/
-│       └── 2026/
+│   ├── gaokao/
+│   │   └── 2026/
 │           ├── guangdong/chemistry/
 │           ├── national/math/paper-1/
 │           ├── national/math/paper-2/
@@ -58,6 +59,15 @@ CNExams/
 │           ├── beijing/math/
 │           ├── tianjin/math/
 │           └── ...
+│   └── zhongkao/
+│       └── 2026/
+│           ├── jiangxi/math/
+│           ├── shanxi/math/
+│           ├── yunnan/math/
+│           ├── anhui/math/
+│           ├── jiangsu/suzhou/math/
+│           ├── henan/math/
+│           └── gansu/math/
 ├── docs/
 ├── schema/
 └── .github/
@@ -122,6 +132,7 @@ assets/
 - [x] 2026 广东高考化学 20 题
 - [x] 2026 高考数学 6 套卷 121 题
 - [x] 2026 语文、英语、物理、生物、政治、历史、地理 51 套卷 838 题
+- [x] 2026 中考数学 7 套卷 173 题
 - [x] 按年份、地区与学科分组的数据集首页
 - [x] 多试卷切换与公式渲染
 - [x] 图片与原卷相对路径

@@ -638,6 +638,83 @@
       "question_count": 10,
       "path": "gaokao/2026/sjqn/geography",
       "updated_at": "2026-12-10"
+    },
+    {
+      "id": "zhongkao-2026-jiangxi-math",
+      "title": "2026 江西中考数学",
+      "exam": "中考",
+      "year": 2026,
+      "province": "江西",
+      "subject": "数学",
+      "question_count": 23,
+      "path": "zhongkao/2026/jiangxi/math",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "zhongkao-2026-shanxi-math",
+      "title": "2026 山西中考数学",
+      "exam": "中考",
+      "year": 2026,
+      "province": "山西",
+      "subject": "数学",
+      "question_count": 23,
+      "path": "zhongkao/2026/shanxi/math",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "zhongkao-2026-yunnan-math",
+      "title": "2026 云南中考数学",
+      "exam": "中考",
+      "year": 2026,
+      "province": "云南",
+      "subject": "数学",
+      "question_count": 27,
+      "path": "zhongkao/2026/yunnan/math",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "zhongkao-2026-anhui-math",
+      "title": "2026 安徽中考数学",
+      "exam": "中考",
+      "year": 2026,
+      "province": "安徽",
+      "subject": "数学",
+      "question_count": 23,
+      "path": "zhongkao/2026/anhui/math",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "zhongkao-2026-jiangsu-suzhou-math",
+      "title": "2026 江苏苏州中考数学",
+      "exam": "中考",
+      "year": 2026,
+      "province": "江苏苏州",
+      "subject": "数学",
+      "question_count": 27,
+      "path": "zhongkao/2026/jiangsu/suzhou/math",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "zhongkao-2026-henan-math",
+      "title": "2026 河南中考数学",
+      "exam": "中考",
+      "year": 2026,
+      "province": "河南",
+      "subject": "数学",
+      "question_count": 23,
+      "path": "zhongkao/2026/henan/math",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "zhongkao-2026-gansu-math",
+      "title": "2026 甘肃中考数学",
+      "exam": "中考",
+      "year": 2026,
+      "province": "甘肃",
+      "subject": "数学",
+      "question_count": 27,
+      "path": "zhongkao/2026/gansu/math",
+      "updated_at": "2026-12-11"
     }
   ]
 }

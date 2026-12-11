@@ -1,0 +1,27 @@
+{
+  "id": "zhongkao-2026-gansu-math",
+  "title": "2026 甘肃中考数学",
+  "exam": "中考",
+  "year": 2026,
+  "province": "甘肃",
+  "subject": "数学",
+  "question_count": 27,
+  "originals": [
+    {
+      "title": "空白卷",
+      "format": "pdf",
+      "path": "originals/blank.pdf"
+    },
+    {
+      "title": "解析卷",
+      "format": "pdf",
+      "path": "originals/solutions.pdf"
+    }
+  ],
+  "source": {
+    "type": "user_provided",
+    "license_status": "authorized",
+    "note": "由仓库所有者提供并纳入 CNExams。单源：6页试题+8页答案解析；库内旧卷重清洗"
+  },
+  "updated_at": "2026-12-11"
+}

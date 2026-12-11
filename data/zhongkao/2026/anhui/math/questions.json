@@ -1,0 +1,613 @@
+[
+  {
+    "id": "zhongkao-2026-anhui-math-q01",
+    "number": 1,
+    "type": "单选题",
+    "score": null,
+    "question": "下列比0小的数是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "2"
+      },
+      {
+        "key": "B",
+        "content_md": "0"
+      },
+      {
+        "key": "C",
+        "content_md": "-2"
+      },
+      {
+        "key": "D",
+        "content_md": "6"
+      }
+    ],
+    "answer": "C",
+    "explanation": "负数小于0，四个选项中只有-2是负数，所以选C。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q02",
+    "number": 2,
+    "type": "单选题",
+    "score": null,
+    "question": "《科学》杂志近期发表的一项成果显示，我国科学家开发出的天文AI模型“星衍”，可探测到距地球超过130亿光年的星系，其中130亿用科学记数法表示为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "0.13×10^10"
+      },
+      {
+        "key": "B",
+        "content_md": "1.3×10^10"
+      },
+      {
+        "key": "C",
+        "content_md": "1.3×10^9"
+      },
+      {
+        "key": "D",
+        "content_md": "13×10^9"
+      }
+    ],
+    "answer": "B",
+    "explanation": "130亿=13 000 000 000=1.3×10^10，所以选B。易错提醒：科学记数法要写成a×10^n的形式，其中1≤a<10。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q03",
+    "number": 3,
+    "type": "单选题",
+    "score": null,
+    "question": "一个几何体如图水平放置，其主视图是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "【图】横放矩形，内部有两条竖直实线，被分成三个并排的小矩形"
+      },
+      {
+        "key": "B",
+        "content_md": "【图】一个空矩形"
+      },
+      {
+        "key": "C",
+        "content_md": "【图】竖放矩形，内部有一条水平实线，被分成上下两个小矩形"
+      },
+      {
+        "key": "D",
+        "content_md": "【图】正六边形"
+      }
+    ],
+    "answer": "D",
+    "explanation": "该几何体正对观察时呈六边形轮廓，因此主视图是六边形，选D。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q3-fig1.jpg",
+        "label": "第3题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q04",
+    "number": 4,
+    "type": "单选题",
+    "score": null,
+    "question": "下列各式中，计算结果等于a^2的是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "a+a"
+      },
+      {
+        "key": "B",
+        "content_md": "a^3-a"
+      },
+      {
+        "key": "C",
+        "content_md": "(-a)·(-a)"
+      },
+      {
+        "key": "D",
+        "content_md": "(-a)^6÷(-a)^3"
+      }
+    ],
+    "answer": "C",
+    "explanation": "(-a)·(-a)=a^2；其余选项分别为2a、a^3-a、-a^3，均不恒等于a^2，所以选C。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q05",
+    "number": 5,
+    "type": "单选题",
+    "score": null,
+    "question": "已知一组数据：1，2，9，5，2，3，6．该组数据的中位数是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "2"
+      },
+      {
+        "key": "B",
+        "content_md": "3"
+      },
+      {
+        "key": "C",
+        "content_md": "4"
+      },
+      {
+        "key": "D",
+        "content_md": "5"
+      }
+    ],
+    "answer": "B",
+    "explanation": "把数据从小到大排列为1，2，2，3，5，6，9，共7个数，中间第4个数是3，所以中位数为3，选B。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q06",
+    "number": 6,
+    "type": "单选题",
+    "score": null,
+    "question": "两个直角三角板如图摆放，其中∠BAC=∠AEF=90°，∠AFE=60°，∠ABC=45°，AE⊥BC，边BC分别与AE，AF相交于点M，N．若BC=12，则MN=",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "2√3"
+      },
+      {
+        "key": "B",
+        "content_md": "3√3"
+      },
+      {
+        "key": "C",
+        "content_md": "4√3"
+      },
+      {
+        "key": "D",
+        "content_md": "6√3"
+      }
+    ],
+    "answer": "A",
+    "explanation": "在Rt△ABC中，∠ABC=45°，所以△ABC是等腰直角三角形，AB=AC=6√2。以A为原点，可设B(6√2,0)，C(0,6√2)，则BC为x+y=6√2。AE⊥BC，可取AE为y=x，得M(3√2,3√2)。又∠EAF=30°，结合图形可知AF与x轴夹角为15°，设AF：y=(2-√3)x。与BC联立，得N的横坐标为√2(3+√3)。沿直线BC计算距离，MN=2√3，选A。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q6-fig1.jpg",
+        "label": "第6题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q07",
+    "number": 7,
+    "type": "单选题",
+    "score": null,
+    "question": "已知关于x的一元二次方程ax^2-bx+b-a=0（a≠0）有两个相等的实数根，则b/a=",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "-2"
+      },
+      {
+        "key": "B",
+        "content_md": "-1/2"
+      },
+      {
+        "key": "C",
+        "content_md": "1/2"
+      },
+      {
+        "key": "D",
+        "content_md": "2"
+      }
+    ],
+    "answer": "D",
+    "explanation": "方程有两个相等的实数根，则判别式Δ=0：Δ=(-b)^2-4a(b-a)=b^2-4ab+4a^2=(b-2a)^2。所以b-2a=0，即b/a=2，选D。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q08",
+    "number": 8,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，矩形ABCD中，六个小正方形的边长均为1，正方形AFGD的各边与⌒HNM所在的圆分别相切于点E，M，H，N．⌒BH，⌒BM所在圆的圆心分别是E，F．则图中阴影部分的面积为",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "3π/2-1"
+      },
+      {
+        "key": "B",
+        "content_md": "5π/4-1"
+      },
+      {
+        "key": "C",
+        "content_md": "7-3π/2"
+      },
+      {
+        "key": "D",
+        "content_md": "7-5π/4"
+      }
+    ],
+    "answer": "A",
+    "explanation": "图形由半径为1的内切圆与若干圆弧区域组成。利用“割补法”把阴影部分转化为：一个半径为1的圆面积，加上一个半圆面积，再减去一个边长为1的小正方形面积。所以S=π+π/2-1=3π/2-1，选A。易错提醒：本题关键不是逐块硬算，而是观察两个互补空白区域可以通过平移、旋转进行割补。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q8-fig1.jpg",
+        "label": "第8题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q09",
+    "number": 9,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，在平面直角坐标系xOy中，一次函数y=kx-1（k≠0）的图象分别与x轴和y轴交于点A和B，与反比例函数y=m/x（m≠0）在第一象限内的图象交于点P．若OP=OB，PA/AB=3/5，则m=",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "3/4"
+      },
+      {
+        "key": "B",
+        "content_md": "4/3"
+      },
+      {
+        "key": "C",
+        "content_md": "12/25"
+      },
+      {
+        "key": "D",
+        "content_md": "25/12"
+      }
+    ],
+    "answer": "C",
+    "explanation": "令A(a,0)，B(0,-1)。因为P、A、B共线，且PA/AB=3/5，故P=A+(3/5)(A-B)=(8a/5,3/5)。又OB=1，OP=OB=1，所以(8a/5)^2+(3/5)^2=1，解得a=1/2。于是P=(4/5,3/5)。反比例函数中m=xy=(4/5)×(3/5)=12/25，选C。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q9-fig1.jpg",
+        "label": "第9题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q10",
+    "number": 10,
+    "type": "单选题",
+    "score": null,
+    "question": "如图，点C，E分别为等腰直角△ABC与等腰直角△DBE的直角顶点，且点C在边DE上．AF⊥DE，垂足为F．边AB的中点为M，线段MC，AC分别交BD于点N，H，连接AD，AN．若AD=DC，则下列结论错误的是",
+    "options": [
+      {
+        "key": "A",
+        "content_md": "DF=CE"
+      },
+      {
+        "key": "B",
+        "content_md": "CM=√2·DN"
+      },
+      {
+        "key": "C",
+        "content_md": "CH=CN"
+      },
+      {
+        "key": "D",
+        "content_md": "AN=√2·CD"
+      }
+    ],
+    "answer": "B",
+    "explanation": "可建立坐标系：取C(0,0)，D(-√2,0)，E(1,0)。则B(1,-1-√2)，A(-1-√2,-1)。计算可得DF=CE，CH=CN，AN=√2·CD均成立。而CM=√(2+√2)，DN=√2，所以CM≠√2DN，错误的是B。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q10-fig1.jpg",
+        "label": "第10题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q11",
+    "number": 11,
+    "type": "填空题",
+    "score": null,
+    "question": "因式分解：x^2-25=______．",
+    "options": [],
+    "answer": "(x+5)(x-5)",
+    "explanation": "这是平方差公式：a^2-b^2=(a+b)(a-b)。所以x^2-25=x^2-5^2=(x+5)(x-5)。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q12",
+    "number": 12,
+    "type": "填空题",
+    "score": null,
+    "question": "如图，点F在正五边形ABCDE的边AB的延长线上，则∠CDE-∠CBF=______°．",
+    "options": [],
+    "answer": "36°",
+    "explanation": "正五边形每个内角为(5-2)×180°÷5=108°，所以∠CDE=108°。又ABF为直线，∠CBF=180°-∠ABC=180°-108°=72°。因此∠CDE-∠CBF=108°-72°=36°。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q12-fig1.jpg",
+        "label": "第12题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q13",
+    "number": 13,
+    "type": "填空题",
+    "score": null,
+    "question": "中国古代数学著作《九章算术》中有关于“开平方”和“开立方”算法的记载．数学兴趣小组从《九章算术》中挑选出4个问题作为数学活动材料，其中“开平方”问题和“开立方”问题各2个．在某次活动中，从这4个问题中随机抽取一个进行算法推演，则抽到的是“开平方”问题的概率为______．",
+    "options": [],
+    "answer": "1/2",
+    "explanation": "共有4个问题，其中“开平方”问题有2个，所以概率为2/4=1/2。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q14",
+    "number": 14,
+    "type": "填空题",
+    "score": null,
+    "question": "图1是轨道示意图，其中A，B，C，D是矩形的四个顶点，E为AC，BD的交点，AB=AE=1 m．机器人以1 m/min的速度在轨道上作匀速运动，且运动方向只能在点A，B，C，D，E处发生改变．机器人从点A出发，经过其余四点各一次后，回到点A．(1)若机器人到点A的距离y（单位：m）关于运动时间x（单位：min）的函数图象如图2所示，则y取最大值时，x=______；\n\n(2)将机器人在运动过程中经过点B，C，D，E的顺序不同视为运动方式不同，则用时最短的运动方式共有______种．",
+    "options": [],
+    "answer": "(1) 1+√3；\n\n(2) 4",
+    "explanation": "由AB=1，AE=1可知对角线AC=2，矩形另一边AD=√(AC^2-AB^2)=√3。图象显示运动路线为A→B→C→E→D→A，y的最大值出现在C点。从A到C已经走过AB+BC=1+√3，所以x=1+√3。最短路线要尽量少走长边√3。枚举轨道上的可行顺序，可得最短方式共有4种：A-B-C-D-E-A，A-B-E-C-D-A，A-D-C-E-B-A，A-E-D-C-B-A。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q14-fig1.jpg",
+        "label": "图1"
+      },
+      {
+        "src": "assets/figures/q14-fig2.jpg",
+        "label": "图2"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q15",
+    "number": 15,
+    "type": "解答题",
+    "score": null,
+    "question": "计算：|-3|+(-1)^0-2^(-1)．",
+    "options": [],
+    "answer": "7/2",
+    "explanation": "|-3|=3，(-1)^0=1，2^(-1)=1/2。",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q16",
+    "number": 16,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，在由边长为1个单位长度的小正方形组成的网格中建立平面直角坐标系xOy，△ABC的顶点均为格点（网格线的交点），点A，B，C的坐标分别为(-3,-2)，(-1,-1)，(-3,3)．(1)画出△ABC关于y轴对称的△A₁B₁C₁；\n\n(2)将线段AB向右平移1个单位长度，再向上平移3个单位长度，得到线段A₂B₂，画出线段A₂B₂；\n\n(3)以点B为旋转中心，将线段BC按顺时针方向旋转90°，得到线段BC₂，直接写出点C₂的坐标．",
+    "options": [],
+    "answer": "见第16题",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q16-fig1.jpg",
+        "label": "第16题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q17",
+    "number": 17,
+    "type": "解答题",
+    "score": null,
+    "question": "广告公司设计一份文艺活动海报，该海报由A,B,C,D四个小矩形组成，如图所示．C的面积比A的面积的2倍多2 m^2，D的面积比B的面积的3倍少3 m^2．设A的面积为x m^2，B的面积为y m^2．(1)C的面积为______ m^2（用含x的代数式表示），D的面积为______ m^2（用含y的代数式表示）；\n\n(2)若A的面积与B的面积之和为10 m^2，C的面积比D的面积少5 m^2，求x和y．",
+    "options": [],
+    "answer": "x=4，y=6",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q17-fig1.jpg",
+        "label": "第17题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q18",
+    "number": 18,
+    "type": "解答题",
+    "score": null,
+    "question": "某校为了解七年级学生体能训练情况，对七年级全体学生进行一次体能测试，测试结果分为A,B,C,D,E五个等级．现随机抽取n位学生的测试结果作为样本，整理数据，并绘制扇形统计图，部分信息如图所示．已知抽取的样本中，E等级的人数为2．请根据以上信息，完成下列问题：\n\n(1)扇形统计图中a=______；\n\n(2)n=______；\n\n(3)每位学生的测试结果按下表进行评分：（等级：A，B，C，D，E；分值：5，4，3，2，1）若七年级学生本次测试结果的平均分不低于3.5，则认定七年级学生体能训练整体情况良好．根据样本数据，推断该校七年级学生体能训练整体情况是否良好，并说明理由．",
+    "options": [],
+    "answer": "62，良好",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q18-fig1.jpg",
+        "label": "学生测试结果扇形统计图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q19",
+    "number": 19,
+    "type": "解答题",
+    "score": null,
+    "question": "湖中有两个小岛，分别用点A,B表示，B在A的北偏东37°方向上．为了测量A,B间的距离，综合实践小组在观测点C处测得A在C的正北方向，沿着北偏东56°方向行走至另一观测点D，测得A在D的正西方向，B在D的北偏西53°方向上，平面示意图如图所示．已知C,D间的距离为660 m，求A,B间的距离（精确到0.1 m）．参考数据：sin56°≈0.83，cos56°≈0.56，sin53°≈0.80，cos53°≈0.60，sin37°≈0.60，cos37°≈0.80．",
+    "options": [],
+    "answer": "约328.7m",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q19-fig1.jpg",
+        "label": "第19题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q20",
+    "number": 20,
+    "type": "解答题",
+    "score": null,
+    "question": "如图，AB为⊙O的直径，点C在⊙O上，点A,B分别在▱CDEF的边CD,CF上，DE,EF分别与⊙O相切于点M,N．(1)求证：四边形OMEN为正方形；\n\n(2)若CD=9，AB=10，求CF的长．",
+    "options": [],
+    "answer": "CF=8",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q20-fig1.jpg",
+        "label": "第20题图"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q21",
+    "number": 21,
+    "type": "解答题",
+    "score": null,
+    "question": "项目式学习【项目主题】一类勾股数有序表示的探究【预备知识】能够成为直角三角形三条边长度的三个正整数称为勾股数，即满足a^2+b^2=c^2的正整数a,b,c是勾股数，记为(a,b,c)．设m,n为正整数，且m>n，因为(m^2-n^2)^2+(2mn)^2=(m^2+n^2)^2，所以(m^2-n^2, 2mn, m^2+n^2)为勾股数．本项目只研究形如(m^2-n^2, 2mn, m^2+n^2)的勾股数．【规律探究】（题干续第4页）分别对m,n进行有序赋值，得到这类勾股数的一种排序方式，列表如下：m=2，n=1，勾股数(3,4,5)，序号1；m=3，n=1，勾股数(8,6,10)，序号2；m=3，n=2，勾股数(5,12,13)，序号3；m=4，n=1，勾股数(15,8,17)，序号4；m=4，n=2，勾股数(12,16,20)，序号5；m=4，n=3，勾股数(7,24,25)，序号6；……【规律应用】根据上表规律，请完成下列问题：\n\n(1)m=5，n=1对应的勾股数是(______，______，______)，序号为______；\n\n(2)勾股数(35,12,37)对应的m=______，n=______；\n\n(3)序号为15的勾股数是(______，______，______)．【项目拓展】(4)项目组某成员观察上表发现：在序号从1依次增大到6的过程中，勾股数中m^2+n^2的值随着序号的增大而增大．他猜想：在序号从6依次增大到16的过程中，m^2+n^2的值也会随着序号的增大而增大．请问他的猜想是否正确？若正确，说明理由；若不正确，举例说明．",
+    "options": [],
+    "answer": "见第21题",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q22",
+    "number": 22,
+    "type": "解答题",
+    "score": null,
+    "question": "如图1，在▱ABCD中，CD=2AD，边CD的中点为M，连接AM．(1)求证：∠C=2∠AMD；\n\n(2)如图2，MN⊥BC，垂足为N．点P在线段AM上，PE⊥CD，PF⊥BC，垂足分别为E、F．(i)求证：PF-PE=MN；(ii)若PF=4PE，求AP/PM的值．",
+    "options": [],
+    "answer": "AP/PM=2",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [
+      {
+        "src": "assets/figures/q22-fig1.jpg",
+        "label": "图1"
+      },
+      {
+        "src": "assets/figures/q22-fig2.jpg",
+        "label": "图2"
+      }
+    ],
+    "answer_figures": []
+  },
+  {
+    "id": "zhongkao-2026-anhui-math-q23",
+    "number": 23,
+    "type": "解答题",
+    "score": null,
+    "question": "已知抛物线y=(3/a^2)x(2a-x)（a>0）．(1)求抛物线顶点的纵坐标；\n\n(2)点A(x₁, 3/2)，B(x₂, 3/2)（x₁<x₂）都在抛物线上．(i)求x₁/a的值；(ii)设a为正整数，线段AB上横坐标为整数的点的个数为m，请比较m与2a-2的大小，并说明理由．",
+    "options": [],
+    "answer": "见第23题",
+    "explanation": "",
+    "question_page": null,
+    "answer_page": null,
+    "question_image": null,
+    "answer_image": null,
+    "figures": [],
+    "answer_figures": []
+  }
+]
