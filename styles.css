@@ -127,6 +127,32 @@ button { cursor: pointer; }
 .specimen-body small { color: var(--mint); font-size: 11px; }
 .specimen-bottom { padding-top: 14px; border-top: 1px solid rgba(244, 240, 228, 0.14); }
 
+.exam-tabs {
+  max-width: 1240px;
+  margin: 34px auto 0;
+  display: flex;
+  gap: 8px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.exam-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 150px;
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--forest);
+  font-weight: 800;
+  transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+.exam-tab small { color: var(--muted); font-size: 11px; font-weight: 500; }
+.exam-tab:hover { border-color: var(--forest); }
+.exam-tab.active { background: var(--forest); border-color: var(--forest); color: var(--cream); }
+.exam-tab.active small { color: var(--gold); }
+
 .catalog-stats {
   max-width: 1240px;
   margin: 0 auto;
@@ -333,6 +359,8 @@ button { cursor: pointer; }
   .site-header { height: 70px; padding: 0 18px; }
   .header-nav { display: none; }
   .catalog-hero { padding: 46px 20px 42px; }
+  .exam-tabs { margin: 24px 20px 0; }
+  .exam-tab { flex: 1; min-width: 0; justify-content: space-between; padding: 11px 14px; }
   .hero-copy h1 { font-size: 48px; }
   .catalog-stats { margin: 0 20px; grid-template-columns: repeat(2, 1fr); }
   .catalog-stats > div:nth-child(2) { border-right: 0; }

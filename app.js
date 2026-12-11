@@ -7,6 +7,7 @@
   }
 
   const state = {
+    activeExam: '高考',
     entry: null,
     dataset: null,
     questions: [],
@@ -24,6 +25,10 @@
     totalQuestions: document.getElementById('totalQuestions'),
     totalSubjects: document.getElementById('totalSubjects'),
     totalRegions: document.getElementById('totalRegions'),
+    examGaoTab: document.getElementById('examGaoTab'),
+    examZhongTab: document.getElementById('examZhongTab'),
+    examGaoCount: document.getElementById('examGaoCount'),
+    examZhongCount: document.getElementById('examZhongCount'),
     datasetSelect: document.getElementById('datasetSelect'),
     datasetEyebrow: document.getElementById('datasetEyebrow'),
     datasetTitle: document.getElementById('datasetTitle'),
@@ -99,6 +104,7 @@
 
   function showCatalog() {
     closeDrawer(false);
+    renderCatalog();
     elements.catalogView.hidden = false;
     elements.paperView.hidden = true;
     document.title = 'CNExams · 中高考真题数据集';
@@ -113,7 +119,17 @@
   }
 
   function renderCatalog() {
-    const datasets = catalog.datasets.slice().sort((a, b) =>
+    for (const [exam, button, count] of [
+      ['高考', elements.examGaoTab, elements.examGaoCount],
+      ['中考', elements.examZhongTab, elements.examZhongCount],
+    ]) {
+      const countValue = catalog.datasets.filter((item) => item.exam === exam).length;
+      count.textContent = `${countValue} 套`;
+      button.classList.toggle('active', exam === state.activeExam);
+      button.setAttribute('aria-selected', String(exam === state.activeExam));
+    }
+
+    const datasets = catalog.datasets.filter((item) => item.exam === state.activeExam).slice().sort((a, b) =>
       b.year - a.year ||
       (regionRank[a.province] ?? 999) - (regionRank[b.province] ?? 999) ||
       a.subject.localeCompare(b.subject, 'zh-CN') ||
@@ -128,7 +144,7 @@
     elements.totalQuestions.textContent = String(totalQuestions);
     elements.totalSubjects.textContent = String(subjects.size);
     elements.totalRegions.textContent = String(regions.size);
-    elements.catalogSummary.textContent = `${datasets.length} 套试卷 · ${totalQuestions} 道题 · ${years.length} 个年份`;
+    elements.catalogSummary.textContent = `${state.activeExam} · ${datasets.length} 套试卷 · ${totalQuestions} 道题 · ${years.length} 个年份`;
     elements.catalogYears.replaceChildren();
 
     for (const year of years) {
@@ -496,6 +512,8 @@
       const dataset = window.CNEXAMS_DATASET;
       if (!dataset || !Array.isArray(dataset.questions)) throw new Error(`Invalid dataset: ${entry.id}`);
       state.entry = entry;
+      state.activeExam = entry.exam;
+      renderCatalog();
       state.dataset = dataset;
       state.questions = dataset.questions.slice().sort((a, b) => a.number - b.number);
       state.filtered = state.questions;
@@ -518,15 +536,28 @@
   }
 
   function initDatasetSelect() {
-    for (const entry of catalog.datasets) {
-      const option = document.createElement('option');
-      option.value = entry.id;
-      option.textContent = `${entry.title} · ${entry.question_count} 题`;
-      elements.datasetSelect.append(option);
+    for (const exam of ['高考', '中考']) {
+      const group = document.createElement('optgroup');
+      group.label = exam;
+      for (const entry of catalog.datasets.filter((item) => item.exam === exam)) {
+        const option = document.createElement('option');
+        option.value = entry.id;
+        option.textContent = `${entry.title} · ${entry.question_count} 题`;
+        group.append(option);
+      }
+      elements.datasetSelect.append(group);
     }
     elements.datasetSelect.addEventListener('change', () => loadDataset(elements.datasetSelect.value, null));
   }
 
+  function switchExam(exam) {
+    state.activeExam = exam;
+    renderCatalog();
+    document.getElementById('catalog-years').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  elements.examGaoTab.addEventListener('click', () => switchExam('高考'));
+  elements.examZhongTab.addEventListener('click', () => switchExam('中考'));
   elements.searchInput.addEventListener('input', filterQuestions);
   elements.drawerClose.addEventListener('click', () => closeDrawer());
   elements.drawerOverlay.addEventListener('click', () => closeDrawer());

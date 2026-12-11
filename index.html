@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="CNExams 中高考真题结构化数据集：按年份、地区与学科整理题干、选项、答案、解析、配图与原卷。">
   <title>CNExams · 中高考真题数据集</title>
-  <link rel="stylesheet" href="styles.css?v=2cd6fe1">
+  <link rel="stylesheet" href="styles.css?v=20261211tabs">
   <script>
     window.MathJax = {
       tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], packages: {'[+]': ['mhchem']} },
@@ -54,7 +54,16 @@
         </aside>
       </div>
 
-      <div class="catalog-stats" aria-label="数据集总览">
+      <div class="exam-tabs" role="tablist" aria-label="按考试类型浏览">
+        <button class="exam-tab active" id="examGaoTab" type="button" role="tab" aria-selected="true" data-exam="高考">
+          <span>高考</span><small id="examGaoCount">0 套</small>
+        </button>
+        <button class="exam-tab" id="examZhongTab" type="button" role="tab" aria-selected="false" data-exam="中考">
+          <span>中考</span><small id="examZhongCount">0 套</small>
+        </button>
+      </div>
+
+      <div class="catalog-stats" aria-label="当前考试类型数据集总览">
         <div><strong id="totalDatasets">0</strong><span>套试卷</span></div>
         <div><strong id="totalQuestions">0</strong><span>道题目</span></div>
         <div><strong id="totalSubjects">0</strong><span>个学科</span></div>
@@ -162,7 +171,7 @@
     <span id="footerDataset">按年份与地区浏览中高考真题</span>
   </footer>
 
-  <script src="data/catalog.js?v=2cd6fe1"></script>
-  <script src="app.js?v=2cd6fe1"></script>
+  <script src="data/catalog.js?v=20261211tabs"></script>
+  <script src="app.js?v=20261211tabs"></script>
 </body>
 </html>
